@@ -40,3 +40,5 @@ R02/20/26/29/32 local regression checks pass. Storage lead must test sustained W
 | Tail truncation and nondeterministic recall | M/H | DSP lead. Bounded drain, pinned state and freeze. Verify R11 and independent stems |
 | GPU backlog or stale seek | M/H | Experience lead. Epoch and replay checks, disable visuals without affecting sound. R24 later |
 | Memory pressure and streamed underflow | H/H | Platform lead. Cold cache tests and admission control before parallel prints. R33 later |
+
+Phase 5 authorization activates [D14](../decisions/README.md) for R08, R09, R11 and the R20, R25–26, R29, R34–35 dependencies. Exact bank, binary, rights, model and device identity constrain every claim. Missing containment, drift, stale state or unvalidated mappings keep the affected [gate](../implementation/AUDIO_QUALITY_VALIDATION.md) open.

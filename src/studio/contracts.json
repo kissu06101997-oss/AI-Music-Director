@@ -709,7 +709,12 @@
             "midi.imported",
             "midi.exported",
             "articulation.compiled",
-            "patch.binding.validated"
+            "patch.binding.validated",
+            "instrument.bound",
+            "audio.rendered",
+            "audio.recovered",
+            "worker.quarantined",
+            "performance.acknowledged"
           ]
         },
         "correlation": {

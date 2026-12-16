@@ -4,7 +4,10 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
+from .audio_contracts import DEFS, validate_audio
+
 schema = json.loads(Path(__file__).with_name("contracts.json").read_text())
+schema["$defs"].update(DEFS)
 validators = {
     name: Draft202012Validator(dict(schema, **{"$ref": "#/$defs/" + name}))
     for name in schema["$defs"]
@@ -23,6 +26,7 @@ def check(kind, obj):
     encode(obj)
     if kind not in validators or not validators[kind].is_valid(obj):
         raise ValueError("invalid " + kind)
+    validate_audio(kind, obj)
     if kind == "cue" and obj["end"] <= obj["start"]:
         raise ValueError("empty cue")
     if kind == "performance" and obj["lastBar"] < obj["firstBar"]:

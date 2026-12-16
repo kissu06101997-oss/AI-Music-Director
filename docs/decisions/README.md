@@ -28,3 +28,7 @@ For R07 allocate channels per part for the full file and per live note through p
 ## D13 | Proposed Phase 5 execution and twin boundary
 
 Retain D1–D12. Prefer an external FluidSynth reference and separate C++20 graph worker with a miniaudio device trial, PortAudio comparator and format-specific adapters. A DAW-only solution would constrain portability, JUCE linking awaits licence review and SMF timing alone misses the one-frame impulse target. Add an absolute rational-to-sample plan, genuine applied-event stream and independent visual consumer. Preserve per-binding limitations and test exact tuples. Costs are extra adapters, clock calibration and platform qualification. Revisit on failed isolation, timing, licensing or loopback evidence. This record awaits production approval.
+
+## D14 | R08/09/11 scoped laboratory
+
+Activate D13 under the production authorization. Use exact reviewed local assets and self-built C++20 binaries. Prefer a small original PCM zone player, subtractive synth and instrument-specific modal models while sfizz, Surge and specialist instruments remain unqualified. Trade limited coverage for reproducible native frame execution without adding a runtime library. Reject arbitrary external code and missing mappings. Keep controller state and rendering separate. Gate additional host and device tuples independently. Require level, pitch, recall, loopback and musician evidence before broader claims. Preserve all commercial and spatial options.

@@ -5,8 +5,8 @@
 | 1 | Archived unchanged | [Source](../research/PHASE_1_MASTER_RESEARCH.md) |
 | 2 | Conditionally approved | [Design](../validation/PHASE_2_COMPLETION_REPORT.md) |
 | 3 | Approved baseline df0bd6e | [Foundation](../validation/PHASE_3_COMPLETION_REPORT.md) |
-| 4 | Implemented, review requested | [Completion](../validation/PHASE_4_COMPLETION_REPORT.md) |
-| 5 | Not authorized or started | [Roadmap](IMPLEMENTATION_ROADMAP.md) |
+| 4 | Approved | [Completion](../validation/PHASE_4_COMPLETION_REPORT.md) |
+| 5 | Production authorized, in progress | [Roadmap](IMPLEMENTATION_ROADMAP.md) |
 
 ## Resume record
 
@@ -16,4 +16,18 @@ No open Phase 4 blocker. For review run uv sync --locked then uv run --locked py
 
 ## Phase 5 readiness review
 
-Phase 4 approved at 3266313. Research, isolated validation and planning only were authorized. See [readiness and measured results](../validation/PHASE_5_READINESS_REPORT.md), [milestones](../implementation/PHASE_5_IMPLEMENTATION_PLAN.md) and [inactive production prompt](../implementation/PHASE_5_PRODUCTION_PROMPT.md). Conditional go. Production is on hold pending explicit owner authorization. No Phase 6 work. Preserve 0.4.0 until separately approved.
+Phase 4 approved at 3266313. Research, isolated validation and planning only were authorized. See [readiness and measured results](../validation/PHASE_5_READINESS_REPORT.md), [milestones](../implementation/PHASE_5_IMPLEMENTATION_PLAN.md) and [inactive production prompt](../implementation/PHASE_5_PRODUCTION_PROMPT.md). Conditional go. Superseded by explicit authorization below.
+## Phase 5 production checkpoint
+
+Owner authorized 5A–H only. Baseline main b501d6617a7657df5f42e76a3c784476aa36093d matched origin with Phase 4 ancestry. [Readiness CI](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49747207978) passed 6/6 including macOS 3.12. Locked Windows 3.14 baseline passed 42 tests, Ruff, mypy, probe and document checks. MSVC and the isolated piano inputs were present. Four audio device names alone prove no digital return path.
+
+- [x] 5A Contracts and replay
+- [x] 5B Discovery and asset closure
+- [ ] 5C Supervised piano
+- [ ] 5D Native graph and print
+- [ ] 5E Host laboratory
+- [ ] 5F Device tests
+- [ ] 5G Ensemble and revision
+- [ ] 5H Evidence and review
+
+No Phase 6 or licence selection authorized.
