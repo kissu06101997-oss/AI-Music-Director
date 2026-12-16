@@ -63,3 +63,5 @@ Checklist in execution order: M0 baseline → M1 direction → M2 reference revi
 - [x] M4 technical analysis. All 12 planted faults localized within 4,800 frames. LanternRiver dry integrated −29.3 LUFS, −12.1 dBTP. Two engineer reviews remain pending.
 
 - [x] M5 native dry buses, editable gain curves, sidechain and shared room. LanternRiver first premaster null −156.81 dBFS peak. Repeat and sidechain bypass tests passed. Next validate R19 meters and final projection.
+
+- [x] M6 selected 10 generated EBU vectors passed, 14 QC mutations rejected. First 24-bit stereo candidate read back −23.0 LUFS / −5.6 dBTP. Next persist candidates, compare revisions and generate the listening packet.

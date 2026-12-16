@@ -1,0 +1,211 @@
+{
+  "reference": "EBU Tech 3341 (2023) Table 1, generated 48 kHz stereo subset",
+  "cases": [
+    {
+      "case": 1,
+      "pcm": "5a60131815927991af12bd64b8d7f553d2c85290092e0672494c7dff68a59ae3",
+      "readback": {
+        "integratedLUFS": -23.0,
+        "truePeakDBTP": -23.0,
+        "rangeLU": 0.0,
+        "maxMomentaryLUFS": -23.0,
+        "maxShortLUFS": -23.0
+      },
+      "metrics": [
+        "maxMomentaryLUFS",
+        "maxShortLUFS",
+        "integratedLUFS"
+      ],
+      "expected": -23,
+      "limits": [
+        -0.1,
+        0.1
+      ],
+      "passed": true
+    },
+    {
+      "case": 2,
+      "pcm": "082270483e6332ac0631dc2175992af9576e966ddd743da3df5b956deec4d733",
+      "readback": {
+        "integratedLUFS": -33.0,
+        "truePeakDBTP": -33.0,
+        "rangeLU": 0.0,
+        "maxMomentaryLUFS": -33.0,
+        "maxShortLUFS": -33.0
+      },
+      "metrics": [
+        "maxMomentaryLUFS",
+        "maxShortLUFS",
+        "integratedLUFS"
+      ],
+      "expected": -33,
+      "limits": [
+        -0.1,
+        0.1
+      ],
+      "passed": true
+    },
+    {
+      "case": 3,
+      "pcm": "f57b606bc7675fcfaba29d074a20b85c43262a57e3a274a69404f809370273d0",
+      "readback": {
+        "integratedLUFS": -23.0,
+        "truePeakDBTP": -23.0,
+        "rangeLU": 13.0,
+        "maxMomentaryLUFS": -23.0,
+        "maxShortLUFS": -23.0
+      },
+      "metrics": [
+        "integratedLUFS"
+      ],
+      "expected": -23,
+      "limits": [
+        -0.1,
+        0.1
+      ],
+      "passed": true
+    },
+    {
+      "case": 4,
+      "pcm": "1c769d1049cccca1287c7fbdbe8956041449158d23fb3cef0f9ad768a3471234",
+      "readback": {
+        "integratedLUFS": -23.0,
+        "truePeakDBTP": -23.0,
+        "rangeLU": 13.0,
+        "maxMomentaryLUFS": -23.0,
+        "maxShortLUFS": -23.0
+      },
+      "metrics": [
+        "integratedLUFS"
+      ],
+      "expected": -23,
+      "limits": [
+        -0.1,
+        0.1
+      ],
+      "passed": true
+    },
+    {
+      "case": 5,
+      "pcm": "4c2a160c8d159eaf7a3683a4609877fef249ef3c7df956c4bc63ec3b058d93af",
+      "readback": {
+        "integratedLUFS": -23.0,
+        "truePeakDBTP": -20.0,
+        "rangeLU": 6.0,
+        "maxMomentaryLUFS": -20.0,
+        "maxShortLUFS": -20.0
+      },
+      "metrics": [
+        "integratedLUFS"
+      ],
+      "expected": -23,
+      "limits": [
+        -0.1,
+        0.1
+      ],
+      "passed": true
+    },
+    {
+      "case": 15,
+      "pcm": "4084b5340f91c8ad5693bd3626e1543760dc1de58c19d675f39d15cb221d8ab6",
+      "readback": {
+        "integratedLUFS": -2.7,
+        "truePeakDBTP": -6.0,
+        "rangeLU": 0.0,
+        "maxMomentaryLUFS": -2.7,
+        "maxShortLUFS": -2.7
+      },
+      "metrics": [
+        "truePeakDBTP"
+      ],
+      "expected": -6,
+      "limits": [
+        -0.4,
+        0.2
+      ],
+      "passed": true
+    },
+    {
+      "case": 16,
+      "pcm": "489f368b4efc1448fb2cdd8731414ea85183a34509eef05a4afb34cb2004ef40",
+      "readback": {
+        "integratedLUFS": -2.7,
+        "truePeakDBTP": -6.0,
+        "rangeLU": 0.0,
+        "maxMomentaryLUFS": -2.7,
+        "maxShortLUFS": -2.7
+      },
+      "metrics": [
+        "truePeakDBTP"
+      ],
+      "expected": -6,
+      "limits": [
+        -0.4,
+        0.2
+      ],
+      "passed": true
+    },
+    {
+      "case": 17,
+      "pcm": "6e747f4b7983d4efe081730d98e167a32cb8472c037d63211e527234d2786221",
+      "readback": {
+        "integratedLUFS": -2.7,
+        "truePeakDBTP": -6.0,
+        "rangeLU": 0.0,
+        "maxMomentaryLUFS": -2.7,
+        "maxShortLUFS": -2.7
+      },
+      "metrics": [
+        "truePeakDBTP"
+      ],
+      "expected": -6,
+      "limits": [
+        -0.4,
+        0.2
+      ],
+      "passed": true
+    },
+    {
+      "case": 18,
+      "pcm": "42e3eaf0f08d4bdbc1becf10f7ba2ae300a3ba8b1ea153509084f07a93f23f67",
+      "readback": {
+        "integratedLUFS": -2.7,
+        "truePeakDBTP": -6.0,
+        "rangeLU": 0.0,
+        "maxMomentaryLUFS": -2.7,
+        "maxShortLUFS": -2.7
+      },
+      "metrics": [
+        "truePeakDBTP"
+      ],
+      "expected": -6,
+      "limits": [
+        -0.4,
+        0.2
+      ],
+      "passed": true
+    },
+    {
+      "case": 19,
+      "pcm": "2158f222985ebeeaa3a44ce00fe35e20f0528a60baa74d9e40fcdc0d5c945cc7",
+      "readback": {
+        "integratedLUFS": 6.3,
+        "truePeakDBTP": 3.0,
+        "rangeLU": 0.0,
+        "maxMomentaryLUFS": 6.3,
+        "maxShortLUFS": 6.3
+      },
+      "metrics": [
+        "truePeakDBTP"
+      ],
+      "expected": 3,
+      "limits": [
+        -0.4,
+        0.2
+      ],
+      "passed": true
+    }
+  ],
+  "ffmpeg": "57c56e369d5b4873b4d93fc1a1d833cb7cd8bc9325c14b05c34ce60b22842d8a",
+  "version": "ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+}
