@@ -15,3 +15,4 @@ For review run uv sync --locked and uv run studio demo review-01 with a fresh pr
 
 Phase 4 authorized. Readiness review archived. See ../implementation/PHASE_4_IMPLEMENTATION_PLAN.md. Next implement the score and time model.
 R03 score/time and tradition invariants pass focused tests. Next notation projection.
+MusicXML writer and bounded subset importer pass basic round trip, malformed input and local XSD check. Next MIDI and channel safety.
