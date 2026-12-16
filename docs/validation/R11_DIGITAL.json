@@ -1,0 +1,55 @@
+{
+  "scope": "WASAPI include current process tree, no microphone, digital software route",
+  "build": {
+    "binary": "afa34a93227edb3bcee38987458ae47e4eb8aab230bb32a0aae97220994503dc",
+    "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+    "options": [
+      "/nologo",
+      "/std:c++20",
+      "/O2",
+      "/EHsc",
+      "/MT",
+      "/utf-8",
+      "/Fe:process_loop.exe",
+      "psapi.lib",
+      "ole32.lib",
+      "mmdevapi.lib"
+    ],
+    "source": "0ae77a5ed2e8befdebffcbb136eb33b2d3759d01d31aadc0e28df3aae2ec08a3",
+    "system": "Windows-11-10.0.26300-SP0"
+  },
+  "packetHash": "d46703dfd96902e09eb2bd08a2497b925c76d93cf65494ddfb8fabe628bb80fd",
+  "rawHash": "8981fc82724e642cd25b9affc654b93dda93e233b96f572f667942e230390f8a",
+  "preAndPostRollSeconds": 2,
+  "durationSeconds": 600,
+  "stereoFrames": 28800000,
+  "measured": {
+    "frames": 28800000.0,
+    "lag": 4246.0,
+    "calibration": 256.0,
+    "wrongLR": 0.0,
+    "invalid": 0.0,
+    "peak": 1.239761059e-05,
+    "discontinuity": 0.0,
+    "silent": 0.0,
+    "timestampErrors": 0.0,
+    "positionGaps": 0.0,
+    "empty": 0.0,
+    "rate": 48000.0,
+    "buffer": 9600.0,
+    "period100ns": 100000.0
+  },
+  "signMismatches": [
+    0,
+    0
+  ],
+  "maxResidualFrames": 0,
+  "driftFrames": 0,
+  "capturePacketFrames": 480,
+  "packetsIncludingGuards": 60200,
+  "clock": "WASAPI packet QPC, position always zero",
+  "hardwareClock": null,
+  "driverXruns": null,
+  "recovery": "killed partial session, no take published, 5s restart",
+  "restartLog": "endpoint 48000 Hz 2 channels\nframes 240000 lag 4246 calibration 256 wrongLR 0 0 invalid 0 peak 1.209640322e-05 discontinuity 0 silent 0 timestampErrors 0 positionGaps 0 empty 0 rate 48000.00000000 buffer 9600 period100ns 100000"
+}
