@@ -11,3 +11,4 @@ Review priorities are the single-writer revision model, native audio boundary, p
 
 Phase 3 authorised. Contract matrix and timing passed. Next implement project transactions and events.
 R20/26 project and event tests passed with permission and integrity checks. Next R02 queue.
+R02 five tests passed including a killed worker, 100 duplicates and cycle rejection. Next CLI and end-to-end demo.
