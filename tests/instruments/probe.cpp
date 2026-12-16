@@ -88,7 +88,7 @@ template <typename Draw, typename Save> void play(Draw draw, Save save) {
     std::_Exit(77);
   if (mode == "hang")
     std::this_thread::sleep_for(std::chrono::seconds(25));
-  for (int pos = 0; pos < rate * 2; pos += block) {
+  for (int pos = 0; pos < rate * (format == "AU" ? 8 : 2); pos += block) {
     draw(message(pos), samples.data() + pos, pos);
     if (pos == 0 && mode == "print")
       save();
@@ -425,8 +425,13 @@ void apple() {
                                 sizeof(fmt)) == noErr);
   checkLab(AudioUnitInitialize(unit) == noErr);
   Byte program = 0;
-  if (mode == "restore")
-    program = readState().at(0);
+  Byte gain = 88;
+  if (mode == "restore") {
+    auto saved = readState();
+    checkLab(saved.size() == 2);
+    program = saved[0];
+    gain = saved[1];
+  }
   checkLab(MusicDeviceMIDIEvent(unit, 192, program, 0, 0) == noErr);
   play(
       [&](Message m, float *dst, int pos) {
@@ -436,7 +441,7 @@ void apple() {
           m.b = int(127 * m.value);
         }
         if (mode == "restore" && pos == 0)
-          m = {176, 7, 88};
+          m = {176, 7, gain};
         if (m.op)
           checkLab(MusicDeviceMIDIEvent(unit, m.op, m.a, m.b, 0) == noErr);
         AudioTimeStamp ts{};
@@ -454,7 +459,10 @@ void apple() {
         checkLab(AudioUnitRender(unit, &flags, &ts, 0, block,
                                  (AudioBufferList *)&out) == noErr);
       },
-      [&] { stateFile(&program, 1); });
+      [&] {
+        Byte state[] = {program, gain};
+        stateFile(state, 2);
+      });
   AudioUnitUninitialize(unit);
   AudioComponentInstanceDispose(unit);
 }
@@ -466,7 +474,7 @@ int main(int argc, char **argv) {
   rate = atoi(argv[3]);
   block = atoi(argv[4]);
   checkLab((rate == 44100 || rate == 48000) && (block == 128 || block == 256));
-  samples.resize(rate * 2 + block);
+  samples.resize(rate * (format == "AU" ? 8 : 2) + block);
 #ifdef __APPLE__
   if (format == "AU")
     apple();
@@ -503,7 +511,9 @@ int main(int argc, char **argv) {
   }
   if (mode != "scan") {
     auto f = fopen("processed", "wb");
-    checkLab(f && fwrite(samples.data(), 4, rate * 2, f) == size_t(rate * 2) &&
+    checkLab(f &&
+             fwrite(samples.data(), 4, rate * (format == "AU" ? 8 : 2), f) ==
+                 size_t(rate * (format == "AU" ? 8 : 2)) &&
              !fclose(f));
   }
 }

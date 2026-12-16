@@ -201,7 +201,9 @@ def probe():
                                 continue
                             audio = stage / "processed"
                             data = array.array("f", audio.read_bytes())
-                            assert len(data) == 2 * rate and all(
+                            assert len(data) == (
+                                8 if fmt == "AU" else 2
+                            ) * rate and all(
                                 math.isfinite(x) and abs(x) < 1 for x in data
                             )
                             hashes[mode] = sha(audio)
@@ -210,7 +212,14 @@ def probe():
                                 evidence["tailPeak"] = max(
                                     map(abs, data[rate * 3 // 4 : rate])
                                 )
-                                evidence["endPeak"] = max(map(abs, data[-rate // 10 :]))
+                                evidence["endPeak"] = max(
+                                    map(
+                                        abs,
+                                        data[
+                                            -rate * 2 if fmt == "AU" else -rate // 10 :
+                                        ],
+                                    )
+                                )
                                 assert evidence["peak"] > 0.0001
                         assert head == p.head and p.validate()["head"] == head
                         evidence.update(
