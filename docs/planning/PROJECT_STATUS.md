@@ -17,3 +17,4 @@ Phase 4 authorized. Readiness review archived. See ../implementation/PHASE_4_IMP
 R03 score/time and tradition invariants pass focused tests. Next notation projection.
 MusicXML writer and bounded subset importer pass basic round trip, malformed input and local XSD check. Next MIDI and channel safety.
 R07 compiled 100 overlapping fixtures twice with checked controller points, pedal and bend isolation. Next integrate operations and R03.
+Music service, explicit loss review, projection CLI and real events pass CLI integration alongside Phase 3 tests. Next build R03 corpus.

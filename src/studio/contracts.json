@@ -695,7 +695,20 @@
             "asset.registered",
             "approval.recorded",
             "error",
-            "project.created"
+            "project.created",
+            "score.created",
+            "score.part.changed",
+            "score.note.changed",
+            "tempo.changed",
+            "meter.changed",
+            "tradition.profile.applied",
+            "notation.imported",
+            "notation.exported",
+            "midi.compiled",
+            "midi.imported",
+            "midi.exported",
+            "articulation.compiled",
+            "patch.binding.validated"
           ]
         },
         "correlation": {

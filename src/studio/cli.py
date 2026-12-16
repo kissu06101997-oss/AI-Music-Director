@@ -11,6 +11,8 @@ from pathlib import Path
 from .contracts import encode, make
 from .demo import demo
 from .jobs import Queue, scope, spec
+from .music_service import add_music, music_command
+from .score import CompatibilityError
 from .store import Project, owner
 
 
@@ -25,6 +27,7 @@ def parser():
         help="trusted project directory",
     )
     groups = p.add_subparsers(dest="group", required=True)
+    add_music(groups)
     groups.add_parser("doctor", help="runtime diagnostics")
     groups.add_parser(
         "demo", help="create and verify a new fixture project"
@@ -85,6 +88,8 @@ def parser():
 def dispatch(a):
     root = a.root.resolve()
     g = a.group
+    if g in {"score", "performance", "tradition", "patch"}:
+        return music_command(root, a)
     if g == "doctor":
         return {
             "python": platform.python_version(),
@@ -158,6 +163,9 @@ def main(argv=None):
     try:
         print(encode(dispatch(a)))
         return 0
+    except CompatibilityError as exc:
+        print(encode(exc.report))
+        return 2
     except (
         ValueError,
         KeyError,
