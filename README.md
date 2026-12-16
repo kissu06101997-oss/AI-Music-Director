@@ -1,7 +1,9 @@
 # AI-Music-Director
 Complete AI Music Director Studio
 
-**Phase 4 musical core is ready for review.** Run `uv sync --locked` and `uv run studio score --help`. See the [Phase 4 report](docs/validation/PHASE_4_COMPLETION_REPORT.md), [CLI examples](docs/implementation/CLI_REFERENCE.md), [Score IR](docs/implementation/SCORE_IR.md) and [foundation](docs/validation/PHASE_3_COMPLETION_REPORT.md). Version 0.4.0 edits symbolic music and projects it to MIDI and MusicXML. It has no audio renderer.
+**Phase 5 Audio Laboratory is available for local review.** See the [operator guide](docs/implementation/PHASE_5_AUDIO_LAB.md), [measured patches](docs/architecture/PHASE_5_ACOUSTICS.md) and [test results](docs/validation/PHASE_5_TEST_RESULTS.md). Version 0.5.0 adds offline C++ rendering with an eight-part reference project. Full studio qualification remains open, including physical loopback.
+
+**Earlier musical core** Run `uv sync --locked` and `uv run studio score --help`. See the [Phase 4 report](docs/validation/PHASE_4_COMPLETION_REPORT.md), [CLI examples](docs/implementation/CLI_REFERENCE.md), [Score IR](docs/implementation/SCORE_IR.md) and [foundation](docs/validation/PHASE_3_COMPLETION_REPORT.md). Version 0.4.0 edits symbolic music and projects it to MIDI and MusicXML. It has no audio renderer.
 
 The goal is a local-first, open-source professional music and film sound studio. Agents direct editable scores, Indian and Western performances, synthesis, recording, Foley, SFX, dialogue, mixing and mastering. A web DAW and interactive 3D rooms will share actual production events. The baseline requires no paid model API or premium instrument.
 

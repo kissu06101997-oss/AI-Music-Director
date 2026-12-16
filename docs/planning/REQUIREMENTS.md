@@ -56,8 +56,15 @@ R02, R20, R26, R29 and R32 retain their original gates. [D11](../decisions/READM
 
 R03 and R07 use [D12](../decisions/README.md) and [measured evidence](../validation/PHASE_4_TEST_RESULTS.md). R05 retains absolute clocks. R06 receives symbolic contracts only. R20/25/26 cover events and scoped revision recovery. R29 adds bounded local import paths. R30–32 retain the six CI jobs and dependency lock. R34 remains pending owner licensing. R35 receives only a dry binding test. Later requirements and deadlines remain unchanged.
 
-## Phase 5 readiness only
+## Phase 5 requirements and evidence
 
 D13 proposes [R08/09/11 gates](../implementation/AUDIO_QUALITY_VALIDATION.md), informed by R03/07 and R06/35. Preserve R20 and R25–29 for actual state, approvals, revision integrity, host neutrality and permissions. R22–24 are contract dependencies only. R30–34 guide packaging, test, resource and rights evidence. R10, R12–19, R21 and the remaining creative and production requirements keep their existing roadmap deadlines.
 
 Phase 5 authorization activates [D14](../decisions/README.md) for R08, R09, R11 and the R20, R25–26, R29, R34–35 dependencies. Exact bank, binary, rights, model and device identity constrain every claim. Missing containment, drift, stale state or unvalidated mappings keep the affected [gate](../implementation/AUDIO_QUALITY_VALIDATION.md) open.
+
+| Requirement | Implemented trace | Open dependency |
+|---|---|---|
+| Instruments (R08 and R35) | [Recall](../validation/R08.json), [acoustics](../architecture/PHASE_5_ACOUSTICS.md), [binding and revision](../validation/PHASE_5_REVISION.json) | Player review, extended maps and plugin instruments |
+| Hosts (R09 and R29) | [Isolated fixture results](../validation/R09.json) and [operator restrictions](../implementation/PHASE_5_AUDIO_LAB.md) | Native denial sandbox, external instrument qualification |
+| Rendering (R11 and R33) | [Audio](../validation/PHASE_5_AUDIO.json), [resource trials](../validation/PHASE_5_BENCHMARK.json), [device status](../validation/R11.json) | Physical digital pair, streaming and release backend selection |
+| State and evidence (R20, R22–26 and R34) | [Twin](../validation/PHASE_5_TWIN.json), [manifest](../validation/PHASE_5_OUTPUTS.json), [licensing](../licensing/PHASE_5_PRODUCTION_REVIEW.md) | Live and visible skew, release rights, distribution packaging |

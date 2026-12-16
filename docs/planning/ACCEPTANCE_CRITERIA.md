@@ -55,3 +55,5 @@ R03 compares [20 independent notation and performance projections](../validation
 The [Phase 5 checklist](../implementation/AUDIO_QUALITY_VALIDATION.md) decomposes R08/09/11 without replacing any threshold. The isolated piano and impulse experiments cannot pass those full gates. Physical loopback and installed plugin evidence must be recorded separately from ordinary CI.
 
 Phase 5 authorization activates [D14](../decisions/README.md) for R08, R09, R11 and the R20, R25–26, R29, R34–35 dependencies. Exact bank, binary, rights, model and device identity constrain every claim. Missing containment, drift, stale state or unvalidated mappings keep the affected [gate](../implementation/AUDIO_QUALITY_VALIDATION.md) open.
+
+The [production test record](../validation/PHASE_5_TEST_RESULTS.md) reports exact observed configurations. R08 passes for the eight offline mappings on the Windows station. R09 has a passing controlled effect matrix and open general-host requirements. R11 remains open until a physical digital pair passes. No criterion was waived.
