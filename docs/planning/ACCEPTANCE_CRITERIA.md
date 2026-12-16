@@ -45,3 +45,7 @@ Phase 2 passes documentation review when all 35 mappings resolve, the source dig
 ## Phase 3 measurement record
 
 [Results](../validation/PHASE_3_TEST_RESULTS.md) cover the local foundation rows R02/20/26/29/32. R20 local delivery uses writer commit return to reader callback. R29 covers trusted local capability checks, rejected writes and offline reference execution. Repeat security and latency qualification at each new transport or execution boundary.
+
+## Phase 4 evidence
+
+R03 compares [20 independent notation and performance projections](../validation/R03.json). R07 verifies [100 twice-compiled stress cases](../validation/R07.json) and a separate explicit exhaustion failure. Tests regenerate and compare both reports in memory. See [limits and procedures](../validation/PHASE_4_TEST_RESULTS.md). Symbolic binding qualifies the Phase 4 dry run only. R06 and R35 remain future gates.

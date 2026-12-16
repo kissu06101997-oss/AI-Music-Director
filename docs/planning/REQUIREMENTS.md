@@ -51,3 +51,7 @@ R01–R35 reproduce the mandatory coverage headings in order from the prior AI M
 ## Phase 3 evidence
 
 R02, R20, R26, R29 and R32 retain their original gates. [D11](../decisions/README.md) refines the implementation and the [test record](../validation/PHASE_3_TEST_RESULTS.md) maps results to those gates. See the [checklist](../implementation/PHASE_3_IMPLEMENTATION_PLAN.md) for supporting work toward later gates.
+
+## Phase 4 evidence
+
+R03 and R07 use [D12](../decisions/README.md) and [measured evidence](../validation/PHASE_4_TEST_RESULTS.md). R05 retains absolute clocks. R06 receives symbolic contracts only. R20/25/26 cover events and scoped revision recovery. R29 adds bounded local import paths. R30–32 retain the six CI jobs and dependency lock. R34 remains pending owner licensing. R35 receives only a dry binding test. Later requirements and deadlines remain unchanged.

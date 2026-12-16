@@ -1,4 +1,4 @@
-"""Check Phase 2 and 3 inventories, local links and coverage references."""
+"""Check Phase 2–4 inventories, local links and coverage references."""
 import hashlib
 import json
 from pathlib import Path
@@ -49,7 +49,22 @@ docs/implementation/CLI_REFERENCE.md
 docs/licensing/PHASE_3_DEPENDENCIES.md
 docs/validation/PHASE_3_TEST_RESULTS.md
 docs/validation/PHASE_3_COMPLETION_REPORT.md
+docs/implementation/PHASE_4_IMPLEMENTATION_PLAN.md
+docs/implementation/SCORE_IR.md
+docs/implementation/TEMPO_AND_METER.md
+docs/implementation/MUSICXML_INTERCHANGE.md
+docs/implementation/MIDI_INTERCHANGE.md
+docs/implementation/ARTICULATION_COMPILER.md
+docs/implementation/TRADITION_PROFILES.md
+docs/licensing/PHASE_4_DEPENDENCIES.md
+docs/validation/PHASE_4_TEST_RESULTS.md
+docs/validation/PHASE_4_COMPLETION_REPORT.md
 """.split()
+readiness = root / "docs/research/PHASE_4_READINESS_RESEARCH.md"
+if hashlib.sha256(readiness.read_bytes()).hexdigest() != (
+    "bb3e4a443979c339afe0dbcee81af65857ca6c08a7b77a4695b19e9e31b16e85"
+):
+    raise ValueError("Phase 4 research archive changed")
 source = root / "docs/research/PHASE_1_MASTER_RESEARCH.md"
 if hashlib.sha256(source.read_bytes()).hexdigest() != (
     "505217a7e5a68d08c3e69b33c66af6e6be13c39730ef25b282a47e238170d0ac"

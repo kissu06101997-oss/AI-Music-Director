@@ -21,3 +21,10 @@ Likelihood and impact are engineering estimates. H = high, M = medium. Owners ar
 ## D11 follow-up
 
 R02/20/26/29/32 local regression checks pass. Storage lead must test sustained WAL growth, orphan cleanup, hard-link availability and backup throughput before large sessions. Execution lead must measure deadlines and establish OS isolation before untrusted workers. Security lead must revalidate remote grants and egress before networking. If any boundary fails, keep it disabled and retain the trusted local workflow.
+
+## D12 follow-up
+
+- R03 interchange lead, medium likelihood and high impact. Third-party application behavior and hostile file handling remain unqualified. Keep reports and canonical snapshots. Validate additional editors and fuzz bounded parsers before public ingestion.
+- R07 performance lead, high likelihood of exhaustion in dense scores. Stop on unsafe allocation. Future routing or multiple ports need a separate test matrix.
+- R06/35 music lead, high impact. Expert musicians must review vocabulary, bends, playing constraints and real patch mapping before claims about idiomatic sound.
+- R20/26/29 storage lead, medium impact. Output publication and event commit cannot be atomic across two stores. Reconcile exported digests before retry after interruption. Keep the trusted local owner boundary.

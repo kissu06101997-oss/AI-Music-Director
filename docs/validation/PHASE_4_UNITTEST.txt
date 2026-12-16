@@ -1,0 +1,48 @@
+test_external_xml (tests.test_boundaries.Boundaries.test_external_xml) ... ok
+test_invariants (tests.test_boundaries.Boundaries.test_invariants) ... ok
+test_midi_external (tests.test_boundaries.Boundaries.test_midi_external) ... ok
+test_quantization_and_range (tests.test_boundaries.Boundaries.test_quantization_and_range) ... ok
+test_tradition_retention (tests.test_boundaries.Boundaries.test_tradition_retention) ... ok
+test_cli (tests.test_cli.CLI.test_cli) ... ok
+test_demo (tests.test_cli.CLI.test_demo) ... ok
+test_secret (tests.test_cli.CLI.test_secret) ... ok
+test_clock (tests.test_contracts.Contracts.test_clock) ... ok
+test_matrix (tests.test_contracts.Contracts.test_matrix) ... ok
+test_r03 (tests.test_corpus.Corpus.test_r03) ... ok
+test_approval (tests.test_jobs.Jobs.test_approval) ... ok
+test_cancel (tests.test_jobs.Jobs.test_cancel) ... ok
+test_graph (tests.test_jobs.Jobs.test_graph) ... ok
+test_retry (tests.test_jobs.Jobs.test_retry) ... ok
+test_worker_death (tests.test_jobs.Jobs.test_worker_death) ... ok
+test_bad_notes (tests.test_music.Music.test_bad_notes) ... ok
+test_maps (tests.test_music.Music.test_maps) ... ok
+test_migration (tests.test_music.Music.test_migration) ... ok
+test_profiles (tests.test_music.Music.test_profiles) ... ok
+test_music_cli (tests.test_musical_cli.Console.test_music_cli) ... ok
+test_cleanup (tests.test_performance.Performance.test_cleanup) ... ok
+test_dense_serialized_events (tests.test_performance.Performance.test_dense_serialized_events) ... ok
+test_exhaustion (tests.test_performance.Performance.test_exhaustion) ... ok
+test_smf (tests.test_performance.Performance.test_smf) ... ok
+test_swap (tests.test_performance.Performance.test_swap) ... ok
+test_event_collision (tests.test_recovery.Recovery.test_event_collision) ... ok
+test_first_publication (tests.test_recovery.Recovery.test_first_publication) ... ok
+test_link (tests.test_recovery.Recovery.test_link) ... ok
+test_nested (tests.test_recovery.Recovery.test_nested) ... ok
+test_offline (tests.test_recovery.Recovery.test_offline) ... ok
+test_scoped_edit_and_replay (tests.test_recovery.Recovery.test_scoped_edit_and_replay) ... ok
+test_stale_result (tests.test_recovery.Recovery.test_stale_result) ... ok
+test_unauthorized (tests.test_recovery.Recovery.test_unauthorized) ... ok
+test_crash (tests.test_store.Store.test_crash) ... ok
+test_events (tests.test_store.Store.test_events) ... ok
+test_grants (tests.test_store.Store.test_grants) ... ok
+test_revisions (tests.test_store.Store.test_revisions) ... ok
+test_rights (tests.test_store.Store.test_rights) ... ok
+test_r07 (tests.test_stress.Safety.test_r07) ... ok
+test_basic (tests.test_xml.Notation.test_basic) ... ok
+test_errors (tests.test_xml.Notation.test_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 18.272s
+
+OK
+local p95 ms 15.2008

@@ -18,3 +18,9 @@ Proposed for owner review on 2026-12-16. Each record states the pressure, select
 ## D11 | Phase 3 local durability and replay
 
 Implemented under D1/D2/D9/D10. R02/20/26/29/32 need real publication recovery before native audio. The Windows CI reader exceeded the latency gate with the rollback journal. Select SQLite WAL for new local projects, FULL synchronization and an online backup under a writer lock. Raw index copies can omit committed WAL frames. Require hard links for exclusive first publication. This narrows filesystem support and requires backup tests. Keep canonical JSON snapshots in SQLite with immutable hashed media and artifact blobs. Choose one worker slot and explicit queue runs over a daemon to avoid claiming unattended recovery. Narrow player edits by base and artifact and bind retry keys to actor and content. Revisit when testing multi-writer workflows, measured storage overhead, remote grants or native processes. See [evidence](../validation/PHASE_3_TEST_RESULTS.md).
+
+## D12 | Symbolic interchange and controller safety
+
+Phase 4 implements D3 without rewriting existing score/1.0 artifacts. Select a strict scoreIR/1.0 under music, with a deterministic legacy migration on read. Plain MusicXML and SMF files require a loss report. Embedding a private score dump would hide interoperability failures. The trade-off is that restoration of nonprojected fields requires the project. R03 therefore compares separate oracles and whole-document recovery.
+
+For R07 allocate channels per part for the full file and per live note through pedal release. This avoids ambiguous cross-track reuse and sacrifices density. Reject exhaustion explicitly. Reassess after R06 musician review or negotiated MIDI 2.0 capabilities. Keep R35 mock mappings outside canonical snapshots. No audio worker changes.

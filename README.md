@@ -1,7 +1,7 @@
 # AI-Music-Director
 Complete AI Music Director Studio
 
-**Phase 3 foundation is ready for review.** Install the local console with `uv sync --locked`, then run `uv run studio demo first-proof` once for a new project. See the [Phase 3 report](docs/validation/PHASE_3_COMPLETION_REPORT.md), [developer setup](docs/implementation/CORE_INFRASTRUCTURE.md) and [CLI reference](docs/implementation/CLI_REFERENCE.md).
+**Phase 4 musical core is ready for review.** Run `uv sync --locked` and `uv run studio score --help`. See the [Phase 4 report](docs/validation/PHASE_4_COMPLETION_REPORT.md), [CLI examples](docs/implementation/CLI_REFERENCE.md), [Score IR](docs/implementation/SCORE_IR.md) and [foundation](docs/validation/PHASE_3_COMPLETION_REPORT.md). Version 0.4.0 edits symbolic music and projects it to MIDI and MusicXML. It has no audio renderer.
 
 The goal is a local-first, open-source professional music and film sound studio. Agents direct editable scores, Indian and Western performances, synthesis, recording, Foley, SFX, dialogue, mixing and mastering. A web DAW and interactive 3D rooms will share actual production events. The baseline requires no paid model API or premium instrument.
 
