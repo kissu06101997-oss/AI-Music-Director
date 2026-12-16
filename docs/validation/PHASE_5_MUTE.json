@@ -1,0 +1,71 @@
+{
+  "scope": "EveningCourtyardFinal dry unity graph. Zero PCM replaces each muted path. No sends or live mute switch.",
+  "frames": 4032000,
+  "rate": 48000,
+  "worker": {
+    "binary": "e6b5453667a8bcf4897a7c91be5f3d27ffd7ea7bb15e561c95eaf3cce17333b3",
+    "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+    "options": [
+      "/nologo",
+      "/std:c++20",
+      "/O2",
+      "/EHsc",
+      "/MT",
+      "/utf-8",
+      "/Fe:engine.exe",
+      "psapi.lib"
+    ],
+    "source": "2afbfa2a30edfeddfd0c016516571e496619ba19b7c2db9362821f294757f045",
+    "system": "Windows-11-10.0.26300-SP0"
+  },
+  "checks": {
+    "Bass": {
+      "source": "f5a575bc21d62967d923718a8f7204b26eb7db97d893003771949d5ac6594967",
+      "solo": "f5a575bc21d62967d923718a8f7204b26eb7db97d893003771949d5ac6594967",
+      "muted": "69bc723fc38c16de9ebab86f25670092373450f807e47c9b9cf747b658b3e6eb",
+      "omitted": "69bc723fc38c16de9ebab86f25670092373450f807e47c9b9cf747b658b3e6eb"
+    },
+    "Cello": {
+      "source": "6a798993c7a416e9a0be54c2f7b9b50e5fedf03f74537b3a6bdd45773f5daa0e",
+      "solo": "6a798993c7a416e9a0be54c2f7b9b50e5fedf03f74537b3a6bdd45773f5daa0e",
+      "muted": "b09b72aeac6a1dbeb1684c171831cb9d51c7fcd131be413c880c4ef63cba74da",
+      "omitted": "b09b72aeac6a1dbeb1684c171831cb9d51c7fcd131be413c880c4ef63cba74da"
+    },
+    "Percussion": {
+      "source": "c4c4559f179a8ecb920b6474a7a64e7f38354d7dd5bfa3e21b34e7b3e31193e0",
+      "solo": "c4c4559f179a8ecb920b6474a7a64e7f38354d7dd5bfa3e21b34e7b3e31193e0",
+      "muted": "d53765bf8c0272f7f555027b76ca54acb060bf1ccd8d5b96360a82f348c24606",
+      "omitted": "d53765bf8c0272f7f555027b76ca54acb060bf1ccd8d5b96360a82f348c24606"
+    },
+    "Piano": {
+      "source": "c159043a58c1f70f9919ae3bee82b391eec542b8a820d29e1f6e00e9d324f5dd",
+      "solo": "c159043a58c1f70f9919ae3bee82b391eec542b8a820d29e1f6e00e9d324f5dd",
+      "muted": "1131c1fc88ff678888d7a763e19fcb8949fba0911fe35112b06010990d6ee2e4",
+      "omitted": "1131c1fc88ff678888d7a763e19fcb8949fba0911fe35112b06010990d6ee2e4"
+    },
+    "Synth": {
+      "source": "7bc9776501c23b55357456471e661d470386ee82f5125821fd2c52378e317322",
+      "solo": "7bc9776501c23b55357456471e661d470386ee82f5125821fd2c52378e317322",
+      "muted": "13648ee776b038bdc7f88248900a75cc83108cb94cb32d18c7ccf9758aa1f71a",
+      "omitted": "13648ee776b038bdc7f88248900a75cc83108cb94cb32d18c7ccf9758aa1f71a"
+    },
+    "Tabla": {
+      "source": "18b6230ad7477a48df33ca3fc5e1ce6290f573d358bf640b6fd2060fd4602fd9",
+      "solo": "18b6230ad7477a48df33ca3fc5e1ce6290f573d358bf640b6fd2060fd4602fd9",
+      "muted": "612196a80cc13f7f6bddeb21f59c923276b5a8f05a2004a0dbe61690b6786bf2",
+      "omitted": "612196a80cc13f7f6bddeb21f59c923276b5a8f05a2004a0dbe61690b6786bf2"
+    },
+    "Veena": {
+      "source": "0d40d104263727d0d9e91c54ddb25585b8c802e5cb2ab3c5a19c57cbea5379db",
+      "solo": "0d40d104263727d0d9e91c54ddb25585b8c802e5cb2ab3c5a19c57cbea5379db",
+      "muted": "10e25ab2926d87f26fa9ca59fd5cf5b43d22699920ee28d89c357b5d78445711",
+      "omitted": "10e25ab2926d87f26fa9ca59fd5cf5b43d22699920ee28d89c357b5d78445711"
+    },
+    "Violin": {
+      "source": "05d2253bb2f02daed631b23ad1960c07579524794d3e17310b30d2e416a18294",
+      "solo": "05d2253bb2f02daed631b23ad1960c07579524794d3e17310b30d2e416a18294",
+      "muted": "b081dc21797c3f77995a4fe6a14d354c0b73a088d0c53c54d03e8d7987dedd8a",
+      "omitted": "b081dc21797c3f77995a4fe6a14d354c0b73a088d0c53c54d03e8d7987dedd8a"
+    }
+  }
+}

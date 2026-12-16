@@ -68,3 +68,7 @@ Phase 5 authorization activates [D14](../decisions/README.md) for R08, R09, R11 
 | Hosts (R09 and R29) | [Isolated fixture results](../validation/R09.json) and [operator restrictions](../implementation/PHASE_5_AUDIO_LAB.md) | Native denial sandbox, external instrument qualification |
 | Rendering (R11 and R33) | [Audio](../validation/PHASE_5_AUDIO.json), [resource trials](../validation/PHASE_5_BENCHMARK.json), [device status](../validation/R11.json) | Physical digital pair, streaming and release backend selection |
 | State and evidence (R20, R22–26 and R34) | [Twin](../validation/PHASE_5_TWIN.json), [manifest](../validation/PHASE_5_OUTPUTS.json), [licensing](../licensing/PHASE_5_PRODUCTION_REVIEW.md) | Live and visible skew, release rights, distribution packaging |
+
+### D15 qualification update
+
+R08 and R35 retain editable, score-preserving mappings for all eight patches. R09 and R29 require scoped instrument identity, independent control checks and recovery. R11 and R33 distinguish process loopback, actual device timing and offline performance. R20, R22–26 and R34 retain the applied-state, event, revision and provenance boundaries. See the [gate ledger](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md).

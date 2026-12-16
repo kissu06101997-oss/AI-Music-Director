@@ -44,3 +44,26 @@ The stable synth A4 measured 440.000 Hz using interpolated positive crossings in
 ### Recovery and limits
 
 Tests cover stale hashes, approval binding, seven inventory states, missing assets, invalid articulations, stale transport epochs, grant denial with no export, non-finite audio, expired leases, simulated disk-full failure, in-flight cancellation with no successful event, worker faults, reopen and exact restore. No power-cut or physical disk exhaustion was induced. All numerical measurements are technical results. No human listening panel, player calibration, hidden duplicate scoring or professional approval occurred.
+
+## Final qualification from f0a5378
+
+Windows 11 AMD64, CPython 3.14.4. Baseline 51 tests in 28.160 s. New study, bol and missing-action regressions bring the suite to **54 passed in 27.703 s**, local p95 15.8449 ms. Doctor, Ruff checks and format, mypy, source integrity, media probe, document inventory, wheel and diff checks passed. Verified 28 original file hashes and [92 final files](PHASE_5_FINAL_FILES.json). No human results. The [full ledger](PHASE_5_FINAL_QUALIFICATION_REPORT.md) identifies incomplete coverage.
+
+[02377af](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49758773453) had two cancelled macOS jobs. The [worker timing correction](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49761644147), [chord assertions](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49763658116) and [recovery evidence](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49764563261) each passed Windows, macOS and Ubuntu on Python 3.12 and 3.14. Instrument and effect builds run on 3.14 only. See [per-platform evidence](R09_INSTRUMENTS.json). No Linux or macOS hardware or sample-bank qualification. The terminal handoff records the final documentation push and CI separately.
+
+### Performance and recovery
+
+[Measured stress](PHASE_5_STABILITY.json) includes 19 prints. The 604 s synth file (600 s score plus 4 s drain, 28,992,000 frames) took 5.030 s worker wall, 5.207 s including the print wrapper, 4.859 s process CPU and 5820 KiB peak worker memory. Worker wall/audio 0.00833, about 120× real time offline. The 64-voice trial took 0.958 s wall and 0.938 s CPU with 3664 KiB peak, 1.9865 ms block p99 and 2.4273 ms max. A 65th simultaneous voice failed explicitly. Two trials each at 1, 2 and 4 workers took 2.262/2.164, 2.225/2.260 and 2.304/2.380 s respectively. Jobs add Veena, Cello, then Tabla and Violin. They do different work so these numbers cannot establish linear scaling.
+
+Use the updated stress file for Windows CPU. Earlier MSVC clock fields in archived evidence report elapsed time. Commit 04e31a0 switched to kernel plus user time. All 19 stress PCM results matched 552935d. Earlier float masters and [recall](R08_FINAL.json) retain their actual pre-telemetry binary digests. Rebuilding invalidates old bindings. First and repeated launches do not control the OS cache. Read counters include process I/O. No device callback p99, real streaming, hardware cache miss or release soak claim.
+
+[Interrupt test](PHASE_5_INTERRUPTION.json) cancelled after 40,960 of 7,680,000 PCM bytes. The worker was killed by the supervisor, reopen validated the unchanged snapshot without a partial print and the new take matched the uninterrupted hash. [Dry graph](PHASE_5_MUTE.json) checked all eight stems in solo, muted and omitted configurations. Each solo equals its decoded source and all muted hashes equal the corresponding seven-input sum. These are offline graph tests, excluding live mute switching.
+
+### Reproduction
+
+Use a clean scratch checkout with the [approved bank and tools](../implementation/PHASE_5_AUDIO_LAB.md). Keep the preserved listening folders untouched. Build via `uv run --locked python -m studio.build_audio`. Run these Python modules with `uv run --locked python -m` unless specified.
+
+1. For before prints use the original f0a5378 engine, bank and mapping with the new study harness, then run `tests.acoustic_lab Before`. With the qualified build run `tests.acoustic_lab Final`. For exact binary provenance see the saved QC records.
+2. Run `tests.reference_lab EveningCourtyardFinal` then `tests.listening_lab`. The latter generates the listening set, independent decode checks and two-rate R08 recall. Use `tests.mute_lab` for the dry leakage matrix. Output names must be fresh.
+3. With the [reviewed reference previews](../licensing/PHASE_5_QUALIFICATION.md) at .local/dha.mp3 and .local/veena.mp3, run `python -X utf8 -m tests.acoustic_metrics` in a local NumPy environment. [Measured data](PHASE_5_ACOUSTIC_MEASUREMENTS.json) and [interpretation](PHASE_5_ACOUSTIC_FIDELITY.md) are separate.
+4. Run `tests.soak_lab` and `tests.interrupt_lab`. [Host and recording instructions](PHASE_5_PLUGIN_MATRIX.md) give the opt-in native procedures. Do not use microphones or existing output folders.

@@ -32,3 +32,9 @@ Retain D1–D12. Prefer an external FluidSynth reference and separate C++20 grap
 ## D14 | R08/09/11 scoped laboratory
 
 Activate D13 under the production authorization. Use exact reviewed local assets and self-built C++20 binaries. Prefer a small original PCM zone player, subtractive synth and instrument-specific modal models while sfizz, Surge and specialist instruments remain unqualified. Trade limited coverage for reproducible native frame execution without adding a runtime library. Reject arbitrary external code and missing mappings. Keep controller state and rendering separate. Gate additional host and device tuples independently. Require level, pitch, recall, loopback and musician evidence before broader claims. Preserve all commercial and spatial options.
+
+## D15 | R08/09/11 evidence boundaries
+
+Keep R08 changes in the versioned playback plan. Zone corrections leave the score and source WAVs intact. Existing notes remain valid. Rebuild bindings for the current engine and retain previous prints for comparison. For example a tabla stroke with bol Ge can have a CC1 pressure curve. Reject unknown bols and absent actions before dispatch. Never silently reinterpret an old receipt.
+
+For R09 use reviewed original DSP behind pinned, disposable adapters plus the system DLS instrument. This limits compatibility but lets the lab measure actual chord output and recover state without importing unknown code. Refuse external paths until native containment is tested. For R11 choose process-only WASAPI to avoid capturing unrelated audio. Report physical latency and driver counters separately. Use process CPU accounting on Windows. See [qualification and remaining gates](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) and [source terms](../licensing/PHASE_5_QUALIFICATION.md).
