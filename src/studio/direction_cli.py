@@ -11,13 +11,27 @@ from .store import Project, owner
 
 def add_direction(groups):
     verbs = groups.add_parser("director").add_subparsers(dest="verb", required=True)
-    for verb in ("brief", "compose", "inspect", "feedback", "review"):
+    for verb in (
+        "brief",
+        "compose",
+        "inspect",
+        "feedback",
+        "review",
+        "produce",
+        "annotate",
+        "export",
+        "build-console",
+    ):
         cmd = verbs.add_parser(verb)
+        if verb == "build-console":
+            continue
         cmd.add_argument("project")
         if verb != "inspect":
             cmd.add_argument("--base", required=True)
-        if verb in ("brief", "compose", "feedback"):
+        if verb in ("brief", "compose", "feedback", "produce"):
             cmd.add_argument("--request-id", required=True)
+        if verb == "produce":
+            cmd.add_argument("--graph", action="store_true")
         if verb == "compose":
             cmd.add_argument("--choice", type=int, choices=[0, 1], required=True)
             cmd.add_argument("--draft", action="store_true")
@@ -71,11 +85,35 @@ def inspect(p):
     scopes = [plan_scope(p, base, k) for k in range(2)] if "plans" in info else []
     if "audit" in info:
         scopes.append("originality:" + fingerprint(info["audit"]))
+    if "master.Master" in artifacts and "print" in artifacts:
+        from .audio_service import read_json
+        from .production import candidate, review_scope
+
+        src = read_json(p, artifacts["master.provenance"])
+        if (
+            src["print"] == artifacts["print"]
+            and artifacts["music"] == read_json(p, artifacts["print"])["score"]
+        ):
+            info["candidate"] = candidate(p, base)
+            scopes.append(review_scope(p, base))
     return {"base": base, "scopes": scopes, "records": info}
 
 
 def direction_command(root, a):
+    from .production import annotate, export_candidate, produce
+
+    if a.verb == "build-console":
+        from .audio_service import BUILD
+        from .build_audio import compile_native
+
+        return compile_native(BUILD, "console")
     with Project(root, a.project, owner(a.project)) as p:
+        if a.verb == "produce":
+            return produce(p, a.base, a.request_id, read_input() if a.graph else None)
+        if a.verb == "annotate":
+            return annotate(p, a.base, read_input())
+        if a.verb == "export":
+            return export_candidate(p, a.base)
         if a.verb == "inspect":
             return inspect(p)
         if a.verb == "review":

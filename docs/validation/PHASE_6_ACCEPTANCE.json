@@ -1,0 +1,2115 @@
+{
+  "scope": "local offline drafts, no panel approval",
+  "productions": {
+    "LanternRiver": {
+      "validation": {
+        "revisions": 10,
+        "events": 335,
+        "head": "ca1e04d039854ec485e5a12299fcc155"
+      },
+      "roles": [
+        {
+          "reviewer": "operator",
+          "role": "Executive Studio Orchestrator",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "e930246f3d95dfa52cbaa026cfe86c8d779cb393169468f55f90a03ba59b52f2",
+              "output": "bda096f594ca050813fc49443af2eb88fc3cca9b5d65acfa5587b49299d5edb4",
+              "reviewer": "operator",
+              "role": "Executive Studio Orchestrator",
+              "task": "assign"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Chief Music Director",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "5aa5672d09602f9d74f39bf6bf1ed6e6500b83fdb57700d6ba503e396a6eee1d",
+              "output": "412a3b2ef9fc416fbd71a7be230b7159d9fd657fa1e7cdb7b4a2e4e7ba06262f",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "brief"
+            },
+            {
+              "execution": "deterministic",
+              "input": "609603e0bc48fd1673953f8b9e81383be5536578394e00d236cefe4fc75947b7",
+              "output": "3d2a7f858f72cc8cdf62773c99803ca00ff8aae81b0369a82960f2f3012d95e6",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "plans"
+            },
+            {
+              "execution": "deterministic",
+              "input": "c6d9d28b5a1bf35c807de7d3459a09122f3a27f6c2e0064d0b4deb019ed08ec7",
+              "output": "5299c3fb466a8af399c64e5db060129a5938333f0ef5337c2c019225f17e1d98",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "choice"
+            },
+            {
+              "execution": "deterministic",
+              "input": "0cfaccdb58383c20ed0976e96113a5d6af7940a668c745634c1eba20ff01f1a5",
+              "output": "4051301077cc1130bf09e39e529859ea6f7533897585ff42304fd935269abaa1",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "assess"
+            },
+            {
+              "execution": "deterministic",
+              "input": "b07af126c4c437dec7dc5b6d7db8c601bdcf004a80734c435f7176dd8ff6a1ae",
+              "output": "4051301077cc1130bf09e39e529859ea6f7533897585ff42304fd935269abaa1",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "assess"
+            },
+            {
+              "execution": "deterministic",
+              "input": "472ad698bdcdaab6e72e573aad3bbbd0d1f11d1c08e1dd1132c193760deb0eb0",
+              "output": "4051301077cc1130bf09e39e529859ea6f7533897585ff42304fd935269abaa1",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "assess"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Reference Researcher",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "0d64701307f78cec6397482721c8b1c7e731a8dad772d24f41b7e8e82f309d9b",
+              "output": "c75ba5ec3f24265c053d4c2080522b2030dc2d969a813956078834d7e910a507",
+              "reviewer": "Chief Music Director",
+              "role": "Reference Researcher",
+              "task": "research"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Spotting Director",
+          "skip": "no picture",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Composer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "1453c9822c5180305e610ae71f6a3628d7dc47186877782c3937e521ce3a0c16",
+              "output": "c9e1dde160f8622099ec4cf588614578a66b115a637409103b0cb49f32f2420c",
+              "reviewer": "Chief Music Director",
+              "role": "Composer",
+              "task": "theme"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Orchestrator",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "7dff4ffddbaff9121aa811850569014e7566e711f6b1dc96859e602cac5a5ea1",
+              "output": "fe51cf10f19f1b735e13fe1f142c6123edf3490a9ec6905f71b2493ce0619777",
+              "reviewer": "Chief Music Director",
+              "role": "Orchestrator",
+              "task": "arrangement"
+            },
+            {
+              "execution": "deterministic",
+              "input": "62d65f450e3b9f8d0f8494bcf6500cba2d3e8a7cf7abff27a80b026b7c295743",
+              "output": "3c54805c17053e960f00b6334c0489a46efbe41913d9e2dde5c1d4bcc0f2ab07",
+              "reviewer": "Chief Music Director",
+              "role": "Orchestrator",
+              "task": "score"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Conductor",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "7dd1a6aac367b9d69d41e6c8b4a3e7f64fceec02cbf50eb0d4dc2e0c04ce3c20",
+              "output": "9cde3459ff88574447637fc09ee0a19f86616ec6b922c0ba19d5444c3a428e07",
+              "reviewer": "Chief Music Director",
+              "role": "Conductor",
+              "task": "conductor"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Instrument Supervisors",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "6e84319d76c0652a9759c643179a0cfece99b4e2bf4a9c6eef92bf440a744714",
+              "output": "459c583814466e9ced531d3b6a8f362f22fd484cab195d8cb0f19b6e2a341d79",
+              "reviewer": "Chief Music Director",
+              "role": "Instrument Supervisors",
+              "task": "capabilities"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Virtual Performer Agents",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "0662cdb0be2be2f9038659e14ee9a90f652b263bd87ebfc880fe536d2adfc43f",
+              "output": "4a6041c4d856201af3db92c9736695f3676ab7f535d080246848f81ed1bf549b",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Piano"
+            },
+            {
+              "execution": "deterministic",
+              "input": "30b6224f13c9c056375ef98978d4a49ae691b8752abf45f31cb4dfdbfe5a74de",
+              "output": "d289c890d6ac0c4c89b5c2c6ee7a1c6c688afc4bda18719e23cb149f456552d6",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Violin"
+            },
+            {
+              "execution": "deterministic",
+              "input": "352c945ba140adb258c80a23a9d929fb349fa489073ea1b83e31f3ed9a1ab71a",
+              "output": "6ea3d324881ee649e9782fef2ae2f76597df9b242037f0a594d3078e7af68982",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Cello"
+            },
+            {
+              "execution": "deterministic",
+              "input": "479177fb1ae210b2092a446e15720d5f0d30f2c64dd9454d691af6be2cf2b2e3",
+              "output": "cbe5da0dfc7e0885db572ed3b840c9457a555eaa1466cbf5224560ff502cafee",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Bass"
+            },
+            {
+              "execution": "deterministic",
+              "input": "17127fd9870225446916cb8b1f58f36b26cea4c47fe2e15d3f24c8dd4f4e1340",
+              "output": "2310187bf275b0782b759221f2968a9dd1c32ccfe8a4af52bb9f2168d69e75d4",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Percussion"
+            },
+            {
+              "execution": "deterministic",
+              "input": "a7939c538ecb5d2fe68f427238f36f14ae7298054c7577873aceb244bfeda552",
+              "output": "e4d77d8518c94425dc1ffcb089c2d0428615e7251f112aac3f70581417d2971f",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Synth"
+            },
+            {
+              "execution": "deterministic",
+              "input": "ee2ae059cd5735db549941234419a341e257ee388842b2418ead5f21b9f4a219",
+              "output": "98c4de12ebef01395ef2eb223c91593cd04944c6ede75a5cc14e8ec4e2d1dab7",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Tabla"
+            },
+            {
+              "execution": "deterministic",
+              "input": "ee10bab7d2d0b9fb7d6ed65515c1629352396c187b0aa0bf4b1ab1167a2f8067",
+              "output": "58e78cca5f77b8291ad09dc534578c570abd903c20e6ed4fa0a987e4ad895ce7",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Veena"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Sound Designer",
+          "skip": "no design brief",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Foley Director",
+          "skip": "no Foley",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Foley Performers",
+          "skip": "no Foley",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Dialogue Editor",
+          "skip": "no dialogue",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Recording Engineer",
+          "skip": "offline software only",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Mix Engineer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "7c57e91440c76dc1090ca0f5ff815bd0220c20e3c4ecdda08159831d7c65f2bd",
+              "output": "2ae8b97766cf99f06350b4aeac54837ec59771abcd9a8427b0f0ea8d2231643f",
+              "reviewer": "Chief Music Director",
+              "role": "Mix Engineer",
+              "task": "blend"
+            },
+            {
+              "execution": "deterministic",
+              "input": "6dece1948a726da762a1af2c52d307ab9c9778c171854c50528fc54d3d052fa9",
+              "output": "9638406c4ab8317065e4c0ee45df8afd29e024eb856816365022d2690cf93ad6",
+              "reviewer": "Chief Music Director",
+              "role": "Mix Engineer",
+              "task": "blend"
+            },
+            {
+              "execution": "deterministic",
+              "input": "743907730ed62a283dfd978a25ec08e70454e32d4611847a313ba5005a20712e",
+              "output": "8d5193bac31f332395181718301d6b2bc1d8bb7d79258b18240de0041397c898",
+              "reviewer": "Chief Music Director",
+              "role": "Mix Engineer",
+              "task": "blend"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Spatial Audio Director",
+          "skip": "stereo only",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Mastering Engineer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "cc029045b079c5af0db9c4ded62244fa7f8077a75c9efcf19234a4e7c79689c6",
+              "output": "3d3d04c59e983b4240b76edd38ad369e47945bb525a83859b7cad5992487dddb",
+              "reviewer": "Chief Music Director",
+              "role": "Mastering Engineer",
+              "task": "finish"
+            },
+            {
+              "execution": "deterministic",
+              "input": "3dba6f90b3df494f700d42c750d62f7189889b0ebde3892baf9b327afa4194da",
+              "output": "3d3d04c59e983b4240b76edd38ad369e47945bb525a83859b7cad5992487dddb",
+              "reviewer": "Chief Music Director",
+              "role": "Mastering Engineer",
+              "task": "finish"
+            },
+            {
+              "execution": "deterministic",
+              "input": "8ef764e4eed6694eaf82ca5f8058623fadf40f38b16eab3c61b99b517c831a02",
+              "output": "659ec23e74d80f634f463ec9fd2c6b7d7b262d9fbaaed19cea6b85337d8d1814",
+              "reviewer": "Chief Music Director",
+              "role": "Mastering Engineer",
+              "task": "finish"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Musicologist / QA",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "4bca7a733ffddac6d5c97cf81049ae1938d2ff36ef5d72f71fe8442daf5fa926",
+              "output": "fb2535bfbecab274d5ab313ac458de030ad67591cf7982c3b160b597be246ac4",
+              "reviewer": "operator",
+              "role": "Musicologist / QA",
+              "task": "constraints"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Originality Auditor",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "f72594f15b7b44e9ccce79638f96118e36f8de4122fdbbb6a1a1318ee8bb9eee",
+              "output": "9aea2e2ce94ccc81a7c7479e793581628d8f683753def569201775d22dd86956",
+              "reviewer": "operator",
+              "role": "Originality Auditor",
+              "task": "audit"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Technical QC Agent",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "f858765eb3a4b2363bb668ff7ffb8997fd8567837b25fb0ea19e8e7ab9c84efb",
+              "output": "224ecd3824afe6d937b400c785c19ddb665ab2b51292e45a91f3d7146dd621fa",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "analysis"
+            },
+            {
+              "execution": "deterministic",
+              "input": "2b82a063d7a0fe91fb995469b72fdf3ea5c4bfe2c8204daed7117d100bb50e66",
+              "output": "1efa03aa0a8430af360f41e49c09147f958e55b50891568f623cff5394155ef3",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "verify"
+            },
+            {
+              "execution": "deterministic",
+              "input": "9b25c37fdde3d345cfccc4ed8099ed55ee686abbf47d281871f88cdefdb5d1b2",
+              "output": "180c313fce833f68f01904f7d251250e1b54a6f64535455d7767abbae8bd7261",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "analysis"
+            },
+            {
+              "execution": "deterministic",
+              "input": "6fd41ddf7c5bfdbd17092f99276801c472ed761e2506edc65804571260747012",
+              "output": "1efa03aa0a8430af360f41e49c09147f958e55b50891568f623cff5394155ef3",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "verify"
+            },
+            {
+              "execution": "deterministic",
+              "input": "d2c5c6fd5f997c0800e36b43f2f7628352e5a33f4435f50c57c9fe3459f0c207",
+              "output": "26d9c930961a15d42ef4d84eee0a2cffe605192cd0c7da0036fa8fe53d9f72d5",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "analysis"
+            },
+            {
+              "execution": "deterministic",
+              "input": "cde56fdd6a91e7a065cd8754e2d9be94a5ad59449ebc830a5350fd454c4d7acd",
+              "output": "a6834ac806be8cf335a97e68aaebe2a8eb51398a776e9838d3e0ea0f32500c3e",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "verify"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Provenance Agent",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "6647b605b623283f96b1af0ef05e79646c860626da66e4a073b00b8380deac12",
+              "output": "96850f96039b67874d9154a802b05db7382f27a7a13780270a9b6103063e1cca",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "lineage"
+            },
+            {
+              "execution": "deterministic",
+              "input": "6ad1bef747410450fb833ee8587e52354683d51381120ad3b84b15ca92ce9122",
+              "output": "5fbabc50031753d9996c458e96ec7ad142a65c5bc31db21c1aa93b7b82f8fb1f",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "provenance"
+            },
+            {
+              "execution": "deterministic",
+              "input": "d1f459fd15e11d3a93a1791821b905597cc855c8409ad7937bfa611b6ea24335",
+              "output": "6ae015693cf5eab1b0e75424df183040b00164c9ee7aceec7fef775d56546e18",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "provenance"
+            },
+            {
+              "execution": "deterministic",
+              "input": "b55b448cd0375dd3b6b431fc01c0e89d86049ec42b0bbe750a0ce9c0eb85112f",
+              "output": "5be752016ea04cc9b0892472f2a6bb89b257a2254226e82af64ffd83de1a1fbb",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "provenance"
+            }
+          ]
+        }
+      ],
+      "original": {
+        "revision": "70402335c3ec4d679a316dd8ff3197e2",
+        "notes": 888,
+        "source": "3c54805c17053e960f00b6334c0489a46efbe41913d9e2dde5c1d4bcc0f2ab07",
+        "parts": {
+          "Piano": "4a6041c4d856201af3db92c9736695f3676ab7f535d080246848f81ed1bf549b",
+          "Violin": "d289c890d6ac0c4c89b5c2c6ee7a1c6c688afc4bda18719e23cb149f456552d6",
+          "Cello": "6ea3d324881ee649e9782fef2ae2f76597df9b242037f0a594d3078e7af68982",
+          "Bass": "cbe5da0dfc7e0885db572ed3b840c9457a555eaa1466cbf5224560ff502cafee",
+          "Percussion": "2310187bf275b0782b759221f2968a9dd1c32ccfe8a4af52bb9f2168d69e75d4",
+          "Synth": "e4d77d8518c94425dc1ffcb089c2d0428615e7251f112aac3f70581417d2971f",
+          "Tabla": "98c4de12ebef01395ef2eb223c91593cd04944c6ede75a5cc14e8ec4e2d1dab7",
+          "Veena": "58e78cca5f77b8291ad09dc534578c570abd903c20e6ed4fa0a987e4ad895ce7"
+        },
+        "stems": {
+          "Bass": "4faf6a29f1e8db0a6d607125c2966b1f2eb6828ead201d305e59ade606cc0dde",
+          "Cello": "a7184b5ce5087030a6aebdc3f8ad4afe18bcf92ae3e4375add35154177651958",
+          "Percussion": "790964fda9070f9149e0596a836fbea923001e5687f50b4783313c4d4cc2327a",
+          "Piano": "974d2fdffc5314ec6adb9f91601b56405ac528f7013c029ba98b58614a8f4519",
+          "Reference": "db09f5fb2544e12f78377f2f146133aa1a681368201df9f06a804cd2e7588eb0",
+          "Synth": "a2a5977ec502d8306de3c17efff30282cebf513767f586575a860ac99c3a1605",
+          "Tabla": "86b20a86cce94fed1306c732f5270c96851b311ef542b6c35e86e432d2ede9d1",
+          "Veena": "1d5dbb2c64f3fb2e5eb79e498555f8dfad94ab4ca109569cf02dc1c98c6b38c2",
+          "Violin": "fdb268f8e1c346356fd5d5c715955015b97052efa64f91b759a7049e4d09982c"
+        },
+        "programFrames": 5760000,
+        "tail": 192000,
+        "master": "4ed2d16b6f9db72e5e45365fc55ae9d6b92370c98ed6af7bde5bc3a8cacb30f2",
+        "console": {
+          "dc": [
+            0.000773948252457536,
+            0.000953264507236639
+          ],
+          "frames": 5952000,
+          "graph": "08714728a2e71137ea47235fea9273d6efb5ef48b45c61e110b0ef2aa3c1c41e",
+          "lastTwoSeconds": 5.71265585494112e-15,
+          "maxReduction": 0.24,
+          "pcm": {
+            "Bed": "6b950e6a16141276bc5b20af3bfa9c96c9220d5fbf61b5318a2d59a5f389cc43",
+            "Foreground": "0d444cacbfa5727a16d1440f7d7f67f506322d902faf22a2e705fb95880515b1",
+            "Premaster": "28837de21d5ed4caf29ece057c5b795574724201c96c4b6a45cae35c9d46198f",
+            "Room": "101d3692bb47ae779e44be0f8bbe053da24139f143cab8bd7f2aff9052316925"
+          },
+          "peak": 0.21635452464536,
+          "residualPeakDB": -156.8113634349829,
+          "wallMs": 1159.441,
+          "worker": {
+            "binary": "4fb571b5b1e7f4197b609ff4174ca9900886d8b5997af76bdbd6e35f329598bb",
+            "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+            "options": [
+              "/nologo",
+              "/std:c++20",
+              "/O2",
+              "/EHsc",
+              "/MT",
+              "/utf-8",
+              "/Fe:console.exe",
+              "psapi.lib"
+            ],
+            "source": "5b3272969721d13c1423da30ae308894522970fd08e6cb44f02f3e0d9b2a37aa",
+            "system": "Windows-11-10.0.26300-SP0"
+          }
+        },
+        "qc": {
+          "cleanMeter": {
+            "integratedLUFS": -30.8,
+            "maxMomentaryLUFS": -25.3,
+            "maxShortLUFS": -27.7,
+            "rangeLU": 5.3,
+            "truePeakDBTP": -13.4
+          },
+          "complete": true,
+          "container": [
+            "wav",
+            "pcm_s24le",
+            48000,
+            2,
+            24
+          ],
+          "dropouts": 0,
+          "expected": 5952000,
+          "filters": [
+            "highpass=f=18:p=2",
+            "volume=7.800000000000001dB:precision=double",
+            "aresample=48000:osf=s32:output_sample_bits=24:dither_method=triangular"
+          ],
+          "frames": 5952000,
+          "integratedLUFS": -23.0,
+          "invalid": 0,
+          "maxMomentaryLUFS": -17.5,
+          "maxShortLUFS": -19.9,
+          "origin": 0,
+          "peak": 0.21635452464536,
+          "profile": "broadcast-stereo-48/1.0",
+          "provenance": true,
+          "rangeLU": 5.3,
+          "residualPeakDB": -156.8113634349829,
+          "rights": true,
+          "tools": {
+            "ffmpeg": "57c56e369d5b4873b4d93fc1a1d833cb7cd8bc9325c14b05c34ce60b22842d8a",
+            "ffprobe": "afe05347caaabe479b3c4eae71992b6ec1e11c57266a1d665deb0f9fe9847208"
+          },
+          "truePeakDBTP": -5.6
+        },
+        "report": {
+          "corrections": [],
+          "decision": "ready for listening",
+          "humanAcceptance": false,
+          "technical": "technical candidate"
+        },
+        "actions": 4472,
+        "midi": "4d0717a3f49d67a31762fd30134123584e69e0d64b61486553df71c3a08768e3",
+        "xml": "e9903797a48ef7ed74f4754d4c738e4a7ba3a19bc986e2c34fa9b0a72be9b1ed"
+      },
+      "revised": {
+        "revision": "37bc887624a148c18c294b38bf989dd1",
+        "notes": 888,
+        "source": "86c5195a583988ad04220bfc133d92dab1dd218945d9fea5c7a6c05089b95e61",
+        "parts": {
+          "Piano": "4a6041c4d856201af3db92c9736695f3676ab7f535d080246848f81ed1bf549b",
+          "Violin": "d289c890d6ac0c4c89b5c2c6ee7a1c6c688afc4bda18719e23cb149f456552d6",
+          "Cello": "b0ca6464eacc918abd7acd91dc96a002037337508548ad1a2a884273fc34ea0f",
+          "Bass": "cbe5da0dfc7e0885db572ed3b840c9457a555eaa1466cbf5224560ff502cafee",
+          "Percussion": "2310187bf275b0782b759221f2968a9dd1c32ccfe8a4af52bb9f2168d69e75d4",
+          "Synth": "e4d77d8518c94425dc1ffcb089c2d0428615e7251f112aac3f70581417d2971f",
+          "Tabla": "98c4de12ebef01395ef2eb223c91593cd04944c6ede75a5cc14e8ec4e2d1dab7",
+          "Veena": "58e78cca5f77b8291ad09dc534578c570abd903c20e6ed4fa0a987e4ad895ce7"
+        },
+        "stems": {
+          "Bass": "4faf6a29f1e8db0a6d607125c2966b1f2eb6828ead201d305e59ade606cc0dde",
+          "Cello": "c7ad0b0f659a6d1ac2a76e4311e2a35f4359d91f84426e53ce8937d935d48fd1",
+          "Percussion": "790964fda9070f9149e0596a836fbea923001e5687f50b4783313c4d4cc2327a",
+          "Piano": "974d2fdffc5314ec6adb9f91601b56405ac528f7013c029ba98b58614a8f4519",
+          "Reference": "12278beac3bd43ac7ee1db34430691c089dd0d9dbce8f4d0ab0cb18b469268cf",
+          "Synth": "a2a5977ec502d8306de3c17efff30282cebf513767f586575a860ac99c3a1605",
+          "Tabla": "86b20a86cce94fed1306c732f5270c96851b311ef542b6c35e86e432d2ede9d1",
+          "Veena": "1d5dbb2c64f3fb2e5eb79e498555f8dfad94ab4ca109569cf02dc1c98c6b38c2",
+          "Violin": "fdb268f8e1c346356fd5d5c715955015b97052efa64f91b759a7049e4d09982c"
+        },
+        "programFrames": 5760000,
+        "tail": 192000,
+        "master": "403a65ff9f37fcda3084da5e59f0fa2e08ba7c98afd2794d6653a022a8c8cdfb",
+        "console": {
+          "dc": [
+            0.000773943460765036,
+            0.000953277978452023
+          ],
+          "frames": 5952000,
+          "graph": "08714728a2e71137ea47235fea9273d6efb5ef48b45c61e110b0ef2aa3c1c41e",
+          "lastTwoSeconds": 5.71265589342423e-15,
+          "maxReduction": 0.24,
+          "pcm": {
+            "Bed": "730c76bbdc0502714703007e59e3176f90f89853668c976f158e1ed7130fe502",
+            "Foreground": "0d444cacbfa5727a16d1440f7d7f67f506322d902faf22a2e705fb95880515b1",
+            "Premaster": "6d1ebcc8ec05d065008875fc840f7030497c3951d4b19757526d68a06fef5437",
+            "Room": "e734f91e1604caf61183a9bade2c463a3bb7274b22a0a0112a06504cdbde0d1a"
+          },
+          "peak": 0.216354524642728,
+          "residualPeakDB": -156.8113634349829,
+          "wallMs": 1167.297,
+          "worker": {
+            "binary": "4fb571b5b1e7f4197b609ff4174ca9900886d8b5997af76bdbd6e35f329598bb",
+            "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+            "options": [
+              "/nologo",
+              "/std:c++20",
+              "/O2",
+              "/EHsc",
+              "/MT",
+              "/utf-8",
+              "/Fe:console.exe",
+              "psapi.lib"
+            ],
+            "source": "5b3272969721d13c1423da30ae308894522970fd08e6cb44f02f3e0d9b2a37aa",
+            "system": "Windows-11-10.0.26300-SP0"
+          }
+        },
+        "qc": {
+          "cleanMeter": {
+            "integratedLUFS": -30.9,
+            "maxMomentaryLUFS": -25.3,
+            "maxShortLUFS": -27.7,
+            "rangeLU": 5.3,
+            "truePeakDBTP": -13.4
+          },
+          "complete": true,
+          "container": [
+            "wav",
+            "pcm_s24le",
+            48000,
+            2,
+            24
+          ],
+          "dropouts": 0,
+          "expected": 5952000,
+          "filters": [
+            "highpass=f=18:p=2",
+            "volume=7.899999999999999dB:precision=double",
+            "aresample=48000:osf=s32:output_sample_bits=24:dither_method=triangular"
+          ],
+          "frames": 5952000,
+          "integratedLUFS": -23.0,
+          "invalid": 0,
+          "maxMomentaryLUFS": -17.4,
+          "maxShortLUFS": -19.8,
+          "origin": 0,
+          "peak": 0.216354524642728,
+          "profile": "broadcast-stereo-48/1.0",
+          "provenance": true,
+          "rangeLU": 5.3,
+          "residualPeakDB": -156.8113634349829,
+          "rights": true,
+          "tools": {
+            "ffmpeg": "57c56e369d5b4873b4d93fc1a1d833cb7cd8bc9325c14b05c34ce60b22842d8a",
+            "ffprobe": "afe05347caaabe479b3c4eae71992b6ec1e11c57266a1d665deb0f9fe9847208"
+          },
+          "truePeakDBTP": -5.5
+        },
+        "report": {
+          "corrections": [],
+          "decision": "ready for listening",
+          "humanAcceptance": false,
+          "technical": "technical candidate"
+        },
+        "actions": 4472,
+        "midi": "beed52066ab8b7173a5b20eecc38c43219015b5a21ae9ba6fa4d806d11a7d744",
+        "xml": "ed12f236955c6e786ede9e9ea1d4b3797df009cc564a8b305bdd03cfb84c8c46"
+      }
+    },
+    "GlassKites": {
+      "validation": {
+        "revisions": 5,
+        "events": 193,
+        "head": "499d23041b64417793662c02056de7ca"
+      },
+      "roles": [
+        {
+          "reviewer": "operator",
+          "role": "Executive Studio Orchestrator",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "b55be53b7d4cba8c7b72e7621708e460a8213fb2e3d32f6751c91d54da8a851a",
+              "output": "bda096f594ca050813fc49443af2eb88fc3cca9b5d65acfa5587b49299d5edb4",
+              "reviewer": "operator",
+              "role": "Executive Studio Orchestrator",
+              "task": "assign"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Chief Music Director",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "368359dd918aaa936cdf0fb82961b81b1f68efc0daca12aad2e807f91eb979fb",
+              "output": "eb526cbf9d755e42d8bcfb58a3d06e2c2d4ddeab402ea5feee29b647c87bbceb",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "brief"
+            },
+            {
+              "execution": "deterministic",
+              "input": "7b62b210169cf68241daa5fdd2041fa7190660875cf42c9a50da801bbd9384e5",
+              "output": "ec523f6dbfeabf3791ba9ea20d1735769f9fde61db76f6793622305c468534ad",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "plans"
+            },
+            {
+              "execution": "deterministic",
+              "input": "e54a357d0560f9f8107d6ef17f77b855307c0cdbc6a7abf4416a3c40df360bdb",
+              "output": "4b3d3df2b7e58949f67b347500c60a8e53ee3615ef1d9414233e72988afe774f",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "choice"
+            },
+            {
+              "execution": "deterministic",
+              "input": "90a677f4391ba77712aed71c880f98c0fe55a5f7b74ed883d1ad529d03c32e91",
+              "output": "4051301077cc1130bf09e39e529859ea6f7533897585ff42304fd935269abaa1",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "assess"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Reference Researcher",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "3b73a17b867df6514fcf298e1a81b508f77af08b1fb33b18c1fbd0e311355710",
+              "output": "84c80aa9b2a04c9bedfc98b38bd5c7492502e4e4505bbf77dbb969e25812b1e0",
+              "reviewer": "Chief Music Director",
+              "role": "Reference Researcher",
+              "task": "research"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Spotting Director",
+          "skip": "no picture",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Composer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "9b3075f403df84b8669c54b687482f2f40e1cd24e7e6981f8196ef7e1a7f759a",
+              "output": "7a8580127b9584f177c71ab56f0495e3190b4efe4c22b22b129e22ad27babae5",
+              "reviewer": "Chief Music Director",
+              "role": "Composer",
+              "task": "theme"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Orchestrator",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "398e59aa3ff1dc27fb16f2c4215853251d3f7358e53513be6584f956732599a7",
+              "output": "4e47a4827d664b7412dc635da8c2260bbb8e1fa32015181a74f6335775def8c3",
+              "reviewer": "Chief Music Director",
+              "role": "Orchestrator",
+              "task": "arrangement"
+            },
+            {
+              "execution": "deterministic",
+              "input": "bfaf46a55d2d0e3fc89a5df9c0c83f2cc275c64ad6c63287a7c84b6d20397889",
+              "output": "ef334dc81153ad99781163f2b5578a9c109d897bb79bf4ef9783bde0022dfd80",
+              "reviewer": "Chief Music Director",
+              "role": "Orchestrator",
+              "task": "score"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Conductor",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "c7b21a3c70bb6eb7e80db9292b345c27095dfb2c956b7a5edb87f9fcc8529a6e",
+              "output": "bca771e86f805a5260b4966b5330f1f8084373d0b6bbaa01fb6991ac26ec261e",
+              "reviewer": "Chief Music Director",
+              "role": "Conductor",
+              "task": "conductor"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Instrument Supervisors",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "b8dd44dd5cca03b7a3351aa17886908b64bd4669abdfda7c52adbfc4c58d224d",
+              "output": "4bbdd617a368333f90cbf3b5556315ea2fb99afef65f1c5ec155a20b4282871f",
+              "reviewer": "Chief Music Director",
+              "role": "Instrument Supervisors",
+              "task": "capabilities"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Virtual Performer Agents",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "a9b7ac2567899e612276fe49220863c4a5a8afb42b6915619c260798c31fa0dc",
+              "output": "feb48469e936d9675414ab3d43869d74edae55253ae65ca963423f0f89df0968",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Piano"
+            },
+            {
+              "execution": "deterministic",
+              "input": "68539be97566bb240e6a6c1335e664ebc18ef49880c0cf43b7f558df78bd36fe",
+              "output": "18f97534086fdb4ab90b332d88ee053a6d3329d2446849473d557984afca4c44",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Violin"
+            },
+            {
+              "execution": "deterministic",
+              "input": "386069f4cb673e53b17af25639fd7943f84943cb2c3aaef9ec7584b1f40e63a3",
+              "output": "90d5d1b599dc443f8217be1a11e9d9f9bc49715e76360f33874579b8be25d955",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Cello"
+            },
+            {
+              "execution": "deterministic",
+              "input": "946360cbe113fb6330deef4d0e73dc4c7dfffec997647e8aa32742f1de7ed052",
+              "output": "9191c7b70f2b10fd9008af72a6493785a2b935cd913543bccb37c2e29db70a03",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Bass"
+            },
+            {
+              "execution": "deterministic",
+              "input": "9d2549cf9a55c9da65ee02dfec94c5a9c6d946de82c8c56bc90da2e64f4131b6",
+              "output": "3db1b9bdec9c3448216b1b63e8c9f70adee6a4b1c5d9e7a52a6ad213471d9f16",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Percussion"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Sound Designer",
+          "skip": "no design brief",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Foley Director",
+          "skip": "no Foley",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Foley Performers",
+          "skip": "no Foley",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Dialogue Editor",
+          "skip": "no dialogue",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Recording Engineer",
+          "skip": "offline software only",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Mix Engineer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "36c115ae5eb5271c922775046a075ab85173048f94fdf71070c4b1fb7b583533",
+              "output": "2406d581a5adb75238d527fd99f15eafefd2df5b560c3fa24588d5f414e4110c",
+              "reviewer": "Chief Music Director",
+              "role": "Mix Engineer",
+              "task": "blend"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Spatial Audio Director",
+          "skip": "stereo only",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Mastering Engineer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "f35d69e26bd6e310024c4f79855af0bf8b487f4877df96d36f035247cab0b118",
+              "output": "efb50ac869844ec8d5f0dc74338beec5d9b2463f43ef0a98d143108db1d22fd7",
+              "reviewer": "Chief Music Director",
+              "role": "Mastering Engineer",
+              "task": "finish"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Musicologist / QA",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "5a6ce4f32a8a8ca5a8f42e20e9503cb02478a4d97038b27b3c2bef33248efafd",
+              "output": "c204a6f1bfbc86111fdf92c6aa3c22a5c7ec6817dcbff0717cd48eaf6221b520",
+              "reviewer": "operator",
+              "role": "Musicologist / QA",
+              "task": "constraints"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Originality Auditor",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "bbc35e62099072752b88b5bd1b5f4c5efb87711136d956a8d8731c34a32678ec",
+              "output": "c08a60f0ff9f03f2da176fa325f7dc14ae0dd7f7088c09a475262e5ada459276",
+              "reviewer": "operator",
+              "role": "Originality Auditor",
+              "task": "audit"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Technical QC Agent",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "a3b21808f94ca1969f28320f03183e7227cf5c12fd250d86825db0ebd2581267",
+              "output": "47a7e6c291257de8a054c3d6788e38b3e49b3dd0eeb2034b5fa20224254af752",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "analysis"
+            },
+            {
+              "execution": "deterministic",
+              "input": "a2d2f0b4b28c418922cc73bc8528e43304278e1506e4bbfbf91287a2b6717193",
+              "output": "3896c30120bfc752c0ee2fc4b8e8b48e71a1dccafe7c7c813c1f07a9c2543203",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "verify"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Provenance Agent",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "20912c1b7babef5fa2a50ed75d7aee4142f1323421dbaaee8d22e4f10c3c6754",
+              "output": "37bf9745c4f4ceac9e5f1088951b3aacf4689a959ce3b2872d8f2a4f67f1919e",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "lineage"
+            },
+            {
+              "execution": "deterministic",
+              "input": "dbe8da536a533edd67bf223ca887edd92eafd815ab60780101842e454ce66ece",
+              "output": "fbab9328993564dad085eb04787384d6305beb88ed7440a88bec04facd654790",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "provenance"
+            }
+          ]
+        }
+      ],
+      "original": {
+        "revision": "499d23041b64417793662c02056de7ca",
+        "notes": 183,
+        "source": "ef334dc81153ad99781163f2b5578a9c109d897bb79bf4ef9783bde0022dfd80",
+        "parts": {
+          "Piano": "feb48469e936d9675414ab3d43869d74edae55253ae65ca963423f0f89df0968",
+          "Violin": "18f97534086fdb4ab90b332d88ee053a6d3329d2446849473d557984afca4c44",
+          "Cello": "90d5d1b599dc443f8217be1a11e9d9f9bc49715e76360f33874579b8be25d955",
+          "Bass": "9191c7b70f2b10fd9008af72a6493785a2b935cd913543bccb37c2e29db70a03",
+          "Percussion": "3db1b9bdec9c3448216b1b63e8c9f70adee6a4b1c5d9e7a52a6ad213471d9f16"
+        },
+        "stems": {
+          "Bass": "a1baed314890d1bb6748fa682579be0cbda16ae2feca4afc380f56deef2edb03",
+          "Cello": "ec75bf14dd7218948a0afb2ae5bf78388c0508d2588165838db2fc3aeca7ef5c",
+          "Percussion": "b81b34d0e759cd53e94d8b311da69e7b6b553fbad7c8c27d0086abd77f7eb5b4",
+          "Piano": "33877c0f16bdc6b23b65d64101abe65ad1a32a8359cd469d3e5494fd09204efe",
+          "Reference": "9827a12d5ac340c76ebb01ed4d0d27df029b511a8e2fd3c52b5f2fbec55701d9",
+          "Violin": "e0a8bfc4b3f0d288a62b0fafbab3912c31dfecfa70736b6315c1460cf2aaab90"
+        },
+        "programFrames": 1772308,
+        "tail": 192000,
+        "master": "b3341706f6f6e47e835e60da31de2d67306ebfde86e0eb50f3dc5069e788b166",
+        "console": {
+          "dc": [
+            -2.03929163360565e-05,
+            -2.15352716704198e-05
+          ],
+          "frames": 1964308,
+          "graph": "c452ceaa980c909080d9e3d61fd7a810dddff18a8f67a435a1bd6c655986ef89",
+          "lastTwoSeconds": 7.68460068839616e-15,
+          "maxReduction": 0.233493967815902,
+          "pcm": {
+            "Bed": "778d3eef096db47394b300ff937d688efec09dcf900243118abdfc01dced94f3",
+            "Foreground": "cb25372ec26c401e79d89317f48dc7408481edf449c1fadb7e29fb5f3c9d61e2",
+            "Premaster": "9a3297521acb588463e085f076dafe6e5133ea22a6b1d2e8067c73ffa5864914",
+            "Room": "8c3c8735b5cf0a613509d6b1908cc19b1e6f5b2a17be394081fb97243a2fbb37"
+          },
+          "peak": 0.0910993071077324,
+          "residualPeakDB": -162.8319633482625,
+          "wallMs": 329.384,
+          "worker": {
+            "binary": "4fb571b5b1e7f4197b609ff4174ca9900886d8b5997af76bdbd6e35f329598bb",
+            "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+            "options": [
+              "/nologo",
+              "/std:c++20",
+              "/O2",
+              "/EHsc",
+              "/MT",
+              "/utf-8",
+              "/Fe:console.exe",
+              "psapi.lib"
+            ],
+            "source": "5b3272969721d13c1423da30ae308894522970fd08e6cb44f02f3e0d9b2a37aa",
+            "system": "Windows-11-10.0.26300-SP0"
+          }
+        },
+        "qc": {
+          "cleanMeter": {
+            "integratedLUFS": -34.2,
+            "maxMomentaryLUFS": -29.3,
+            "maxShortLUFS": -31.3,
+            "rangeLU": 4.8,
+            "truePeakDBTP": -20.8
+          },
+          "complete": true,
+          "container": [
+            "wav",
+            "pcm_s24le",
+            48000,
+            2,
+            24
+          ],
+          "dropouts": 0,
+          "expected": 1964308,
+          "filters": [
+            "highpass=f=18:p=2",
+            "volume=11.200000000000003dB:precision=double",
+            "aresample=48000:osf=s32:output_sample_bits=24:dither_method=triangular"
+          ],
+          "frames": 1964308,
+          "integratedLUFS": -23.0,
+          "invalid": 0,
+          "maxMomentaryLUFS": -18.1,
+          "maxShortLUFS": -20.1,
+          "origin": 0,
+          "peak": 0.0910993071077324,
+          "profile": "broadcast-stereo-48/1.0",
+          "provenance": true,
+          "rangeLU": 4.8,
+          "residualPeakDB": -162.8319633482625,
+          "rights": true,
+          "tools": {
+            "ffmpeg": "57c56e369d5b4873b4d93fc1a1d833cb7cd8bc9325c14b05c34ce60b22842d8a",
+            "ffprobe": "afe05347caaabe479b3c4eae71992b6ec1e11c57266a1d665deb0f9fe9847208"
+          },
+          "truePeakDBTP": -9.6
+        },
+        "report": {
+          "corrections": [],
+          "decision": "ready for listening",
+          "humanAcceptance": false,
+          "technical": "technical candidate"
+        },
+        "actions": 779,
+        "midi": "e19222b78329366332ec7e292db67a3fc90409c9d8d379ad236fd96cc9def903",
+        "xml": "07fe2e21e33a90d4e2b2d13422b05e375100623f45d921ca407ec5732a401aeb"
+      }
+    },
+    "RainSteps": {
+      "validation": {
+        "revisions": 5,
+        "events": 184,
+        "head": "225f30506810473da6114fccd45cb5c1"
+      },
+      "roles": [
+        {
+          "reviewer": "operator",
+          "role": "Executive Studio Orchestrator",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "f21042523f3f99328de4ea2ca054ee1eff063bbd5bb6b47a90101835ac10cedc",
+              "output": "bda096f594ca050813fc49443af2eb88fc3cca9b5d65acfa5587b49299d5edb4",
+              "reviewer": "operator",
+              "role": "Executive Studio Orchestrator",
+              "task": "assign"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Chief Music Director",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "d179aa45a0d9f65ce31625211917578662791129963066f3ce609bf3d122ff55",
+              "output": "92d22cf0721d4a5b2b50a06573024ea181dba073025d76a581a34bc15e624ed8",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "brief"
+            },
+            {
+              "execution": "deterministic",
+              "input": "ceff99c2091a0087bfff72d4ec58bbd0fee1775c90d980fd7d290ed23bc1cbc0",
+              "output": "3d578c00adeb911aa36399faad254562221403d6b82eb6a327f6ce8da901e581",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "plans"
+            },
+            {
+              "execution": "deterministic",
+              "input": "eff68ebdd5f6c8658df4da6b7e03ec59c95bf234ad90a6ac43c4228d61145409",
+              "output": "4b8674a32b5a36f85978a529d1863d61fc9ff03e08a07bf34d03385288467ffa",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "choice"
+            },
+            {
+              "execution": "deterministic",
+              "input": "e7c386d836710d7127b168fd72e9c130e8664372a41bcb157068a02d20c073de",
+              "output": "4051301077cc1130bf09e39e529859ea6f7533897585ff42304fd935269abaa1",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "assess"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Reference Researcher",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "708426efccdc7037aba2c356956a4c882f411c01caf0a3c59737f8e57f11e80d",
+              "output": "be13b47ffb1caef33b9d6e360da8614d308772cbc63e08907b9af7e6892d321c",
+              "reviewer": "Chief Music Director",
+              "role": "Reference Researcher",
+              "task": "research"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Spotting Director",
+          "skip": "no picture",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Composer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "8780cd379c93be43c1e5583530a1d156c9562748c1c1919226750ae1e42383f2",
+              "output": "97f6f331e86676f4f3d0ce9612e55edd3d7ccc39bf9aa31d2f91347bdada3393",
+              "reviewer": "Chief Music Director",
+              "role": "Composer",
+              "task": "theme"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Orchestrator",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "9e31dcbd7401b02ced1705d2ea0b8cc5004556f0d2ccf8205827517225faa7f8",
+              "output": "4f1d52177b2a47ae9edd4a7e7b295f8a6061b885664ab0f14710c93a117b1776",
+              "reviewer": "Chief Music Director",
+              "role": "Orchestrator",
+              "task": "arrangement"
+            },
+            {
+              "execution": "deterministic",
+              "input": "3b2ecdccedceb7488b0e33af8b1134ab2d440b2774acd6dddba439f1d900684e",
+              "output": "2f05c1e1ea928eb917694f3fb28595c52551910815298ff4e158745b60589278",
+              "reviewer": "Chief Music Director",
+              "role": "Orchestrator",
+              "task": "score"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Conductor",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "8da4fae1cc05a95cc7cf959658458c96a6dc57f72f7741c57442c118c2f53e9a",
+              "output": "0eaee3c6883203b6b5884feb3c9ccdbcdcc6b64ab83fdcfc49d2ed2e77a4d8a6",
+              "reviewer": "Chief Music Director",
+              "role": "Conductor",
+              "task": "conductor"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Instrument Supervisors",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "217347c7dfc1f82912a0ec69ccd1d3c37eb978bf150911c068971740281a7299",
+              "output": "cf7628c2b3405f6bf9f2a8b6d05ad022d9108b21db864e9e9f9b277f444b85b1",
+              "reviewer": "Chief Music Director",
+              "role": "Instrument Supervisors",
+              "task": "capabilities"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Virtual Performer Agents",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "b4b4998edce0cde96f1dc5d9775ab21995e6238d5c5d30b41c0987c5a01c78ce",
+              "output": "b5987f9c8ab995a6e5f2a8cb26dd7b6790135e1eb9990d6a7e2627439103b92c",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Veena"
+            },
+            {
+              "execution": "deterministic",
+              "input": "3bb6abb07e47683a51e786bf5e4f85714bf846fd5b5e7d59a8c9428b9fb997fb",
+              "output": "66682a1fc76919145b55500edd5cf5f4347933ca5fe8ee37ae57f56056d04c35",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Tabla"
+            },
+            {
+              "execution": "deterministic",
+              "input": "51ef8f8e02e7d774709d805c7e686a2f7a29f52ac333d04da6cbc742f84e9a61",
+              "output": "484847a309a602d4db58fbfef5edc7751bbf702228c0d9ba7c7547f0ca85e40a",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Bass"
+            },
+            {
+              "execution": "deterministic",
+              "input": "d1d12023aed8a3b15c6358e874f32e01ed5072d5206892736b9d776b12cf9c89",
+              "output": "f2b55f155c7c0b9896902f19c5afeda9b68bf41dc702c6fdb94f32c7082f9722",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Synth"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Sound Designer",
+          "skip": "no design brief",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Foley Director",
+          "skip": "no Foley",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Foley Performers",
+          "skip": "no Foley",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Dialogue Editor",
+          "skip": "no dialogue",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Recording Engineer",
+          "skip": "offline software only",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Mix Engineer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "2480c6d4afc8f95c85b8bce5d0e7fce264aecba82c514cecccff4ec6ff93a317",
+              "output": "0fa79c6fc7b5ae16d83e93f288ddf79c2baabb43a019b2a95cb1f1ca157dbba3",
+              "reviewer": "Chief Music Director",
+              "role": "Mix Engineer",
+              "task": "blend"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Spatial Audio Director",
+          "skip": "stereo only",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Mastering Engineer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "b5c1828f30838aa37b87d2a740b74cc6d451a5bed70654607bfc7350e2563bec",
+              "output": "d67155d84cd5144431c772da000aae40949255030149d49a89c4ccfa3a89f7e7",
+              "reviewer": "Chief Music Director",
+              "role": "Mastering Engineer",
+              "task": "finish"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Musicologist / QA",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "6114bd7bfe6b0a1a7c152ca147b5798e786bc85aeddc221cef88b8d6d02105c3",
+              "output": "c8a16da81c43bf290c2192f8cfdaa66b258213967ad44069563c80992dac94f0",
+              "reviewer": "operator",
+              "role": "Musicologist / QA",
+              "task": "constraints"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Originality Auditor",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "c02accbb7e79c86b8ff8e9e0b1da05c188af991b0a26699623a6149c988c7446",
+              "output": "8ac999413124afc4cc182dcdc3e0fdfe6e04000247d85e9da2b40fffe26d5107",
+              "reviewer": "operator",
+              "role": "Originality Auditor",
+              "task": "audit"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Technical QC Agent",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "01cac6c3e9223e808de3f67a21e538c65cfe9611c15d2679aa416c6ad9f86441",
+              "output": "3e6c1091850045ce20eee210c3331681277005342dd22ce635086d4c4ead9cfe",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "analysis"
+            },
+            {
+              "execution": "deterministic",
+              "input": "0d55442d0ce59394cd30ac6573546c6a908aa4e5261a9520d4503be72c14f11d",
+              "output": "3ba7d08329e4a4262a86d9b066198e8555d68569c783d0f0cc65dc06521bac51",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "verify"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Provenance Agent",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "f53e37d6de35da77177b6bb06200abf0479e53ae31d0ec0ddbc947944ef84afd",
+              "output": "b18a826207cde94e3f7041d5455336d1a6117b39dd837d6087b4918120a545eb",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "lineage"
+            },
+            {
+              "execution": "deterministic",
+              "input": "9d535eac4c0cc7450d1b5bbb230e163a5e8839973bfba93205dbc53b0c88d75d",
+              "output": "58fba025ce0d09a19e9aaff96e644eaf7816d29099c549d54a42a2d18c021edc",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "provenance"
+            }
+          ]
+        }
+      ],
+      "original": {
+        "revision": "225f30506810473da6114fccd45cb5c1",
+        "notes": 162,
+        "source": "2f05c1e1ea928eb917694f3fb28595c52551910815298ff4e158745b60589278",
+        "parts": {
+          "Veena": "b5987f9c8ab995a6e5f2a8cb26dd7b6790135e1eb9990d6a7e2627439103b92c",
+          "Tabla": "66682a1fc76919145b55500edd5cf5f4347933ca5fe8ee37ae57f56056d04c35",
+          "Bass": "484847a309a602d4db58fbfef5edc7751bbf702228c0d9ba7c7547f0ca85e40a",
+          "Synth": "f2b55f155c7c0b9896902f19c5afeda9b68bf41dc702c6fdb94f32c7082f9722"
+        },
+        "stems": {
+          "Bass": "33330d390712f7b8bece75c7806289244718c11ba7dd85f9bb99c9ec2461cf26",
+          "Reference": "5441e6a3894ead59e4da0be31e1db5886efecc08333d2c9ee7bc57768f63a1d6",
+          "Synth": "4e3f5cf599f2216d67aafd2fcaa51c73dc530ed0b89fe2eb0b6189a819abc93b",
+          "Tabla": "20835da67a15e0abeb5ae61ba4c87c6a2b740c63277bc6bda1b9c49aed76ad37",
+          "Veena": "f9885fc4ae16b01f5d6e818c7991d2b386dff8247dbb0c121a28f2fb368def76"
+        },
+        "programFrames": 2094545,
+        "tail": 192000,
+        "master": "4092b68cfa990feedf4b12d4db1dfc0305f30c798540819f2b3a4d23df9e8b48",
+        "console": {
+          "dc": [
+            0.00113917509563292,
+            0.00141624983890313
+          ],
+          "frames": 2286545,
+          "graph": "d5a6e56935bee73696e544d23c5adf44e3df63b1417d02cf299b571e993c85f1",
+          "lastTwoSeconds": 1.2225726807004e-15,
+          "maxReduction": 0.24,
+          "pcm": {
+            "Bed": "298b9758161606ed86f258aebd3b9ffbf153ba590ddc052278f56f96427ab7f6",
+            "Foreground": "f5e9ac79d023aadcd6f105375ad7166c880acc724ddc281679a4fbe7325b6d67",
+            "Premaster": "c516deeff2e89128e5a551540a7388aafb770d2c5d9643901a1b48a2ba48ed74",
+            "Room": "e604cd8b8c0bf3ffb48ccaf8712c83bf3a8e509741083e15bc5fdcce3c2d4e7b"
+          },
+          "peak": 0.188111364757753,
+          "residualPeakDB": -157.39063735368924,
+          "wallMs": 308.157,
+          "worker": {
+            "binary": "4fb571b5b1e7f4197b609ff4174ca9900886d8b5997af76bdbd6e35f329598bb",
+            "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+            "options": [
+              "/nologo",
+              "/std:c++20",
+              "/O2",
+              "/EHsc",
+              "/MT",
+              "/utf-8",
+              "/Fe:console.exe",
+              "psapi.lib"
+            ],
+            "source": "5b3272969721d13c1423da30ae308894522970fd08e6cb44f02f3e0d9b2a37aa",
+            "system": "Windows-11-10.0.26300-SP0"
+          }
+        },
+        "qc": {
+          "cleanMeter": {
+            "integratedLUFS": -32.8,
+            "maxMomentaryLUFS": -28.6,
+            "maxShortLUFS": -30.4,
+            "rangeLU": 4.3,
+            "truePeakDBTP": -14.6
+          },
+          "complete": true,
+          "container": [
+            "wav",
+            "pcm_s24le",
+            48000,
+            2,
+            24
+          ],
+          "dropouts": 0,
+          "expected": 2286545,
+          "filters": [
+            "highpass=f=18:p=2",
+            "volume=9.799999999999997dB:precision=double",
+            "aresample=48000:osf=s32:output_sample_bits=24:dither_method=triangular"
+          ],
+          "frames": 2286545,
+          "integratedLUFS": -23.0,
+          "invalid": 0,
+          "maxMomentaryLUFS": -18.8,
+          "maxShortLUFS": -20.6,
+          "origin": 0,
+          "peak": 0.188111364757753,
+          "profile": "broadcast-stereo-48/1.0",
+          "provenance": true,
+          "rangeLU": 4.3,
+          "residualPeakDB": -157.39063735368924,
+          "rights": true,
+          "tools": {
+            "ffmpeg": "57c56e369d5b4873b4d93fc1a1d833cb7cd8bc9325c14b05c34ce60b22842d8a",
+            "ffprobe": "afe05347caaabe479b3c4eae71992b6ec1e11c57266a1d665deb0f9fe9847208"
+          },
+          "truePeakDBTP": -4.8
+        },
+        "report": {
+          "corrections": [],
+          "decision": "ready for listening",
+          "humanAcceptance": false,
+          "technical": "technical candidate"
+        },
+        "actions": 1157,
+        "midi": "80cf9422efd867e19dd140f7cb9ccb3f1462c796153920f375c5f4e6c4780109",
+        "xml": "dfa56755797d27de29867dc50e43a83b4a13f8e2f667d5610231f6438f34e3ab"
+      }
+    },
+    "MorningBird": {
+      "validation": {
+        "revisions": 5,
+        "events": 184,
+        "head": "e47cc8c58dc14febbdbe5730799143ec"
+      },
+      "roles": [
+        {
+          "reviewer": "operator",
+          "role": "Executive Studio Orchestrator",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "2fa83d56a48219c729387cb3f7344d15ab01f2db2c8bd4084bb8121fb827b2a1",
+              "output": "bda096f594ca050813fc49443af2eb88fc3cca9b5d65acfa5587b49299d5edb4",
+              "reviewer": "operator",
+              "role": "Executive Studio Orchestrator",
+              "task": "assign"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Chief Music Director",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "59a342f825aed2d4d41a66018ac6ec281beb27e36175cce4e78fc71cab0d63fd",
+              "output": "b7791ca3f882c586ed4788ece14963a59664397a9310c502e42b0e364e9df851",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "brief"
+            },
+            {
+              "execution": "deterministic",
+              "input": "8f69952318179f0e426d508743272902d1f9fbb17be9eda7f7fc86e4b346c975",
+              "output": "4b4c008ba615c653307220c1310de71dd14e699367896b59b31b188ae0935642",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "plans"
+            },
+            {
+              "execution": "deterministic",
+              "input": "d40a1d512180c92bc7923f4cb8106680a05c394c596ed0d6e1952ff6c0847159",
+              "output": "39a521e96d3eb568a82f13e61884428b53bc142e2dba6ec32969385b15eeb355",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "choice"
+            },
+            {
+              "execution": "deterministic",
+              "input": "4e57eae84536dd95a30928ba54d1f6b774b545293223c0be57bf6a9381b9158d",
+              "output": "4051301077cc1130bf09e39e529859ea6f7533897585ff42304fd935269abaa1",
+              "reviewer": "operator",
+              "role": "Chief Music Director",
+              "task": "assess"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Reference Researcher",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "61c834d3f06042c0182d71b1182bc1405b8c972655b2c0ccab7540b541136ae5",
+              "output": "969e94414dd557216a6ec8d2cde4cb0e09478e6d7d3c9677a638b8ea5eb0a9ce",
+              "reviewer": "Chief Music Director",
+              "role": "Reference Researcher",
+              "task": "research"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Spotting Director",
+          "skip": "no picture",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Composer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "0fdeb1f6698bb3d154f776a40ad18f2d2f6c64bc3967c19fd60aa5e59ec6c181",
+              "output": "6e87ff16d8b8c13d5aedfd9ae3eecc9f302d409b51b0bfeb551f6ffe0ae2e620",
+              "reviewer": "Chief Music Director",
+              "role": "Composer",
+              "task": "theme"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Orchestrator",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "33dcc15b0c150f60595fe8174c009593a46224c1dae2e0014c78b7d7e70b8224",
+              "output": "406edf687a747d75fc8ffc3b7e18ab5826f679937d557b682ca563b17a9d0732",
+              "reviewer": "Chief Music Director",
+              "role": "Orchestrator",
+              "task": "arrangement"
+            },
+            {
+              "execution": "deterministic",
+              "input": "ee54faf44c9435ab2c0136db9942923a490eaa937bcef2977a294678808dbc08",
+              "output": "8a9004a9dcd63d1a1de86be03658989a4f0eacbc21d5101c90e92771b63d681f",
+              "reviewer": "Chief Music Director",
+              "role": "Orchestrator",
+              "task": "score"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Conductor",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "4e5f928ee092e02c12f2a3f7fc9bfe1efa4d81d428e9cc635d3c4cc5ac6b3c5d",
+              "output": "80769addff801563d45bed352be7d815c41984258f7f1b63ac0f79f1844ac206",
+              "reviewer": "Chief Music Director",
+              "role": "Conductor",
+              "task": "conductor"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Instrument Supervisors",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "a3f02e91094476a27d3c858af671988bcf8b5d6acf2b376bcffe38ed3221a507",
+              "output": "491a49c27a24fb560079543beebd54b76960aceca55846e4765007af6a95c7d3",
+              "reviewer": "Chief Music Director",
+              "role": "Instrument Supervisors",
+              "task": "capabilities"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Virtual Performer Agents",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "633869469e7eb642201e9b11d174b55f58842611fdd32289afd52ed4245ae429",
+              "output": "6e9207930e1b38e286f0680dffa50a4e0131cf64d5eb3b9950d13cb97c78aa4a",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Veena"
+            },
+            {
+              "execution": "deterministic",
+              "input": "763c05bbd1e2557ccdad376c9273df3b7e3ba70b1612f938a806d902304e18a1",
+              "output": "cbc4516dd0b9c7c9fbcce0c6784a9f1d0a2b3f8e0aba84c9c308d6bcb66a37c2",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Percussion"
+            },
+            {
+              "execution": "deterministic",
+              "input": "8d31461fd8a54a6191f6580567f18be922bc83f1f268fd69d7063cf74bbb96f0",
+              "output": "35727187f3d7d43197a86e21b02f3fb1fb9008256b823840e711eda4beed69d3",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Bass"
+            },
+            {
+              "execution": "deterministic",
+              "input": "8663add1c0a046b4d79a9087ddca0252a26b77d95db1c1aa3ba6c38ac6377632",
+              "output": "cd06382e7d208cdc19391ee3ef240ae95e125eb230e684ed6639756a16eebf4e",
+              "reviewer": "Chief Music Director",
+              "role": "Virtual Performer Agents",
+              "task": "Synth"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Sound Designer",
+          "skip": "no design brief",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Foley Director",
+          "skip": "no Foley",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Foley Performers",
+          "skip": "no Foley",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Dialogue Editor",
+          "skip": "no dialogue",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Recording Engineer",
+          "skip": "offline software only",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Mix Engineer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "5c5ec2daad5d4bad57365bec1877ffe9c86507a1c5d43b2c5edaec2bc2710ed5",
+              "output": "63e5b843f2b31a9ea9db4417f6db72e9f5c2ed7548d01bd8c8715b804ed33aa5",
+              "reviewer": "Chief Music Director",
+              "role": "Mix Engineer",
+              "task": "blend"
+            }
+          ]
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Spatial Audio Director",
+          "skip": "stereo only",
+          "results": []
+        },
+        {
+          "reviewer": "Chief Music Director",
+          "role": "Mastering Engineer",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "b347a9406d86067785c80277424ddeb9d389bf6961acc1d928764d9be742cdc3",
+              "output": "e17ab265849952968da3b36f7ca12a8c0b6c808a356c57976d873951b568cc7e",
+              "reviewer": "Chief Music Director",
+              "role": "Mastering Engineer",
+              "task": "finish"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Musicologist / QA",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "8b7143d7e289bdafd73025c377b8fb2aab963882ce40e57aa3b4dae4118f1f60",
+              "output": "5d75a88f76bf6af11ddd8753a120b3ad140d5661c8603522b129b608bbcc03a4",
+              "reviewer": "operator",
+              "role": "Musicologist / QA",
+              "task": "constraints"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Originality Auditor",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "238f733585e88f80f38d36c7be7d212a7b0e1dd595af5358104fe0acedd3f7ac",
+              "output": "4e61cf792c2ba087cb4189212f985489c7850cebe2f9c84b0187b64aa81e4523",
+              "reviewer": "operator",
+              "role": "Originality Auditor",
+              "task": "audit"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Technical QC Agent",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "acb4d3d5471c44e2275c082b6be00cf1d64e8553912cb9a2086dab3b4008f154",
+              "output": "0a51b863de7c9942600a3be754913898e9275101e60983757c9e3601b9336006",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "analysis"
+            },
+            {
+              "execution": "deterministic",
+              "input": "be3dc94944385973bcbff9bd7b307763e5e22925b3ed22bf8c332ff31081b3b4",
+              "output": "d398e46dd043068c4e18a7597671893f69b44efaaa5c84e72ac57b4d4d033688",
+              "reviewer": "operator",
+              "role": "Technical QC Agent",
+              "task": "verify"
+            }
+          ]
+        },
+        {
+          "reviewer": "operator",
+          "role": "Provenance Agent",
+          "skip": "",
+          "results": [
+            {
+              "execution": "deterministic",
+              "input": "9b583749a530d9765041b9d914a7baa5d93cd8e6e4983a9fb5bba1aff5d19175",
+              "output": "cf6d37af5ad767533c15e65fa6a5127c0eaa296b9db0a627dc094718f53c12e5",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "lineage"
+            },
+            {
+              "execution": "deterministic",
+              "input": "440dfe82f85649a4cf572dec7e4c6ee960c1d7a9085bd7c173d736b2a44a2031",
+              "output": "1ae02bb444de56d1f326556ffb4b78b7d085abc869c98d2172b55505764814c6",
+              "reviewer": "operator",
+              "role": "Provenance Agent",
+              "task": "provenance"
+            }
+          ]
+        }
+      ],
+      "original": {
+        "revision": "e47cc8c58dc14febbdbe5730799143ec",
+        "notes": 116,
+        "source": "8a9004a9dcd63d1a1de86be03658989a4f0eacbc21d5101c90e92771b63d681f",
+        "parts": {
+          "Veena": "6e9207930e1b38e286f0680dffa50a4e0131cf64d5eb3b9950d13cb97c78aa4a",
+          "Percussion": "cbc4516dd0b9c7c9fbcce0c6784a9f1d0a2b3f8e0aba84c9c308d6bcb66a37c2",
+          "Bass": "35727187f3d7d43197a86e21b02f3fb1fb9008256b823840e711eda4beed69d3",
+          "Synth": "cd06382e7d208cdc19391ee3ef240ae95e125eb230e684ed6639756a16eebf4e"
+        },
+        "stems": {
+          "Bass": "0f2f2da7a250baf35ded4811b727f15acf9400732586f23663c20e11283443fe",
+          "Percussion": "a884f7d691ada69a026be680b156094bcf33d91ea06f11e1d678a35551eee2dc",
+          "Reference": "cd66009f921800ca7d62adcc01368f79155b10aaf7178889a75b4284732fede6",
+          "Synth": "887ea501243902fe5668417d4fb0a18e592bde6096c2ace43fcc74c03d3c4e2e",
+          "Veena": "bc260e0a2ad05eb347dddb38941a1380cc32669ee6c8f20108ab46c75cc1712e"
+        },
+        "programFrames": 1645714,
+        "tail": 192000,
+        "master": "8a0c01a16c30d4466ed29d355446055a093efe785bf90ee57a2a11d25fb71926",
+        "console": {
+          "dc": [
+            0.00186486382399074,
+            0.00235834608311471
+          ],
+          "frames": 1837714,
+          "graph": "a0d9ebcc8e2e66af48fd74651d4ce196008d5bbeba9de124f729dfe518f3efde",
+          "lastTwoSeconds": 1.4047981913411e-14,
+          "maxReduction": 0.24,
+          "pcm": {
+            "Bed": "90ec0b873713157f6c1a5051b117bf5369ce42dc7db4db13685e9e0b9debd630",
+            "Foreground": "d6d8cc03b210c69b52576a56e0f662650ce858ab2d027f334ebda4e4a4b050f6",
+            "Premaster": "c134cc585e2ed76d531e0ba8730cbbdacb8c8fe1fbff35f4dddcb9be8ed79b70",
+            "Room": "7d62e74c444e67e7121e82ec3523b4dc904548256526726a08ee59f77740a158"
+          },
+          "peak": 0.222569189161314,
+          "residualPeakDB": -156.74159687806645,
+          "wallMs": 254.146,
+          "worker": {
+            "binary": "4fb571b5b1e7f4197b609ff4174ca9900886d8b5997af76bdbd6e35f329598bb",
+            "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+            "options": [
+              "/nologo",
+              "/std:c++20",
+              "/O2",
+              "/EHsc",
+              "/MT",
+              "/utf-8",
+              "/Fe:console.exe",
+              "psapi.lib"
+            ],
+            "source": "5b3272969721d13c1423da30ae308894522970fd08e6cb44f02f3e0d9b2a37aa",
+            "system": "Windows-11-10.0.26300-SP0"
+          }
+        },
+        "qc": {
+          "cleanMeter": {
+            "integratedLUFS": -30.4,
+            "maxMomentaryLUFS": -26.1,
+            "maxShortLUFS": -28.0,
+            "rangeLU": 4.6,
+            "truePeakDBTP": -13.1
+          },
+          "complete": true,
+          "container": [
+            "wav",
+            "pcm_s24le",
+            48000,
+            2,
+            24
+          ],
+          "dropouts": 0,
+          "expected": 1837714,
+          "filters": [
+            "highpass=f=18:p=2",
+            "volume=7.399999999999999dB:precision=double",
+            "aresample=48000:osf=s32:output_sample_bits=24:dither_method=triangular"
+          ],
+          "frames": 1837714,
+          "integratedLUFS": -23.0,
+          "invalid": 0,
+          "maxMomentaryLUFS": -18.7,
+          "maxShortLUFS": -20.6,
+          "origin": 0,
+          "peak": 0.222569189161314,
+          "profile": "broadcast-stereo-48/1.0",
+          "provenance": true,
+          "rangeLU": 4.6,
+          "residualPeakDB": -156.74159687806645,
+          "rights": true,
+          "tools": {
+            "ffmpeg": "57c56e369d5b4873b4d93fc1a1d833cb7cd8bc9325c14b05c34ce60b22842d8a",
+            "ffprobe": "afe05347caaabe479b3c4eae71992b6ec1e11c57266a1d665deb0f9fe9847208"
+          },
+          "truePeakDBTP": -5.7
+        },
+        "report": {
+          "corrections": [],
+          "decision": "ready for listening",
+          "humanAcceptance": false,
+          "technical": "technical candidate"
+        },
+        "actions": 821,
+        "midi": "b3b7a139885645f52c09727116578124148d7418347ad26d4558ae5190b95ea1",
+        "xml": "98442ddc99fa1dda94a82edc93367c062c01848a83429c9f2e38d110ad1bccc0"
+      }
+    }
+  },
+  "hardStops": [
+    "profile",
+    "tools",
+    "rights",
+    "provenance",
+    "frames",
+    "container",
+    "dropouts",
+    "origin",
+    "complete",
+    "invalid",
+    "peak",
+    "residualPeakDB",
+    "integratedLUFS",
+    "truePeakDBTP"
+  ],
+  "isolation": {
+    "change": {
+      "pid": "Cello",
+      "first": 17,
+      "last": 24,
+      "technique": "normal",
+      "velocity": 49
+    },
+    "changed": 16,
+    "unchanged": 7,
+    "replay": "e27f6dda0405441991e57700615171f0",
+    "restored": "ca1e04d039854ec485e5a12299fcc155",
+    "master": "4ed2d16b6f9db72e5e45365fc55ae9d6b92370c98ed6af7bde5bc3a8cacb30f2",
+    "comparison": {
+      "before": "224ecd3824afe6d937b400c785c19ddb665ab2b51292e45a91f3d7146dd621fa",
+      "after": "26d9c930961a15d42ef4d84eee0a2cffe605192cd0c7da0036fa8fe53d9f72d5",
+      "changed": [
+        "Cello"
+      ],
+      "deltaLU": -0.1
+    },
+    "verifiedOutsideFrames": [
+      1920000,
+      2976000
+    ],
+    "review": {
+      "scope": "synthetic decisions in copy only",
+      "staleRejected": true,
+      "deniedFiles": 0,
+      "retained": [
+        "rejected",
+        "approved"
+      ]
+    }
+  },
+  "twin": {
+    "applied": 4472,
+    "records": {
+      "Bass": {
+        "actions": 435,
+        "final": "142686b2c8b047c924d8894f1a96448ffd1bd84c7187989a1eb756157aa102e5",
+        "seek": "c0538a8b5bd1dee27a166871610064e8b0c9c8cd8e94be9f7bf73681888f0112"
+      },
+      "Cello": {
+        "actions": 475,
+        "final": "d68e6eb39ae3068c7f7c7a54095f99f65938497d8e9497a831c57b1487a37a11",
+        "seek": "b35efd11275307acd7065566697e7f207cbbb0ee9cbcbf7a06ef063fcecc6c79"
+      },
+      "Percussion": {
+        "actions": 435,
+        "final": "f0d459f72f359184a66c3867393aa6819f658397864a1262f0571fba1d7b7e5b",
+        "seek": "69f2bd95822101c5d1faff0382be85bf86ee9d477f78853ede68dcf4c9ace861"
+      },
+      "Synth": {
+        "actions": 384,
+        "final": "5e1e5fae6ea49a2ba984444f9d6fe1ef2f23a34822cb7a60bf4d6b1e77e4b81c",
+        "seek": "fee6147b8a7472f16fbb96a6775266efa201c5e5c7ce94971208cc318c9f6d05"
+      },
+      "Tabla": {
+        "actions": 1428,
+        "final": "903315f9b380935337598d3ec318819983efa65b8305a00633543808d5e4db93",
+        "seek": "cf8a2eae6ea73fd1b7d36e16fd6ca120757320b59139c99c1032abdde7cb702f"
+      },
+      "Veena": {
+        "actions": 719,
+        "final": "1774ecbe890936860320fc5f0cca336ef971c67474b549821faa988365889e37",
+        "seek": "73806411ff76c7341e6e2f8eeec708f4185c1a88cd043abf2c282804387c24ff"
+      },
+      "Violin": {
+        "actions": 596,
+        "final": "6a4c724d00d32de07a431abec7a298d612f3111ae1b57b5b92eacfa5cae562ac",
+        "seek": "c132a6e2ff49fe4cf72296bf97db454bf7a861481492156d347e7cdf8f90f611"
+      }
+    },
+    "excluded": "Piano SMF has no applied sample telemetry",
+    "live": "unverified"
+  },
+  "manifest": "8ebcc26d493a9f9c39ccc00065933d3aa64a24b5218f565b3109e063b2386166"
+}

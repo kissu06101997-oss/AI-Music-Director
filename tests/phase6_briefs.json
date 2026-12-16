@@ -1,0 +1,72 @@
+{
+  "LanternRiver": [
+    0,
+    {
+      "schema": "brief/1.0",
+      "request": "Mixed cinematic score. A quiet departure, suspense on the water, hope at dawn, then triumph.",
+      "arc": [
+        "intimate",
+        "suspense",
+        "hopeful",
+        "triumph"
+      ],
+      "bars": 48,
+      "bpm": 96,
+      "seed": 205,
+      "contour": [
+        0,
+        1,
+        3,
+        2
+      ]
+    }
+  ],
+  "GlassKites": [
+    1,
+    {
+      "schema": "brief/1.0",
+      "request": "Western classical instrumental from sorrow to hope",
+      "bars": 16,
+      "bpm": 104,
+      "seed": 23,
+      "contour": [
+        0,
+        1,
+        -1,
+        2
+      ]
+    }
+  ],
+  "RainSteps": [
+    0,
+    {
+      "schema": "brief/1.0",
+      "request": "Hindustani intimate to hopeful melodic study",
+      "bars": 16,
+      "bpm": 88,
+      "seed": 824,
+      "contour": [
+        0,
+        2,
+        1,
+        3
+      ]
+    }
+  ],
+  "MorningBird": [
+    1,
+    {
+      "schema": "brief/1.0",
+      "request": "Carnatic joy to triumph",
+      "bars": 16,
+      "bpm": 112,
+      "seed": 615,
+      "contour": [
+        0,
+        -2,
+        -3,
+        1
+      ]
+    }
+  ]
+}
