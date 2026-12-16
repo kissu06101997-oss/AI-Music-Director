@@ -48,11 +48,13 @@ def compiler():
     return shutil.which("cl.exe", path=path), env
 
 
-def compile_native(root, name="engine", flags=()):
+def compile_native(root, name="engine", flags=(), module=False):
     root = Path(root).resolve()
     root.mkdir(parents=True, exist_ok=True)
     source = Path(__file__).with_name(name + ".cpp")
     target = root / (name + (".exe" if os.name == "nt" else ""))
+    if module:
+        target = root / ("fixture.dll" if os.name == "nt" else "fixture.so")
     cc, env = compiler()
     if os.name == "nt":
         args = [
@@ -81,7 +83,7 @@ def compile_native(root, name="engine", flags=()):
         "compiler": sha(Path(shutil.which(cc) or cc)),
         "options": [x for x in args if x != str(source)],
     }
-    (root / (name + ".json")).write_text(encode(manifest))
+    (root / (("fixture" if module else name) + ".json")).write_text(encode(manifest))
     return manifest
 
 

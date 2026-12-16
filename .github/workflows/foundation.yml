@@ -26,3 +26,12 @@ jobs:
       - run: uv run --locked python -m unittest -v
       - run: uv run --locked studio demo ci-proof
       - run: python docs/validation/check_docs.py
+      - name: Fetch exact MIT interface headers for isolated host tests
+        if: matrix.python == '3.14'
+        run: |
+          git init .local/sdk/pluginterfaces
+          git -C .local/sdk/pluginterfaces fetch --depth=1 https://github.com/steinbergmedia/vst3_pluginterfaces.git 4f547e8e102b47de4a8b8aaf343c73b700786372
+          git -C .local/sdk/pluginterfaces checkout --detach FETCH_HEAD
+      - name: R09 effect and fault laboratory
+        if: matrix.python == '3.14'
+        run: uv run --locked python -m tests.host_lab
