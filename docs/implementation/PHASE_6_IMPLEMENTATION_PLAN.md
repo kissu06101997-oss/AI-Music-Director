@@ -1,6 +1,6 @@
-# Phase 6 implementation plan | proposed
+# Phase 6 implementation plan | authorized offline
 
-No execution authority. Require explicit approval of D16 and this offline scope. Keep the original [gates](../planning/ACCEPTANCE_CRITERIA.md) unchanged. See [dependencies](../validation/PHASE_6_DEPENDENCY_ASSESSMENT.md) and [research](../research/PHASE_6_READINESS_RESEARCH.md).
+Owner approved D16 and M0–M7 for offline development. Keep the original [gates](../planning/ACCEPTANCE_CRITERIA.md) unchanged. See [dependencies](../validation/PHASE_6_DEPENDENCY_ASSESSMENT.md) and [research](../research/PHASE_6_READINESS_RESEARCH.md).
 
 ## Sequence and evidence
 

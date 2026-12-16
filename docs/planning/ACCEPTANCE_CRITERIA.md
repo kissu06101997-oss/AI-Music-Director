@@ -60,4 +60,4 @@ The [production test record](../validation/PHASE_5_TEST_RESULTS.md) reports exac
 
 D15 adds [instrument and software return evidence](../validation/PHASE_5_PLUGIN_MATRIX.md). R08 recall passed again on approved local patches. R09 controlled instruments passed every required OS/format pair plus CLAP. R11 software capture passed its numerical portion. Keep physical digital validation, general host containment and live synchronization open. [Every gate](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) retains its original scope.
 
-D16 is pending. The [proposed milestones](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md) add fixture details only. All seven Phase 6 gates, the two-minute open cue and outstanding predecessor conditions remain in force.
+D16 approved for development. The [milestones](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md) add fixture details only. All seven Phase 6 gates, the two-minute open cue and outstanding predecessor conditions remain in force.

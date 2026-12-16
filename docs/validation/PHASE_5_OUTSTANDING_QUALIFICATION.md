@@ -1,6 +1,6 @@
 # Phase 5 outstanding qualification register
 
-**IMPLEMENTED — FINAL QUALIFICATION PENDING.** The [original ledger](PHASE_5_FINAL_QUALIFICATION_REPORT.md) and [thresholds](../implementation/AUDIO_QUALITY_VALIDATION.md) remain binding. Each row blocks full production sign-off for its scope. The development column assumes owner adoption of [D16](../decisions/README.md). Until then all Phase 6 implementation is on hold. Record dated evidence, build and reviewer against each ID before closing. No software substitute closes a physical or human gate.
+**IMPLEMENTED — FINAL QUALIFICATION PENDING.** The [original ledger](PHASE_5_FINAL_QUALIFICATION_REPORT.md) and [thresholds](../implementation/AUDIO_QUALITY_VALIDATION.md) remain binding. Each row blocks full production sign-off for its scope. The development column assumes owner adoption of [D16](../decisions/README.md). Owner adopted D16 for offline development from 997ebca. Q1–Q8 remain open. Record dated evidence, build and reviewer against each ID before closing. No software substitute closes a physical or human gate.
 
 | ID | Current evidence and gap | Dependencies and proposed closure | Software alternative and development restriction | Release condition |
 |---|---|---|---|---|

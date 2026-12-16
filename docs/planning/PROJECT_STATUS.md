@@ -7,7 +7,7 @@
 | 3 | Approved baseline df0bd6e | [Foundation](../validation/PHASE_3_COMPLETION_REPORT.md) |
 | 4 | Approved | [Completion](../validation/PHASE_4_COMPLETION_REPORT.md) |
 | 5 | IMPLEMENTED — FINAL QUALIFICATION PENDING | [Qualification](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) |
-| 6 | Readiness assessment only, awaiting explicit approval | [Conditional recommendation](../validation/PHASE_6_READINESS_REPORT.md) |
+| 6 | Approved under D16, offline development | [Conditional recommendation](../validation/PHASE_6_READINESS_REPORT.md) |
 
 ## Resume record
 
@@ -46,4 +46,10 @@ Owner authorized hardening from f0a5378. The [checklist](PHASE_5_QUALIFICATION.m
 
 ## Owner review and readiness
 
-Phase 5 is **IMPLEMENTED — FINAL QUALIFICATION PENDING**. [Q1–Q8](../validation/PHASE_5_OUTSTANDING_QUALIFICATION.md) remain open. [Phase 6 readiness](../validation/PHASE_6_READINESS_REPORT.md) recommends conditional offline development. D16 is proposed only. Stop here until the owner explicitly approves the sequencing change and authorizes production implementation. Then execute M0 of the [plan](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md). Otherwise retain the original Phase 5 gate.
+Phase 5 is **IMPLEMENTED — FINAL QUALIFICATION PENDING**. [Q1–Q8](../validation/PHASE_5_OUTSTANDING_QUALIFICATION.md) remain open. [Phase 6 readiness](../validation/PHASE_6_READINESS_REPORT.md) recommends conditional offline development. Owner approved D16 and M0–M7 of the [plan](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md). Retain all predecessor gates and stop before Phase 7.
+
+## Phase 6 execution log
+
+Checklist in execution order: M0 baseline → M1 direction → M2 reference review → M3 players → M4 diagnostics → M5 mix → M6 QC → M7 cue and isolation.
+
+- [x] M0 main matched 997ebca, [CI](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49770765863) 6/6, 54 tests in 29.329 s including denied export, CLI demo and [16 patch/rate recalls](../validation/R08_PHASE6.json) passed. No new hardware qualification.
