@@ -36,3 +36,7 @@ No Phase 6 or licence selection authorized.
 ## Handoff and next executable action
 
 [Phase 5 report](../validation/PHASE_5_COMPLETION_REPORT.md) and [tests](../validation/PHASE_5_TEST_RESULTS.md) cover the production changes through 5936914. The local session EveningCourtyard validates after restore. Keep the audio and approved banks local. R08 is limited to the eight tested offline patches. R09 passed the controlled effects matrix. Native sandbox denial, arbitrary instrument processing and opaque state recall remain open. Block admission of unknown code. R11 has no physical result. The next lab action is to attach a dedicated digital return, run `uv run studio audio devices`, then follow the [armed test](../implementation/PHASE_5_AUDIO_LAB.md) and record the driver, clocks, 600 seconds, losses, residual and live replay. Compare the release device candidates, run streaming stress and arrange qualified listening. Remain in Phase 5 for owner review.
+
+## Final qualification checkpoint
+
+Owner authorized hardening from f0a5378. [Checklist](PHASE_5_QUALIFICATION.md). Windows instrument runs and process-only digital capture are independent of the original evidence. Keep external plugin paths disabled. No Phase 6 authorization.

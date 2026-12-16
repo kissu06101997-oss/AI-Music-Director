@@ -35,3 +35,10 @@ jobs:
       - name: R09 effect and fault laboratory
         if: matrix.python == '3.14'
         run: uv run --locked python -m tests.host_lab
+      - name: Qualify original instrument through pinned format adapters
+        if: matrix.python == '3.14'
+        run: |
+          git init .local/sdk/DPF
+          git -C .local/sdk/DPF fetch --depth=1 https://github.com/DISTRHO/DPF.git 4238e1c7f0351bbe488d79f0899c540543ac7583
+          git -C .local/sdk/DPF checkout --detach FETCH_HEAD
+          uv run --locked python -m tests.instrument_lab

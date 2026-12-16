@@ -1,0 +1,12 @@
+#pragma once
+#define DISTRHO_PLUGIN_NAME "Courtyard Keys"
+#define DISTRHO_PLUGIN_URI "urn:studio:courtyard:keys"
+#define DISTRHO_PLUGIN_CLAP_ID "studio.courtyard.keys"
+#define DISTRHO_PLUGIN_HAS_UI 0
+#define DISTRHO_PLUGIN_IS_SYNTH 1
+#define DISTRHO_PLUGIN_WANT_MIDI_INPUT 1
+#define DISTRHO_PLUGIN_NUM_INPUTS 0
+#define DISTRHO_PLUGIN_NUM_OUTPUTS 1
+#define DISTRHO_PLUGIN_UNIQUE_ID Ck51
+#define DISTRHO_PLUGIN_BRAND_ID AiMd
+#define DISTRHO_PLUGIN_BRAND "Studio"
