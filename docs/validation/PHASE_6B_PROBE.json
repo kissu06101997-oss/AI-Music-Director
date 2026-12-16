@@ -1,0 +1,78 @@
+{
+  "scope": "synthetic frame drum proxy, mono lab only",
+  "python": "3.14.4",
+  "numpy": "2.4.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source": {
+    "Sum_SHTrumpet_stac_C3_v3_rr1.wav": "6ee12d20bfc94165d3d900e40274c8d4343e683fed2fee64f1bfcb5e94d99aa4",
+    "Sum_SHTrumpet_stac_F3_v3_rr1.wav": "f7804f6694c8b0259337a03816de36540c1329d1e418001db65986060c35554c",
+    "Sum_SHTrumpet_stac_G3_v3_rr1.wav": "fc88e87885839b5fb45e2fb63cc70afef0b3c0f13c129c7d0ee4aee3458f293d",
+    "susvib_A2_v3_1.wav": "b7f226f19b9616abe5fa4a27ef50116667e19eb0127f30eacfa6d1a83e9149f0",
+    "susvib_D2_v3_1.wav": "fc946615cd6550570c8f05d61c0d59b9079bf9daba8bf25be7943487fea5a7ae"
+  },
+  "score": "6d16e612bac831707d21b20a5645a47534e17f194098ce9155ad69d917d2bad9",
+  "noteCounts": {
+    "FrameProxy": 64,
+    "Stick": 63,
+    "Kick": 29,
+    "Sub": 29,
+    "Trumpet": 37,
+    "Cello": 12
+  },
+  "tempo": 144,
+  "rate": 48000,
+  "seed": 617,
+  "frames": 1008000,
+  "silenceFrames": [
+    620000,
+    640000
+  ],
+  "repeatEqual": true,
+  "renderSeconds": 0.4427,
+  "trackArrayBytes": 48384000,
+  "files": {
+    "Signal": {
+      "file": "8d5a45ffae426b8fbc8c8ea05f7683ab80ee15b731bb82a6e747e2d06263fcfc",
+      "peak": 0.709991455078125
+    },
+    "Rhythm": {
+      "file": "6c62236036c0e3402b76233aefd5f2b1d345d1b198198736c6f0011f386421b1",
+      "peak": 0.66259765625
+    },
+    "Orchestra": {
+      "file": "87aeef9edea83fdd47f1515f9302ffef9e8ad3a4ea85acab44d81bfbf2285623",
+      "peak": 0.367767333984375
+    },
+    "FrameProxy": {
+      "file": "8f11a509bbf4ff394621e7c2901e05918df3c9d4e3b956d9035749ec5efdf384",
+      "peak": 0.357177734375
+    },
+    "Stick": {
+      "file": "76793f55799ab570b2bc53f2720009e95526c9975aaf52946e324d45f820caf8",
+      "peak": 0.160919189453125
+    },
+    "Kick": {
+      "file": "6f0e08e894be36641ad5fcf6dfd5f62dc12098fe0a052b4248c9571e9db97e80",
+      "peak": 0.32720947265625
+    },
+    "Sub": {
+      "file": "80172bb63d09bc4e5166d95b35d0bfed962e8b71e2936d9b80072c5f9a6d9fa6",
+      "peak": 0.209197998046875
+    },
+    "Trumpet": {
+      "file": "3468a8802a54daa6ae8ed58a5557c9afe711060e546b8de03ad8759419c45f92",
+      "peak": 0.303253173828125
+    },
+    "Cello": {
+      "file": "b006bac15ea3af9ad418cb5693b34698d2430e24eea54151d255305e3f92f486",
+      "peak": 0.13140869140625
+    }
+  },
+  "meter": {
+    "integratedLUFS": -19.7,
+    "truePeakDBTP": -2.9,
+    "rangeLU": 3.5,
+    "maxMomentaryLUFS": -15.9,
+    "maxShortLUFS": -18.0
+  }
+}
