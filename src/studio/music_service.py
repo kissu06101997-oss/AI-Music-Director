@@ -50,17 +50,28 @@ def save_music(p, base, s, origin=None, change=None):
         state["artifacts"]["music"] = key
         rev = p._save(state, "music", "revision.saved")
         info = {"score": key}
-        event = p._emit("score.part.changed" if exists else "score.created", rev, info)
+        event_type = "score.created"
+        if previous:
+            event_type = (
+                "score.part.changed"
+                if previous["parts"] != s["parts"]
+                else "score.saved"
+            )
+        event = p._emit(event_type, rev, info)
 
         def record(kind, details):
             p._emit(kind, rev, details, event["id"])
 
-        if change:
+        if change and previous != s:
             record("score.note.changed", change)
         if origin:
             record("notation.imported", origin)
         for field, kind in [("tempo", "tempo.changed"), ("meters", "meter.changed")]:
-            if not previous or previous[field] != s[field]:
+            if (
+                not previous
+                or previous[field] != s[field]
+                or (field == "meters" and previous["pickup"] != s["pickup"])
+            ):
                 record(kind, info)
         for item in s["parts"]:
             if not previous or item not in previous["parts"]:
@@ -204,12 +215,19 @@ def music_command(root, a):
             data = source.read_bytes()
             if v == "inspect-midi":
                 parsed, r = import_midi(data)
-                record(p, base, [("midi.imported", {"digest": digest(data)})])
+                record(
+                    p,
+                    base,
+                    [("midi.imported", {"digest": digest(data), "report": encode(r)})],
+                )
                 return {"projection": parsed, "report": r}
             if v == "import-json":
                 obj = json.loads(data)
                 return save_music(
-                    p, base, migrate(obj) if obj["schema"] == "score/1.0" else obj
+                    p,
+                    base,
+                    migrate(obj) if obj["schema"] == "score/1.0" else obj,
+                    origin={"digest": digest(data), "source": "json"},
                 )
             s, r = import_xml(data)
             require_review(a, r)

@@ -1,0 +1,35 @@
+{
+  "lxml": [
+    6,
+    1,
+    1,
+    0
+  ],
+  "files": [
+    "melody",
+    "piano",
+    "orchestra",
+    "voices",
+    "tempo",
+    "meter",
+    "pickup",
+    "ties",
+    "chords",
+    "triplet",
+    "clarinet",
+    "dynamics",
+    "sustain",
+    "bend",
+    "curve",
+    "string",
+    "bansuri",
+    "meend",
+    "tabla",
+    "ensemble"
+  ],
+  "schemas": {
+    "musicxml.xsd": "bfe37ed25a9ec00e6f2591d53df260b84efe12aed209ba3ac0a76f9287665a99",
+    "xlink.xsd": "6e601f8eeb41618b50e4c7f944dff754e57ea43b602755470dda24c9c2f6df92",
+    "xml.xsd": "616a3077df5cfc954ac74a75abe9697b95eef7a85dbe09367d995a483e840eb5"
+  }
+}

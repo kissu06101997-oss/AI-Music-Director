@@ -19,6 +19,8 @@ class Boundaries(unittest.TestCase):
             (("meters", 0, "denominator"), 3),
             (("meters", 0, "numerator"), 0),
             (("parts", 0, "transpose"), 200),
+            (("parts", 0, "notes", 0, "chord"), "solo"),
+            (("parts", 0, "notes", 0, "velocity"), 80.0),
             (("parts", 0, "notes", 0, "written", "step"), "H"),
             (("parts", 0, "notes", 1, "id"), "A"),
             (("parts", 0, "notes", 1, "onset"), "0/1"),

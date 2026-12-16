@@ -7,6 +7,16 @@ from tests.test_music import simple
 
 
 class Performance(unittest.TestCase):
+    def test_dense_serialized_events(self):
+        from tests.stress import audit, stress
+
+        x = stress(13)
+        plan = compile_score(x)
+        raw, _ = export_midi(x)
+        parsed, _ = import_midi(raw)
+        self.assertEqual(plan["tracks"], parsed["tracks"][1:])
+        self.assertEqual(audit(x, {**plan, "tracks": parsed["tracks"][1:]}), 180)
+
     def test_smf(self):
         x = simple()
         data, _ = export_midi(x)

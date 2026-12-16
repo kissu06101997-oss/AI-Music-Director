@@ -126,6 +126,10 @@ def export_xml(s):
                     if a <= t < b:
                         value = F(c["bpm"])
                         decimal = f"{float(value):.6f}".rstrip("0").rstrip(".")
+                        if not F(decimal):
+                            raise CompatibilityError(
+                                "tempo below MusicXML projection precision"
+                            )
                         if F(decimal) != value:
                             r["warnings"].append("rounded BPM " + c["bpm"])
                         sound = sub(measure, "sound", tempo=decimal)

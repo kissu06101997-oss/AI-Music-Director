@@ -200,6 +200,18 @@ def from_samples(sample, tempo, rate=48000):
 
 def validate(s, profiles=None):
     profiles = PROFILES if profiles is None else profiles
+
+    def exact(value):
+        if isinstance(value, dict):
+            for item in value.values():
+                exact(item)
+        elif isinstance(value, list):
+            for item in value:
+                exact(item)
+        else:
+            ensure(not isinstance(value, float), "floating score value")
+
+    exact(s)
     ensure(VALIDATORS["score"].is_valid(s), "invalid Score IR")
     encode(s)
     bars = {i: (a, b) for i, a, b, _ in measures(s)}
@@ -225,6 +237,7 @@ def validate(s, profiles=None):
         voices: dict = {}
         ties: dict = {}
         groups: dict = {}
+        counts: dict = {}
         for n in sorted(p["notes"], key=lambda n: F(n["onset"])):
             unique(n["id"])
             t, d = F(n["onset"]), F(n["duration"])
@@ -238,6 +251,7 @@ def validate(s, profiles=None):
             voices[v] = (group, t + d)
             if n["chord"]:
                 ensure(groups.setdefault(n["chord"], group) == group, "chord mismatch")
+                counts[group] = counts.get(group, 0) + 1
             w = n["written"]
             ensure(n["technique"] in pr["techniques"], "unknown technique")
             ensure(not n["swara"] or n["swara"] in pr["roles"], "unknown swara")
@@ -286,6 +300,7 @@ def validate(s, profiles=None):
                 ensure(k == "bend" or 0 <= c["value"] <= 127, "controller range")
                 last[k] = at
         ensure(not ties, "open tie")
+        ensure(all(size > 1 for size in counts.values()), "singleton chord")
     for lock in s["locks"]:
         ensure(
             lock["part"] in {p["id"] for p in s["parts"]}

@@ -697,6 +697,7 @@
             "error",
             "project.created",
             "score.created",
+            "score.saved",
             "score.part.changed",
             "score.note.changed",
             "tempo.changed",
