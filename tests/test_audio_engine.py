@@ -116,3 +116,65 @@ class EngineTests(unittest.TestCase):
                 self.assertEqual(out[0], out[1])
             with self.assertRaises(ValueError):
                 compile_part(s, part, 48000, profile("Tabla"), self.binary)
+
+    def test_publish_reopen_and_guards(self):
+        from dataclasses import replace
+        from unittest.mock import patch
+
+        from studio import audio_service
+        from studio.audio_service import (
+            cancel,
+            export,
+            inventory,
+            jobs,
+            receipt,
+            recover,
+            render,
+        )
+        from studio.music_service import load, save_music
+
+        with Project(self.root, "Print", owner("Print"), True) as p:
+            base = save_music(p, p.head, synth())
+            delegate = audio_service.print_part
+
+            def abort(*args):
+                cancel(p, jobs(p)[-1]["id"])
+                return delegate(*args)
+
+            with (
+                patch.object(audio_service, "print_part", side_effect=abort),
+                self.assertRaises(InterruptedError),
+            ):
+                render(p, base, build=self.root)
+            self.assertEqual(jobs(p)[-1]["status"], "cancelled")
+            with (
+                patch.object(
+                    audio_service, "broadcast", side_effect=OSError("disk full")
+                ),
+                self.assertRaises(OSError),
+            ):
+                render(p, base, build=self.root)
+            self.assertEqual(p.head, base)
+            self.assertFalse(list(p.events(kind="job.done")))
+            rev = render(p, base, build=self.root)
+            first = receipt(p)["mix"]["pcm"]
+        with Project(self.root, "Print", owner("Print")) as p:
+            self.assertEqual(p.head, rev)
+            self.assertEqual(inventory(p, self.root)["Synth"]["status"], "Available")
+            render(p, rev, bright=["Synth"], build=self.root)
+            self.assertNotEqual(receipt(p)["mix"]["pcm"], first)
+            self.assertEqual(load(p, p.head), synth())
+            p.db.execute(
+                "INSERT INTO audio_jobs VALUES('old',?,'running',0,1)", (p.head,)
+            )
+            self.assertEqual(recover(p), 1)
+            p.restore(p.head, rev)
+            self.assertEqual(receipt(p)["mix"]["pcm"], first)
+            p.grant = replace(
+                p.grant, caps=p.grant.caps - {"EXPORT_FILES", "CONTROL_PLUGINS"}
+            )
+            with self.assertRaises(PermissionError):
+                export(p, p.head)
+            with self.assertRaises(PermissionError):
+                render(p, p.head, build=self.root)
+            self.assertFalse((p.path / "exports").exists())

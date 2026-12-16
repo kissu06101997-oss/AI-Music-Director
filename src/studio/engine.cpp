@@ -92,7 +92,7 @@ struct Voice {
     double gain = velocity / 100. * control(at, 1, 127) / 127.;
     double env = exp(-release * (model == 2 ? 10. : model == 3 ? 8. : 18.));
     if (action == 1)
-      env *= 1 + .65 * exp(-5 * t);
+      env *= (model == 1 ? .18 : 1.) * (1 + .65 * exp(-5 * t));
     double y = 0;
     phase += tau * freq / rate;
     if (model == 1) {

@@ -8,6 +8,7 @@ import sqlite3
 import sys
 from pathlib import Path
 
+from .audio_cli import add_audio, audio_command
 from .contracts import encode, make
 from .demo import demo
 from .jobs import Queue, scope, spec
@@ -28,6 +29,7 @@ def parser():
     )
     groups = p.add_subparsers(dest="group", required=True)
     add_music(groups)
+    add_audio(groups)
     groups.add_parser("doctor", help="runtime diagnostics")
     groups.add_parser(
         "demo", help="create and verify a new fixture project"
@@ -90,6 +92,8 @@ def dispatch(a):
     g = a.group
     if g in {"score", "performance", "tradition", "patch"}:
         return music_command(root, a)
+    if g == "audio":
+        return audio_command(root, a)
     if g == "doctor":
         return {
             "python": platform.python_version(),
@@ -181,9 +185,10 @@ def main(argv=None):
             if isinstance(exc, (OSError, sqlite3.Error, RuntimeError))
             else 2
         )
-        logging.getLogger("studio").error(
-            encode({"error": type(exc).__name__, "group": a.group, "exit": code})
-        )
+        details = {"error": type(exc).__name__, "group": a.group, "exit": code}
+        if a.group == "audio" and isinstance(exc, (ValueError, RuntimeError)):
+            details["reason"] = str(exc)[:320]
+        logging.getLogger("studio").error(encode(details))
         return code
 
 

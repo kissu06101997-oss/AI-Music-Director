@@ -17,7 +17,7 @@ from .workers import BANK, piano, run_worker
 
 # model, low, high, gain, equal-power pan, articulations and controls
 PROFILES = {
-    "Piano": (0, 21, 108, 0.80, -0.14, ["normal"], ["cc64", "cc11", "bend"]),
+    "Piano": (0, 21, 108, 1.2, -0.14, ["normal"], ["cc64", "cc11", "bend"]),
     "Violin": (1, 55, 71, 1.65, -0.38, ["normal", "tenuto"], ["cc11", "bend"]),
     "Cello": (1, 44, 63, 0.64, 0.29, ["normal", "accent", "tenuto"], ["cc11", "bend"]),
     "Bass": (1, 28, 44, 0.65, 0, ["normal", "staccato"], ["cc11"]),
@@ -31,8 +31,8 @@ PROFILES = {
         ["normal", "tenuto", "staccato", "accent"],
         ["cc11", "cc1", "bend"],
     ),
-    "Tabla": (3, 48, 72, 0.067, -0.27, ["stroke"], ["cc11"]),
-    "Veena": (4, 43, 83, 0.105, 0.34, ["normal", "gamaka", "meend"], ["cc11", "bend"]),
+    "Tabla": (3, 48, 72, 0.053, -0.27, ["stroke"], ["cc11"]),
+    "Veena": (4, 43, 83, 0.047, 0.34, ["normal", "gamaka", "meend"], ["cc11", "bend"]),
 }
 ACTIONS = {"accent": 1, "Dha": 2, "Dhin": 3, "Na": 4, "Tin": 5}
 CONTROLS = {"bend": 0, "cc11": 1, "cc1": 2}
