@@ -1,0 +1,27 @@
+{
+  "scope": "native worker cancellation after partial PCM, reopen and fresh retry",
+  "score": "e7f9959e41114e3ed9a3ad36724ddad929990ab5a33ac5c653ea45e8598bf459",
+  "observedBytes": 40960,
+  "completeBytes": 7680000,
+  "cancelled": true,
+  "reopenedUnchangedSnapshot": "c4af1953ab763aa1479dd2b5a5f01e91c094db74202289544bfe53b970e82522",
+  "publishedPartial": false,
+  "referencePCM": "ee9765583fdcbe7c3d78064b15f9225db67e60bfbcd2c57c197b8bd3a65e1200",
+  "retryPCM": "ee9765583fdcbe7c3d78064b15f9225db67e60bfbcd2c57c197b8bd3a65e1200",
+  "worker": {
+    "binary": "e6b5453667a8bcf4897a7c91be5f3d27ffd7ea7bb15e561c95eaf3cce17333b3",
+    "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+    "options": [
+      "/nologo",
+      "/std:c++20",
+      "/O2",
+      "/EHsc",
+      "/MT",
+      "/utf-8",
+      "/Fe:engine.exe",
+      "psapi.lib"
+    ],
+    "source": "2afbfa2a30edfeddfd0c016516571e496619ba19b7c2db9362821f294757f045",
+    "system": "Windows-11-10.0.26300-SP0"
+  }
+}

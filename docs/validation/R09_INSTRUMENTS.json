@@ -1,0 +1,1193 @@
+{
+  "run": "https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49763658116",
+  "commit": "d25bd5f223ffb2e9bc4d3cac11c25a145b79e523",
+  "python": "3.14",
+  "scope": "Disposable workers. Original Courtyard Keys via DPF and Apple DLS. LV2 control and AU program/gain are host state. Faults after instantiation before DSP. No native sandbox.",
+  "endWindow": "AU last 2 s of 8 s, others last 100 ms of 2 s",
+  "initialAU2s": [
+    {
+      "job": 153291554792,
+      "rate": 44100,
+      "block": 128,
+      "endPeak": 0.0006102687329985201
+    },
+    {
+      "job": 153291554792,
+      "rate": 44100,
+      "block": 256,
+      "endPeak": 0.0005983898881822824
+    },
+    {
+      "job": 153291554792,
+      "rate": 48000,
+      "block": 128,
+      "endPeak": 0.0010668253526091576
+    },
+    {
+      "job": 153291554792,
+      "rate": 48000,
+      "block": 256,
+      "endPeak": 0.0008957311511039734
+    }
+  ],
+  "jobs": {
+    "153304536631": [
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.05770370853276048,
+          "E5": 3.0237343016631812e-06
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+          "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+          "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+          "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+        },
+        "peak": 0.1440536379814148,
+        "plugin": "1d57bbf876d68d0feb8962f4af6cefec249f30a268debc63cbe4a67189860721",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.05770210960866308,
+          "E5": 0.05098513820886973
+        },
+        "rate": 44100,
+        "tailPeak": 0.012262190692126751
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.05783302260691188,
+          "E5": 4.714971272746394e-06
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+          "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+          "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+          "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+        },
+        "peak": 0.14265355467796326,
+        "plugin": "1d57bbf876d68d0feb8962f4af6cefec249f30a268debc63cbe4a67189860721",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057834780098773325,
+          "E5": 0.050874646651476896
+        },
+        "rate": 44100,
+        "tailPeak": 0.012493331916630268
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.057693251421688484,
+          "E5": 2.2337416256312733e-06
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+          "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+          "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+          "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+        },
+        "peak": 0.12949350476264954,
+        "plugin": "1d57bbf876d68d0feb8962f4af6cefec249f30a268debc63cbe4a67189860721",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057696185015850984,
+          "E5": 0.050904527928251994
+        },
+        "rate": 48000,
+        "tailPeak": 0.01274043694138527
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.057811827905182724,
+          "E5": 3.628983426416623e-06
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+          "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+          "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+          "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+        },
+        "peak": 0.1451273262500763,
+        "plugin": "1d57bbf876d68d0feb8962f4af6cefec249f30a268debc63cbe4a67189860721",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057813749355319397,
+          "E5": 0.050905740236312405
+        },
+        "rate": 48000,
+        "tailPeak": 0.010810904204845428
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "studio.courtyard.keys",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.05770370853276048,
+          "E5": 3.0237343016631812e-06
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+          "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+          "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+          "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+        },
+        "peak": 0.1440536379814148,
+        "plugin": "68614745786dca2f96b4e271301dcdff1e74cadcfbcc2a7e26c3f558e34ad8a1",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.05770210960866308,
+          "E5": 0.05098513820886973
+        },
+        "rate": 44100,
+        "tailPeak": 0.012262190692126751
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "studio.courtyard.keys",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.05783302260691188,
+          "E5": 4.714971272746394e-06
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+          "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+          "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+          "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+        },
+        "peak": 0.14265355467796326,
+        "plugin": "68614745786dca2f96b4e271301dcdff1e74cadcfbcc2a7e26c3f558e34ad8a1",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057834780098773325,
+          "E5": 0.050874646651476896
+        },
+        "rate": 44100,
+        "tailPeak": 0.012493331916630268
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "studio.courtyard.keys",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.057693251421688484,
+          "E5": 2.2337416256312733e-06
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+          "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+          "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+          "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+        },
+        "peak": 0.12949350476264954,
+        "plugin": "68614745786dca2f96b4e271301dcdff1e74cadcfbcc2a7e26c3f558e34ad8a1",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057696185015850984,
+          "E5": 0.050904527928251994
+        },
+        "rate": 48000,
+        "tailPeak": 0.01274043694138527
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "studio.courtyard.keys",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.057811827905182724,
+          "E5": 3.628983426416623e-06
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+          "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+          "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+          "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+        },
+        "peak": 0.1451273262500763,
+        "plugin": "68614745786dca2f96b4e271301dcdff1e74cadcfbcc2a7e26c3f558e34ad8a1",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057813749355319397,
+          "E5": 0.050905740236312405
+        },
+        "rate": 48000,
+        "tailPeak": 0.010810904204845428
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 4.526410180005769e-07,
+        "exactRestore": true,
+        "format": "AU",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "aumu/dls /appl 67072",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.02027381765288644,
+          "E5": 4.192752954229056e-05
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "5074add9e71408947eaecc02de36f6062a1436194f82db45a4a9666531a0b6f4",
+          "mono": "0b61fd7e590fe9ccc41bc51fe6c48cc301991f6cb0ba4ff3d7639864b4066f45",
+          "print": "5cad47f38b067be2b85b4a53c76ff43fbbc4243938b3482152baf766f5c6cc55",
+          "restore": "5cad47f38b067be2b85b4a53c76ff43fbbc4243938b3482152baf766f5c6cc55",
+          "static": "1d8e53e2114c04ed8751ba95a70f921be67ab8767037af1eead2ed89fcf603e0",
+          "straight": "de33d1a77d6944ae3f8428f5399f2b893dd3b906320cea6391b58f7d6bad3959"
+        },
+        "peak": 0.07695269584655762,
+        "plugin": "Apple system DLS",
+        "preset": "40767381548186b93285ab84b0374fb50707c185172a95307e41d5f146111256",
+        "printChord": {
+          "A4": 0.020234765865878215,
+          "E5": 0.021843455347132973
+        },
+        "rate": 44100,
+        "tailPeak": 0.006013886537402868
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 3.902198386640521e-07,
+        "exactRestore": true,
+        "format": "AU",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "aumu/dls /appl 67072",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.020705693007266854,
+          "E5": 4.444950201599144e-05
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "0957ee45a2fec594d1f7853efd43b2bac2072dd5359cf87bdd15e1b66b52bcb0",
+          "mono": "5b76085c7c5cb3d51215c662141da53ad783f547b73a53368050ad37a3f41486",
+          "print": "2168ed8cbe11b4ad82a9cb67175b5c560a6972a7b0c420f3397933e819cc02d7",
+          "restore": "2168ed8cbe11b4ad82a9cb67175b5c560a6972a7b0c420f3397933e819cc02d7",
+          "static": "6d9de5def96e847b24e1f404d11c87f87f60451e1b0b960a18716429dd121f9a",
+          "straight": "74909fef1d8f9aeedee71f9899ada5ce3bd1090ede663e9c07103f2bb8ac1099"
+        },
+        "peak": 0.07392522692680359,
+        "plugin": "Apple system DLS",
+        "preset": "40767381548186b93285ab84b0374fb50707c185172a95307e41d5f146111256",
+        "printChord": {
+          "A4": 0.020743617783863248,
+          "E5": 0.02163031309729015
+        },
+        "rate": 44100,
+        "tailPeak": 0.00668465718626976
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 4.929685246679583e-07,
+        "exactRestore": true,
+        "format": "AU",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "aumu/dls /appl 67072",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.022855395085087285,
+          "E5": 2.0782444040003353e-05
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "e00a2813bc18959c57017895c2257fde63a6c967d321455d71b74f3a977f6a86",
+          "mono": "db8f4cd125429990551e685ab8f86bcdfb4cd1c5cfa8cfaca47f0ea82cccfe99",
+          "print": "a1caf4ca7f5f2f38b83fe417e5be57357babe104fbb93123b95d508746dc8162",
+          "restore": "a1caf4ca7f5f2f38b83fe417e5be57357babe104fbb93123b95d508746dc8162",
+          "static": "0c390d60a9bc7499cc093d3f164b2652ee4c287acbd02fced9cc45d03fc701de",
+          "straight": "1b0827c5a3ef60bceb7be59e137a1da70036050b42b1842a15f8a4ac5c4cf1bf"
+        },
+        "peak": 0.07367709279060364,
+        "plugin": "Apple system DLS",
+        "preset": "40767381548186b93285ab84b0374fb50707c185172a95307e41d5f146111256",
+        "printChord": {
+          "A4": 0.022889607955179202,
+          "E5": 0.021741578592024004
+        },
+        "rate": 48000,
+        "tailPeak": 0.006333508994430304
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 5.618623504233256e-07,
+        "exactRestore": true,
+        "format": "AU",
+        "hang": "deadline or output budget",
+        "host": "bcc1ad52a9591c9831c46e3e2de2f5be8695e906ecdd85f7cd658a8a3f92d2dd",
+        "identity": "aumu/dls /appl 67072",
+        "machine": "arm64",
+        "monoChord": {
+          "A4": 0.023262627470474206,
+          "E5": 2.1403665573821763e-05
+        },
+        "os": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+        "pcm": {
+          "full": "213654902461940b2738d026b6d57441b39f46aa312ecc683a4bf4d02d9921a3",
+          "mono": "3d830b7ee7ecc4cc5076f7c8b7db4a0ce62273a7ee1012e2947f9e9627796c47",
+          "print": "b95e98a046f7ec0c050d0f27b52dc160a6ac8139c4e55918ce3aedab6c94bdbf",
+          "restore": "b95e98a046f7ec0c050d0f27b52dc160a6ac8139c4e55918ce3aedab6c94bdbf",
+          "static": "0a9696a7118223a20efd494c1ed0659503229fa8680cb7063cfc6db6c6d87575",
+          "straight": "cc103126314b6ea8d8e9b81a02f9d8f0624e5612dc7e7f4f562cd880fc8e2d2b"
+        },
+        "peak": 0.07948239892721176,
+        "plugin": "Apple system DLS",
+        "preset": "40767381548186b93285ab84b0374fb50707c185172a95307e41d5f146111256",
+        "printChord": {
+          "A4": 0.0232277583388607,
+          "E5": 0.021763120595714714
+        },
+        "rate": 48000,
+        "tailPeak": 0.006131876725703478
+      }
+    ],
+    "153304536460": [
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.05770370853276049,
+          "E5": 3.023734301663289e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+          "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+          "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+          "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+        },
+        "peak": 0.1440536379814148,
+        "plugin": "6d780c34ea854466990b40558698c82ce0a3577fbdcba439d31e8eb2b2645d28",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.05770210960866308,
+          "E5": 0.05098513820886973
+        },
+        "rate": 44100,
+        "tailPeak": 0.012262190692126751
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.05783302260691188,
+          "E5": 4.714971272746466e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+          "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+          "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+          "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+        },
+        "peak": 0.14265355467796326,
+        "plugin": "6d780c34ea854466990b40558698c82ce0a3577fbdcba439d31e8eb2b2645d28",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057834780098773325,
+          "E5": 0.05087464665147689
+        },
+        "rate": 44100,
+        "tailPeak": 0.012493331916630268
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.057693251421688484,
+          "E5": 2.2337416256312915e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+          "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+          "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+          "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+        },
+        "peak": 0.12949350476264954,
+        "plugin": "6d780c34ea854466990b40558698c82ce0a3577fbdcba439d31e8eb2b2645d28",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057696185015850984,
+          "E5": 0.050904527928251994
+        },
+        "rate": 48000,
+        "tailPeak": 0.01274043694138527
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.057811827905182724,
+          "E5": 3.6289834264165654e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+          "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+          "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+          "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+        },
+        "peak": 0.1451273262500763,
+        "plugin": "6d780c34ea854466990b40558698c82ce0a3577fbdcba439d31e8eb2b2645d28",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057813749355319397,
+          "E5": 0.050905740236312405
+        },
+        "rate": 48000,
+        "tailPeak": 0.010810904204845428
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "studio.courtyard.keys",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.05770370853276049,
+          "E5": 3.023734301663289e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+          "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+          "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+          "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+        },
+        "peak": 0.1440536379814148,
+        "plugin": "55b19ae31134d279d8f4916a6255d5384c8e9f7f2664ab6bdd8c5cadd3034b88",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.05770210960866308,
+          "E5": 0.05098513820886973
+        },
+        "rate": 44100,
+        "tailPeak": 0.012262190692126751
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "studio.courtyard.keys",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.05783302260691188,
+          "E5": 4.714971272746466e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+          "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+          "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+          "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+        },
+        "peak": 0.14265355467796326,
+        "plugin": "55b19ae31134d279d8f4916a6255d5384c8e9f7f2664ab6bdd8c5cadd3034b88",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057834780098773325,
+          "E5": 0.05087464665147689
+        },
+        "rate": 44100,
+        "tailPeak": 0.012493331916630268
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "studio.courtyard.keys",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.057693251421688484,
+          "E5": 2.2337416256312915e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+          "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+          "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+          "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+        },
+        "peak": 0.12949350476264954,
+        "plugin": "55b19ae31134d279d8f4916a6255d5384c8e9f7f2664ab6bdd8c5cadd3034b88",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057696185015850984,
+          "E5": 0.050904527928251994
+        },
+        "rate": 48000,
+        "tailPeak": 0.01274043694138527
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "studio.courtyard.keys",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.057811827905182724,
+          "E5": 3.6289834264165654e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+          "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+          "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+          "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+        },
+        "peak": 0.1451273262500763,
+        "plugin": "55b19ae31134d279d8f4916a6255d5384c8e9f7f2664ab6bdd8c5cadd3034b88",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057813749355319397,
+          "E5": 0.050905740236312405
+        },
+        "rate": 48000,
+        "tailPeak": 0.010810904204845428
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "LV2",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "urn:studio:courtyard:keys",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.05770370853276049,
+          "E5": 3.023734301663289e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+          "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+          "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+          "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+        },
+        "peak": 0.1440536379814148,
+        "plugin": "e6759fba8ff93ce3c316cb67d5dadba27212a35342462ae4d0b344c955bdbf5a",
+        "preset": "2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68",
+        "printChord": {
+          "A4": 0.05770210960866308,
+          "E5": 0.05098513820886973
+        },
+        "rate": 44100,
+        "tailPeak": 0.012262190692126751
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "LV2",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "urn:studio:courtyard:keys",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.05783302260691188,
+          "E5": 4.714971272746466e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+          "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+          "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+          "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+        },
+        "peak": 0.14265355467796326,
+        "plugin": "e6759fba8ff93ce3c316cb67d5dadba27212a35342462ae4d0b344c955bdbf5a",
+        "preset": "2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68",
+        "printChord": {
+          "A4": 0.057834780098773325,
+          "E5": 0.05087464665147689
+        },
+        "rate": 44100,
+        "tailPeak": 0.012493331916630268
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "LV2",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "urn:studio:courtyard:keys",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.057693251421688484,
+          "E5": 2.2337416256312915e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+          "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+          "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+          "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+        },
+        "peak": 0.12949350476264954,
+        "plugin": "e6759fba8ff93ce3c316cb67d5dadba27212a35342462ae4d0b344c955bdbf5a",
+        "preset": "2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68",
+        "printChord": {
+          "A4": 0.057696185015850984,
+          "E5": 0.050904527928251994
+        },
+        "rate": 48000,
+        "tailPeak": 0.01274043694138527
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "LV2",
+        "hang": "deadline or output budget",
+        "host": "ef2f1656a0904896a8fc1106baa88fb9002e80573df8aa0e43ee7bd357000a4c",
+        "identity": "urn:studio:courtyard:keys",
+        "machine": "x86_64",
+        "monoChord": {
+          "A4": 0.057811827905182724,
+          "E5": 3.6289834264165654e-06
+        },
+        "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pcm": {
+          "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+          "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+          "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+          "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+        },
+        "peak": 0.1451273262500763,
+        "plugin": "e6759fba8ff93ce3c316cb67d5dadba27212a35342462ae4d0b344c955bdbf5a",
+        "preset": "2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68",
+        "printChord": {
+          "A4": 0.057813749355319397,
+          "E5": 0.050905740236312405
+        },
+        "rate": 48000,
+        "tailPeak": 0.010810904204845428
+      }
+    ],
+    "153304535841": [
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "f2b3dd3f3290eb619e3a5bfb3cc2728362cf3bf40ae35cf9e5753fa6c8f3c5a3",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "AMD64",
+        "monoChord": {
+          "A4": 0.05770370853276048,
+          "E5": 3.023734301663314e-06
+        },
+        "os": "Windows-2025Server-10.0.26100-SP0",
+        "pcm": {
+          "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+          "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+          "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+          "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+        },
+        "peak": 0.1440536379814148,
+        "plugin": "e9d1cc5f6b438a8fd5f59caab53dc6d5eb0092f71c48bad8d37c0c130e6cb3f8",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.05770210960866308,
+          "E5": 0.05098513820886973
+        },
+        "rate": 44100,
+        "tailPeak": 0.012262190692126751
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "f2b3dd3f3290eb619e3a5bfb3cc2728362cf3bf40ae35cf9e5753fa6c8f3c5a3",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "AMD64",
+        "monoChord": {
+          "A4": 0.05783302260691188,
+          "E5": 4.714971272746632e-06
+        },
+        "os": "Windows-2025Server-10.0.26100-SP0",
+        "pcm": {
+          "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+          "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+          "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+          "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+        },
+        "peak": 0.14265355467796326,
+        "plugin": "e9d1cc5f6b438a8fd5f59caab53dc6d5eb0092f71c48bad8d37c0c130e6cb3f8",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057834780098773325,
+          "E5": 0.05087464665147689
+        },
+        "rate": 44100,
+        "tailPeak": 0.012493331916630268
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "f2b3dd3f3290eb619e3a5bfb3cc2728362cf3bf40ae35cf9e5753fa6c8f3c5a3",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "AMD64",
+        "monoChord": {
+          "A4": 0.05769325142168848,
+          "E5": 2.233741625631165e-06
+        },
+        "os": "Windows-2025Server-10.0.26100-SP0",
+        "pcm": {
+          "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+          "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+          "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+          "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+        },
+        "peak": 0.12949350476264954,
+        "plugin": "e9d1cc5f6b438a8fd5f59caab53dc6d5eb0092f71c48bad8d37c0c130e6cb3f8",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.05769618501585098,
+          "E5": 0.050904527928251994
+        },
+        "rate": 48000,
+        "tailPeak": 0.01274043694138527
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "VST3",
+        "hang": "deadline or output budget",
+        "host": "f2b3dd3f3290eb619e3a5bfb3cc2728362cf3bf40ae35cf9e5753fa6c8f3c5a3",
+        "identity": "2046504473616c6331356b43644d6941",
+        "machine": "AMD64",
+        "monoChord": {
+          "A4": 0.057811827905182724,
+          "E5": 3.628983426416647e-06
+        },
+        "os": "Windows-2025Server-10.0.26100-SP0",
+        "pcm": {
+          "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+          "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+          "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+          "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+        },
+        "peak": 0.1451273262500763,
+        "plugin": "e9d1cc5f6b438a8fd5f59caab53dc6d5eb0092f71c48bad8d37c0c130e6cb3f8",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057813749355319397,
+          "E5": 0.050905740236312405
+        },
+        "rate": 48000,
+        "tailPeak": 0.010810904204845428
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "f2b3dd3f3290eb619e3a5bfb3cc2728362cf3bf40ae35cf9e5753fa6c8f3c5a3",
+        "identity": "studio.courtyard.keys",
+        "machine": "AMD64",
+        "monoChord": {
+          "A4": 0.05770370853276048,
+          "E5": 3.023734301663314e-06
+        },
+        "os": "Windows-2025Server-10.0.26100-SP0",
+        "pcm": {
+          "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+          "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+          "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+          "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+          "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+        },
+        "peak": 0.1440536379814148,
+        "plugin": "930511fe8e35a2948f76037ff2751f8ff60d4ea61d63b32c276f57829acbb99b",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.05770210960866308,
+          "E5": 0.05098513820886973
+        },
+        "rate": 44100,
+        "tailPeak": 0.012262190692126751
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "f2b3dd3f3290eb619e3a5bfb3cc2728362cf3bf40ae35cf9e5753fa6c8f3c5a3",
+        "identity": "studio.courtyard.keys",
+        "machine": "AMD64",
+        "monoChord": {
+          "A4": 0.05783302260691188,
+          "E5": 4.714971272746632e-06
+        },
+        "os": "Windows-2025Server-10.0.26100-SP0",
+        "pcm": {
+          "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+          "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+          "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+          "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+          "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+        },
+        "peak": 0.14265355467796326,
+        "plugin": "930511fe8e35a2948f76037ff2751f8ff60d4ea61d63b32c276f57829acbb99b",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057834780098773325,
+          "E5": 0.05087464665147689
+        },
+        "rate": 44100,
+        "tailPeak": 0.012493331916630268
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 128,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "f2b3dd3f3290eb619e3a5bfb3cc2728362cf3bf40ae35cf9e5753fa6c8f3c5a3",
+        "identity": "studio.courtyard.keys",
+        "machine": "AMD64",
+        "monoChord": {
+          "A4": 0.05769325142168848,
+          "E5": 2.233741625631165e-06
+        },
+        "os": "Windows-2025Server-10.0.26100-SP0",
+        "pcm": {
+          "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+          "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+          "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+          "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+          "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+        },
+        "peak": 0.12949350476264954,
+        "plugin": "930511fe8e35a2948f76037ff2751f8ff60d4ea61d63b32c276f57829acbb99b",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.05769618501585098,
+          "E5": 0.050904527928251994
+        },
+        "rate": 48000,
+        "tailPeak": 0.01274043694138527
+      },
+      {
+        "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+        "block": 256,
+        "controllerExits": 0,
+        "crash": "worker exit 77",
+        "distinctControls": true,
+        "endPeak": 0.0,
+        "exactRestore": true,
+        "format": "CLAP",
+        "hang": "deadline or output budget",
+        "host": "f2b3dd3f3290eb619e3a5bfb3cc2728362cf3bf40ae35cf9e5753fa6c8f3c5a3",
+        "identity": "studio.courtyard.keys",
+        "machine": "AMD64",
+        "monoChord": {
+          "A4": 0.057811827905182724,
+          "E5": 3.628983426416647e-06
+        },
+        "os": "Windows-2025Server-10.0.26100-SP0",
+        "pcm": {
+          "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+          "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+          "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+          "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+          "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+        },
+        "peak": 0.1451273262500763,
+        "plugin": "930511fe8e35a2948f76037ff2751f8ff60d4ea61d63b32c276f57829acbb99b",
+        "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+        "printChord": {
+          "A4": 0.057813749355319397,
+          "E5": 0.050905740236312405
+        },
+        "rate": 48000,
+        "tailPeak": 0.010810904204845428
+      }
+    ]
+  }
+}
