@@ -6,7 +6,8 @@
 | 2 | Conditionally approved | [Design](../validation/PHASE_2_COMPLETION_REPORT.md) |
 | 3 | Approved baseline df0bd6e | [Foundation](../validation/PHASE_3_COMPLETION_REPORT.md) |
 | 4 | Approved | [Completion](../validation/PHASE_4_COMPLETION_REPORT.md) |
-| 5 | Final qualification delivered, acceptance open, Phase 6 NO-GO | [Qualification](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) |
+| 5 | IMPLEMENTED — FINAL QUALIFICATION PENDING | [Qualification](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) |
+| 6 | Readiness assessment only, awaiting explicit approval | [Conditional recommendation](../validation/PHASE_6_READINESS_REPORT.md) |
 
 ## Resume record
 
@@ -42,3 +43,7 @@ No Phase 6 or licence selection authorized.
 Owner authorized hardening from f0a5378. The [checklist](PHASE_5_QUALIFICATION.md) and [current evidence](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) supersede earlier status entries. R08 passed on the eight Windows mappings. R09 passed 32 controlled instrument combinations. R11 passed the numerical Windows process-only software test. All 54 local regressions passed. Keep external plugin paths disabled. Listen under renders/Qualification/Listen. No Phase 6 work or licence decision.
 
 **Blocked physical gate.** No dedicated digital return, driver counters or hardware clock. Next, obtain access to a synchronized 48 kHz digital pair and recording consent, run `uv run --locked studio audio devices`, follow the [armed protocol](../implementation/PHASE_5_AUDIO_LAB.md) for 600 s and verify zero losses and residual ≤1 sample. Never substitute a microphone. Complete driver stress, native sandbox denial tests, tuning follow-up and matched player reviews. Owner review and separate authorization are required before proceeding.
+
+## Owner review and readiness
+
+Phase 5 is **IMPLEMENTED — FINAL QUALIFICATION PENDING**. [Q1–Q8](../validation/PHASE_5_OUTSTANDING_QUALIFICATION.md) remain open. [Phase 6 readiness](../validation/PHASE_6_READINESS_REPORT.md) recommends conditional offline development. D16 is proposed only. Stop here until the owner explicitly approves the sequencing change and authorizes production implementation. Then execute M0 of the [plan](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md). Otherwise retain the original Phase 5 gate.

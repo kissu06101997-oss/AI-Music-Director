@@ -59,3 +59,5 @@ Phase 5 authorization activates [D14](../decisions/README.md) for R08, R09, R11 
 The [production test record](../validation/PHASE_5_TEST_RESULTS.md) reports exact observed configurations. R08 passes for the eight offline mappings on the Windows station. R09 has a passing controlled effect matrix and open general-host requirements. R11 remains open until a physical digital pair passes. No criterion was waived.
 
 D15 adds [instrument and software return evidence](../validation/PHASE_5_PLUGIN_MATRIX.md). R08 recall passed again on approved local patches. R09 controlled instruments passed every required OS/format pair plus CLAP. R11 software capture passed its numerical portion. Keep physical digital validation, general host containment and live synchronization open. [Every gate](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) retains its original scope.
+
+D16 is pending. The [proposed milestones](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md) add fixture details only. All seven Phase 6 gates, the two-minute open cue and outstanding predecessor conditions remain in force.

@@ -72,3 +72,5 @@ Phase 5 authorization activates [D14](../decisions/README.md) for R08, R09, R11 
 ### D15 qualification update
 
 R08 and R35 retain editable, score-preserving mappings for all eight patches. R09 and R29 require scoped instrument identity, independent control checks and recovery. R11 and R33 distinguish process loopback, actual device timing and offline performance. R20, R22–26 and R34 retain the applied-state, event, revision and provenance boundaries. See the [gate ledger](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md).
+
+D16 proposal only. Trace R01/04/06/12/15/19/25 through the [Phase 6 assessment](../validation/PHASE_6_DEPENDENCY_ASSESSMENT.md) to [M0–M7](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md). R08/09/11 remain governed by the [open register](../validation/PHASE_5_OUTSTANDING_QUALIFICATION.md). Preserve R20/26–29/34 and D1–15.
