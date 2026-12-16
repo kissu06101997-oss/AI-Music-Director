@@ -1,0 +1,52 @@
+{
+  "platform": "Windows",
+  "machine": "AMD64",
+  "python": "3.14.4",
+  "stimulus": "synthetic impulses",
+  "runs": [
+    {
+      "rate": 44100,
+      "frames": 135975,
+      "onsets": [
+        0,
+        3150,
+        66150,
+        73500,
+        124950
+      ],
+      "maxMidiGridDifferenceSamples": 3,
+      "alignmentErrorSamples": 0,
+      "identicalBlocks": [
+        64,
+        257,
+        1024
+      ],
+      "wavHashes": [
+        "41df413f5532f7469bac3c82ee34a7d6d7a8b06a8dcac7f7f498197266bda3f4",
+        "b04a275f65d4ee97aa3e8fc0d4bf3f5f07c19462e5e4a54763091eb10aada4b6"
+      ]
+    },
+    {
+      "rate": 48000,
+      "frames": 148000,
+      "onsets": [
+        0,
+        3429,
+        72000,
+        80000,
+        136000
+      ],
+      "maxMidiGridDifferenceSamples": 4,
+      "alignmentErrorSamples": 0,
+      "identicalBlocks": [
+        64,
+        257,
+        1024
+      ],
+      "wavHashes": [
+        "e8ae1f46f4419c3aba15e226ff3d25c0cf5c396e659d030bc99e8f78ea41a370",
+        "c4220990bd1475b08c7ab4c3abf27036d96259eba0d4d22e2800cda220ea5734"
+      ]
+    }
+  ]
+}
