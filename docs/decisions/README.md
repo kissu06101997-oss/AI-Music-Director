@@ -42,3 +42,9 @@ For R09 use reviewed original DSP behind pinned, disposable adapters plus the sy
 ## D16 | Conditional Offline Progression — approved by owner
 
 The roadmap requires Phase 5 before Director and mix. Owner authorized M0–M7 from 997ebca. Permit overlapping offline development while keeping Phase 5 open. The [dependency assessment](../validation/PHASE_6_DEPENDENCY_ASSESSMENT.md) shows which jobs consume stored data. Retain every [qualification obligation](../validation/PHASE_5_OUTSTANDING_QUALIFICATION.md) and require closure of applicable predecessor gates before phase exit and production release. Sequential execution remains the default and reduces rework. Overlap risks stale bindings and repeated QA. Pin dependencies, revalidate changed backends, stop affected jobs on scope expansion or failed regression and revert to sequential work if isolation fails. No new dependency or licence decision.
+
+## D17 | Offline Director, performance and stereo candidates
+
+Under D16, bind host-selected choices to immutable proposals, deterministic dependent jobs, reviewed patches and a limited feed-forward mix. Keep symbolic intent, instrument bindings, acoustic receipts and delivery decisions separate. This reuses the existing scheduler and score while limiting composition to explicit profiles and the mix to reviewed stereo processing. An unconstrained text or plugin execution path would lose reproducibility and grant isolation. Deny stale inputs, unsupported gestures, changed tools, uncertain reference permissions and unreviewed publication. Preserve the prior revision on failure.
+
+R01/02/04/06/07/08/12/15/19/25/29/34 use the [operator guide](../implementation/PHASE_6_MUSIC_DIRECTOR.md), [measured evidence](../validation/PHASE_6_TEST_RESULTS.md) and [carried-forward terms](../licensing/PHASE_6_DEPENDENCIES.md). Recheck affected metrics after any binding or calibration change. No change to project licence or Phase 5 prerequisites.

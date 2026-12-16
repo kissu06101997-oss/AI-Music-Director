@@ -7,7 +7,14 @@
 | 3 | Approved baseline df0bd6e | [Foundation](../validation/PHASE_3_COMPLETION_REPORT.md) |
 | 4 | Approved | [Completion](../validation/PHASE_4_COMPLETION_REPORT.md) |
 | 5 | IMPLEMENTED — FINAL QUALIFICATION PENDING | [Qualification](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) |
-| 6 | Approved under D16, offline development | [Conditional recommendation](../validation/PHASE_6_READINESS_REPORT.md) |
+| 6 | Offline M0–M7 implemented. Acceptance pending R06, R12 and predecessor gates | [Handoff](../validation/PHASE_6_COMPLETION_REPORT.md) |
+| 7 | NO-GO. No authorization or implementation | [Readiness](../validation/PHASE_7_READINESS.md) |
+
+## Current handoff
+
+Stop at owner review. Current software and labs are at 394c9ef. To verify the station run `python docs/validation/check_phase6.py --private`. Listen in renders/Director/Listen. Current projects are in sessions/Director. The earlier renders/Phase6 draft predates the notation correction. No prior session was replaced.
+
+The remaining acceptance blockers are independent musician and engineer reviews and [Q1–Q8](../validation/PHASE_5_OUTSTANDING_QUALIFICATION.md). Next assign the [private ballots](../validation/PHASE_6_MUSICAL_REVIEW.md) to two qualified players per tradition and two engineers. Record real findings and resolve defects before retesting. Arrange physical R11 validation with the owner separately. Keep live operation, external plugins, release, licence selection and Phase 7 blocked. Earlier phase entries below are historical.
 
 ## Resume record
 
@@ -71,3 +78,5 @@ Checklist in execution order: M0 baseline → M1 direction → M2 reference revi
 - [x] Reconciled written dynamics and performance envelopes on edit. Current listening packet is renders/Director, restored project in sessions/Director. Verified 119 hashes and [cello comparison](../validation/PHASE_6_COMPARISON.json). Windows 68 tests passed in 39.375 s plus locked checks and wheel. Next prepare blinded review sets and handoff.
 
 - [x] Added blind A/B and phrase packet in renders/Review6, 14 denied releases after QC injection, 69 local regression passes in 37.190 s. Reran interruption, mute and approved instrument and effect labs. [Results](../validation/PHASE_6_REGRESSION.json). No panel votes collected.
+
+- [x] M0–M7 offline handoff. [Operator guide](../implementation/PHASE_6_MUSIC_DIRECTOR.md), [test report](../validation/PHASE_6_TEST_RESULTS.md), [listening guide](../validation/PHASE_6_MUSICAL_REVIEW.md) and [licensing](../licensing/PHASE_6_DEPENDENCIES.md) delivered. Runtime 19b8865 passed all six jobs. Local software and review labs 394c9ef matched origin/main. Final post-push receipt belongs in renders/Director/HANDOFF.json. Stop before Phase 7.

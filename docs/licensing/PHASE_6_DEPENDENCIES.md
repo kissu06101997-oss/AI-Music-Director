@@ -1,0 +1,14 @@
+# Phase 6 dependency and rights review
+
+Applies to the private Windows offline productions and the controlled test matrix. The carried-forward [production review](PHASE_5_PRODUCTION_REVIEW.md), [qualification ledger](PHASE_5_QUALIFICATION.md) and [D16 limits](../validation/PHASE_6_DEPENDENCY_ASSESSMENT.md) still apply.
+
+| Component | Verified scope | Distribution boundary |
+|---|---|---|
+| Python, SQLite, uv lock and native compiler | No change to pyproject.toml or uv.lock from 997ebca. New code uses the existing environment, Python standard library and original C++20. The wheel retains the prior 0.5.0 version. Identify these builds by commit | No new package approval or version release. Retain earlier dependency and compiler reviews |
+| FFmpeg and FFprobe | External 9.0.1 Gyan full build on Windows. Both local binaries report GPL version 3 or later via -L. [Pinned digests](../../src/studio/mastering.py) and [calibration](../validation/R19_METERS.json). See [FFmpeg licensing](https://ffmpeg.org/legal.html) | Invoke as local processes. No executable, linked library or codec archive included. A different build needs identity, terms and meter review |
+| FreePats Upright KW and VSCO 2 CE | Previously reviewed CC0 selections, fixed local inventory. External FluidSynth 2.6.4 with LGPL-2.1 licence text for piano. Synth, tabla and veena use project code | No bank, FluidSynth, DLLs, imagery, comparison samples or external presets committed. Respect per-file terms and repeat binary review before any redistribution |
+| Controlled format tests | Previously reviewed MIT interface checkout, ISC DPF and platform fixtures only in their existing restricted labs | Excluded from production paths. Preserve applicable notices for any future package. No third-party module approval |
+| Standards and musical study | Generated numeric stimuli follow the selected [EBU Tech 3341 table](https://tech.ebu.ch/docs/tech/tech3341.pdf). Profile references are linked in the [guide](../implementation/PHASE_6_MUSIC_DIRECTOR.md). The R04 reference is seeded synthetic data | No external test audio, copyrighted passage, annotated score or source document distributed |
+| Productions | Codex supplied original brief parameters and motif contours for this project. Local deterministic tools developed the four cues. No private reference upload, voice, commercial sample service, paid API, model weights or licensed visual assets | Private study and listening only. The manifests identify local material. Originality screening is limited to supplied observations. No guarantee of clearance or exclusive rights |
+
+Keep any future source authorization receipts outside Git with each ledger ID and consent scope. Require a separate review for public use, new banks, changed tools, model providers, restricted recordings or additional third-party materials. The open-source goal remains. The owner has not selected a project licence.

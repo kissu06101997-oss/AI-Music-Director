@@ -61,3 +61,5 @@ The [production test record](../validation/PHASE_5_TEST_RESULTS.md) reports exac
 D15 adds [instrument and software return evidence](../validation/PHASE_5_PLUGIN_MATRIX.md). R08 recall passed again on approved local patches. R09 controlled instruments passed every required OS/format pair plus CLAP. R11 software capture passed its numerical portion. Keep physical digital validation, general host containment and live synchronization open. [Every gate](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) retains its original scope.
 
 D16 approved for development. The [milestones](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md) add fixture details only. All seven Phase 6 gates, the two-minute open cue and outstanding predecessor conditions remain in force.
+
+Under D17 the [Phase 6 results](../validation/PHASE_6_TEST_RESULTS.md) cover R01, R04 synthetic controls, R15 and R19 on the pinned station, R25 and the two-minute integration exercise. The [panel packet](../validation/PHASE_6_MUSICAL_REVIEW.md) does not close R06 or R12. Revalidate Q1–Q8 independently. Keep every original threshold.
