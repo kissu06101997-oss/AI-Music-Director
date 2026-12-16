@@ -1,0 +1,42 @@
+{
+  "applied": 1183,
+  "records": {
+    "Bass": {
+      "actions": 114,
+      "final": "681241bd02561af24d014ebc2b8bcf1c87de0c1a25e9ddb308255ecb70f27989",
+      "seek": "4b23e8a2fd94a2584fc2e55ca4902486390b8bcd8a5617793af054dd9d238b83"
+    },
+    "Cello": {
+      "actions": 194,
+      "final": "8474221d739a864f80beb3fcf4b8570be8a930a3ca4763a2a99a10edc4919783",
+      "seek": "b7b1575a62ab87b8407968d08bf7debf8ff9a5026125a080190ef10f2eee9812"
+    },
+    "Percussion": {
+      "actions": 100,
+      "final": "b17817fe1baa161fb2e1f840a441e8105b88adccdead87256d75cd3a07039d0a",
+      "seek": "ef749735177897babfeb4451a723e3c4df913af3eb2f838929b6d06584fbfa27"
+    },
+    "Synth": {
+      "actions": 192,
+      "final": "7d46a12179f24d1035df569001e5d8add3a36068e4e7a272bee22aaad3d66661",
+      "seek": "46782c50b17f2fc35608f964aa4ca654fba7af470167ba2a99f91be81872faaf"
+    },
+    "Tabla": {
+      "actions": 236,
+      "final": "9f46c8c4923669fd9d73a62656b6899bf547089e546ec0d34c13fe306a3ba4c8",
+      "seek": "dc175047a5753e0a721ed01c788b09aa3a6dd2ca03b660f5f6e065bb1d2a98b9"
+    },
+    "Veena": {
+      "actions": 187,
+      "final": "533a16f953598613381c4aa17a4cd8f052f42228b8da278e29971538f87cc1b4",
+      "seek": "0989862eae0826ad904101f9b2f615ce8baffc60f19ab585c14f71bab4016404"
+    },
+    "Violin": {
+      "actions": 160,
+      "final": "eb5ba00dec9941a0c89ff28eac7c469d79d9bac485a775c7a06653c354b12f9a",
+      "seek": "d497c3a2912eebd276e4f91b6e6fa7c3df3c875fab4a370eacc03b4e93d3b664"
+    }
+  },
+  "excluded": "Piano SMF has no applied sample telemetry",
+  "live": "unverified"
+}

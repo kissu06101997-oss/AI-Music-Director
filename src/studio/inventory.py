@@ -107,18 +107,27 @@ def discover(
     return {"key": key, "status": status, "reasons": reasons}
 
 
-def bind_audio(s, part, patch, backend, rights, alternative=None, approval=None):
+def bind_audio(s, part, patch, backend, rights, alternative=None, project=None):
     from .contracts import check
 
     check("patchMap", patch)
     if alternative:
-        ensure(
-            approval
-            == fingerprint(
-                [fingerprint(s), part["id"], patch, alternative, backend, rights]
-            ),
-            "alternative needs fresh human approval",
+        from .contracts import decode
+        from .music_service import load
+
+        if project is None:
+            raise PermissionError("human review required")
+        project.need("CONTROL_PLUGINS")
+        base = project.head
+        ensure(s == load(project, base), "stale binding base")
+        scope = fingerprint(
+            [fingerprint(s), part["id"], patch, alternative, backend, rights]
         )
+        row = project.db.execute(
+            "SELECT body FROM approvals WHERE rev=? AND scope=?", (base, scope)
+        ).fetchone()
+        if not row or decode("approval", row[0])["decision"] != "approved":
+            raise PermissionError("alternative needs fresh human approval")
         patch = check("patchMap", alternative)
     ensure(
         part in s["parts"] and part["instrument"] == patch["id"].split(".")[0],

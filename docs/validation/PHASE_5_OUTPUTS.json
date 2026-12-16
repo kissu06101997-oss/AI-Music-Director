@@ -1,0 +1,134 @@
+{
+  "comparison.json": {
+    "sha256": "d6f87a3cc408e02c2300ab6633bb9cdbb297c40530a93dd67cfdfd0d54fdf1d8",
+    "bytes": 3939
+  },
+  "events.json": {
+    "sha256": "2a6cc7be9e40687f0a598c70faa6a414899e24a5f3ad0c4a7854438da69110f2",
+    "bytes": 31600
+  },
+  "Original/Bass.wav": {
+    "sha256": "7ca4b54e3739d8ee10095e935aba66bc3d10d717c0aef64edf0269493b30c75f",
+    "bytes": 32256668
+  },
+  "Original/Cello.wav": {
+    "sha256": "6773e1260d02e5c773f2be504191e4c34af1caa922da51ebacc41db3e8a261aa",
+    "bytes": 32256668
+  },
+  "Original/manifest.json": {
+    "sha256": "cb9537f59bbfeb50141eea2aadb0ed40bcc57f43ee4e5b0f49799b2687bba67c",
+    "bytes": 22348
+  },
+  "Original/Percussion.wav": {
+    "sha256": "c94798b01ec9f72c2509ded6fd1348a43745b87f0007748cbf6f58c25dea27dc",
+    "bytes": 32256668
+  },
+  "Original/Piano.wav": {
+    "sha256": "c8d5c51640e2c7b876ca182d8f52ed8434f297b9ccb9a99517e4dff1df08235b",
+    "bytes": 32256668
+  },
+  "Original/plans.json": {
+    "sha256": "0b39b0394e4381075cf77ecbb27db09aa7975a6b2cc314e44f00ca748ed65dd0",
+    "bytes": 76108
+  },
+  "Original/projection.json": {
+    "sha256": "e3f61e041a987283e67165f13331676602ec1eb03b01b68c9bff859a7c5dd0f7",
+    "bytes": 759
+  },
+  "Original/Reference.wav": {
+    "sha256": "0206b7e813624238d77e258a801a0ea7a0cd022df5c6274bc73d1f2e6164e563",
+    "bytes": 32256668
+  },
+  "Original/score.json": {
+    "sha256": "adc7e03549f2a0878dbf777a938027ca9efd175df468bb2d23971c69c4164933",
+    "bytes": 179108
+  },
+  "Original/score.mid": {
+    "sha256": "b459bb0adee140e5c2ae8ad367cc67fe53db0704bc911e2d9e9f75a67647cdd9",
+    "bytes": 38253
+  },
+  "Original/Synth.wav": {
+    "sha256": "411f0df7d71a48892f88e7bd0a9a2cc099df30d9729419d37276cc8b385ffd55",
+    "bytes": 32256668
+  },
+  "Original/Tabla.wav": {
+    "sha256": "28d6e39f04c3e2865499e5dc6416acbbeaee3a37cf2a6bec741eb957e1803068",
+    "bytes": 32256668
+  },
+  "Original/Veena.wav": {
+    "sha256": "493a3dc3c731a6a19c9df7492b45f02d9769a2b3948d6c7134465c24cc662800",
+    "bytes": 32256668
+  },
+  "Original/Violin.wav": {
+    "sha256": "048ebde356e66cce26298dafcbf75547ec9e7090c66cb7820fc473b836cd8147",
+    "bytes": 32256668
+  },
+  "Revised/Cello.wav": {
+    "sha256": "b0ac922309672eb5f296280bf6fef418c62314d33c0ac819bfd05276250e93b1",
+    "bytes": 32256668
+  },
+  "Revised/manifest.json": {
+    "sha256": "ce9d46d369e9a62b87624b61d1c1f401235350fc00ce6fe0ce361008fa239f44",
+    "bytes": 22694
+  },
+  "Revised/plans.json": {
+    "sha256": "3629d88f0ba560934b2a656221df4f9ec402ce92374bb76a32d6925f5a1578d1",
+    "bytes": 76108
+  },
+  "Revised/projection.json": {
+    "sha256": "e3f61e041a987283e67165f13331676602ec1eb03b01b68c9bff859a7c5dd0f7",
+    "bytes": 759
+  },
+  "Revised/Reference.wav": {
+    "sha256": "6ab32c8f23e1de0ebe90c949fcfb030d140792edb7922b6ec5b3c046a1bdfa1d",
+    "bytes": 32256668
+  },
+  "Revised/score.json": {
+    "sha256": "bd26006e47d310efc8a47a195c8d5994d348ecfb03ba6dd6cbdee82ffcaa1afe",
+    "bytes": 179108
+  },
+  "Revised/score.mid": {
+    "sha256": "b459bb0adee140e5c2ae8ad367cc67fe53db0704bc911e2d9e9f75a67647cdd9",
+    "bytes": 38253
+  },
+  "twin.json": {
+    "sha256": "78fe0407076980fc015e260726c1c8677c9993d1a88d9fec28f83c32d55cf44d",
+    "bytes": 1627
+  },
+  "Listen/OriginalReference.wav": {
+    "sha256": "de38f0c7d7b7b249301a7c77b907892d7a45271e4c610cbbb8693409784ef711",
+    "bytes": 16128158,
+    "method": "PCM16, TPDF, gain 3",
+    "rangeSeconds": [
+      0,
+      84
+    ]
+  },
+  "Listen/OriginalCello.wav": {
+    "sha256": "66d2ccb5c66f0482e4fe1b4f8468b869bae97d573efa4c2b377460ad55d2f773",
+    "bytes": 3840158,
+    "method": "PCM16, TPDF, gain 3",
+    "rangeSeconds": [
+      40,
+      60
+    ]
+  },
+  "Listen/RevisedReference.wav": {
+    "sha256": "c41bcd0284e01eaef7d3850e8dbef887cb9fc40c4f5f64d6c59f994f16217185",
+    "bytes": 16128158,
+    "method": "PCM16, TPDF, gain 3",
+    "rangeSeconds": [
+      0,
+      84
+    ]
+  },
+  "Listen/RevisedCello.wav": {
+    "sha256": "b86d85c136647a04d66d627e0a31a40cef036d7f4fc59c63cd8a64754b442247",
+    "bytes": 3840158,
+    "method": "PCM16, TPDF, gain 3",
+    "rangeSeconds": [
+      40,
+      60
+    ]
+  }
+}

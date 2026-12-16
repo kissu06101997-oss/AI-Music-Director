@@ -91,8 +91,11 @@ struct Voice {
     double freq = tuning * exp2((midi - 69 + cents * .01 + bend) / 12.);
     double gain = velocity / 100. * control(at, 1, 127) / 127.;
     double env = exp(-release * (model == 2 ? 10. : model == 3 ? 8. : 18.));
+    // The soft D cello zone is markedly quieter than the A zone.
+    if (model == 1 && root == 50 && action == 0)
+      gain *= 1.85;
     if (action == 1)
-      env *= (model == 1 ? .18 : 1.) * (1 + .65 * exp(-5 * t));
+      env *= (model == 1 ? .22 : 1.) * (1 + .65 * exp(-5 * t));
     double y = 0;
     phase += tau * freq / rate;
     if (model == 1) {
@@ -112,7 +115,7 @@ struct Voice {
                     .14 * sin(phase * 4);
       double cutoff = 200 + color * 24 * control(at, 2, 48);
       low += (1 - exp(-tau * cutoff / rate)) * (wave - low);
-      y = low * (1 - exp(-60 * t)) * (.72 + .28 * exp(-8 * t));
+      y = low * (1 - exp(-155 * t)) * (.72 + .28 * exp(-8 * t));
     } else if (model == 3) {
       // Loaded treble membrane. Distinct rim / open modes and left-hand bass
       // pressure.

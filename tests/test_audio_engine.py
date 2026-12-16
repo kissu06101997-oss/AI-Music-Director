@@ -178,3 +178,51 @@ class EngineTests(unittest.TestCase):
             with self.assertRaises(PermissionError):
                 render(p, p.head, build=self.root)
             self.assertFalse((p.path / "exports").exists())
+
+    def test_bad_audio_no_publication(self):
+        from studio.workers import quarantine, review
+
+        for index, value in enumerate([1.0, float("nan"), float("inf")]):
+            name = "Invalid" + str(index)
+            with Project(self.root, name, owner(name), True) as p:
+                stage = p.path / "bad"
+                stage.mkdir()
+                bad = stage / "raw"
+                bad.write_bytes(struct.pack("<ff", value, 0.0) + bytes(8 * 255))
+                with self.assertRaises(RuntimeError):
+                    execute(
+                        p,
+                        self.root,
+                        stage,
+                        sum_plan(48000, 256),
+                        "bad",
+                        lambda: False,
+                        [(bad, 0)],
+                    )
+                self.assertIn(self.binary, quarantine(p))
+                review(p, self.binary)
+                self.assertFalse(quarantine(p))
+                self.assertFalse(list(p.events(kind="audio.rendered")))
+
+    def test_approval_bound_to_revision_and_patch(self):
+        from studio.inventory import bind_audio
+        from studio.music_service import save_music
+        from studio.render import rights_for
+
+        with Project(self.root, "Approval", owner("Approval"), True) as p:
+            s = synth()
+            rev = save_music(p, p.head, s)
+            voice = s["parts"][0]
+            patch, alt = [profile("Synth", b) for b in (False, True)]
+            rights = rights_for("Synth")
+            args = (s, voice, patch, self.binary, rights, alt, p)
+            with self.assertRaises(PermissionError):
+                bind_audio(*args)
+            scope = fingerprint(
+                [fingerprint(s), voice["id"], patch, alt, self.binary, rights]
+            )
+            p.approve(rev, scope)
+            self.assertEqual(bind_audio(*args)["fallback"], "approved")
+            p.restore(rev, rev)
+            with self.assertRaises(PermissionError):
+                bind_audio(*args)

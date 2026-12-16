@@ -1,0 +1,23 @@
+{
+  "status": "unverified",
+  "header": "7e4f3f13c8fe66df2080ac3dd12a89193e3c2463cb7f067c798abd7331cd8ee6",
+  "build": {
+    "binary": "23f3bcc69e22583b6ca2d84802684f35d98cd0ae3ab66c80dc2fbe69ea21377e",
+    "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+    "source": "7be994815832fd92e30174c53f36f0435cd71c3e3a170e4862941e34e94ebe9f",
+    "system": "Windows-11-10.0.26300-SP0"
+  },
+  "inventory": [
+    "backend WASAPI",
+    "out 0 Speaker (Realtek(R) Audio)",
+    "in 0 Microphone (Maono AI Microphone)",
+    "in 1 Microphone Array (AMD Audio Device)"
+  ],
+  "captureStarted": false,
+  "duration": null,
+  "driverClock": null,
+  "offsetSamples": null,
+  "droppedBlocks": null,
+  "blocker": "No dedicated digital return exposed. Microphones excluded.",
+  "offlinePCM": "R08.json contains three matching PCM hashes per instrument per rate, PHASE_5_BENCHMARK.json has 14 native prints."
+}

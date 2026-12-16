@@ -127,7 +127,7 @@ def courtyard():
                 0,
                 2,
                 cello,
-                71 + pulse,
+                100 if bar == 4 else 71 + pulse,
                 points=[
                     point("cc11", 0, 92),
                     point("cc11", 1, 125),

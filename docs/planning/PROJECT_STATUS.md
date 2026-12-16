@@ -25,9 +25,9 @@ Owner authorized 5A–H only. Baseline main b501d6617a7657df5f42e76a3c784476aa36
 - [x] 5B Discovery and asset closure
 - [x] 5C Supervised piano. Windows offline, pedal A/B and three repeat prints per rate. See R08_PIANO.json.
 - [x] 5D Native dry path. Both rates and compensated impulses tested. Publication, host and lab gates follow.
-- [ ] 5E Host laboratory. Windows VST3 processor fixture passed both rates and worker faults. Hosted matrix and instrument extensions pending.
+- [ ] 5E Host laboratory. Windows VST3 processor fixture passed both rates and worker faults. Hosted effects matrix passed 10/10. Third-party instruments and opaque state remain unverified.
 - [ ] 5F Device tests. Built miniaudio 0.11.23. WASAPI listed speakers and two microphones, no dedicated digital return. No capture started. Next run the armed loopback with a calibrated digital pair. Continue 5G.
-- [x] 5G Evening Courtyard printed locally at renders/Courtyard. Checked 16 cello changes, seven untouched stems, restore and 1,183 native applied actions. Listening qualification remains open.
+- [x] 5G Evening Courtyard printed locally at renders/EveningCourtyard. Checked 16 cello changes, seven untouched stems, restore and 1,183 native applied actions. Listening qualification remains open.
 - [ ] 5H Evidence and review
 
 No Phase 6 or licence selection authorized.

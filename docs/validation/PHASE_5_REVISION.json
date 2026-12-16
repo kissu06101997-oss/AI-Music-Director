@@ -1,0 +1,102 @@
+{
+  "saved": "fa00d7f594ca479892a79a313147401c",
+  "original": "59b1c602c45446f18bac1365b55360e2",
+  "revision": "2679fc808f8c400d9adb9e86fcde564a",
+  "restored": "3038fecfa6d24d0f87f9def00fcc31dd",
+  "snapshot": "5cc369f43d3184b1482f384d0532eb6083c0815379c680af1d8a3b77a90a1184",
+  "changed": 16,
+  "unchangedStems": 7,
+  "inventory": {
+    "Piano": {
+      "key": "f3e3d17ba80ca505b55247f9354c28a0620f37821fdedb966aecf30b47e659da",
+      "status": "Available",
+      "reasons": {}
+    },
+    "Violin": {
+      "key": "5cae7a22f79aa0c79915417c773a5f40a099ccaa647671fb00eacfb34e55f241",
+      "status": "Available",
+      "reasons": {}
+    },
+    "Cello": {
+      "key": "87a716000cd1b0688b738b6d17530ec0033c140a349c316eee988ffed4a0fb3e",
+      "status": "Available",
+      "reasons": {}
+    },
+    "Bass": {
+      "key": "95b0a7e05fe5d0d006ae2e81617487fa970543238a5417ce20138f4025ff2d84",
+      "status": "Available",
+      "reasons": {}
+    },
+    "Percussion": {
+      "key": "5288f5d7dc6495448fb6296aee0e6d0b41b679e2ea17d35e9f785f02d839a813",
+      "status": "Available",
+      "reasons": {}
+    },
+    "Synth": {
+      "key": "e80c0c7c8c1c0b88a06882c3a4272c8960053c7cecd56d3649c8f637dee620d0",
+      "status": "Available",
+      "reasons": {}
+    },
+    "Tabla": {
+      "key": "ba7b91d008edfc60a9e253d68e7efb41ffbb26e0787568521410f2a6475d3050",
+      "status": "Available",
+      "reasons": {}
+    },
+    "Veena": {
+      "key": "2418d342561573a6782da44fecfed6b112f176f76df56983ab368bab255ea50a",
+      "status": "Available",
+      "reasons": {}
+    }
+  },
+  "bindings": [
+    {
+      "id": "Synth",
+      "instrument": "Synth",
+      "family": "Synth.main",
+      "profile": "western",
+      "part": "Synth",
+      "score": "adc7e03549f2a0878dbf777a938027ca9efd175df468bb2d23971c69c4164933",
+      "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+      "patch": "5352ff88c30f1d3299ded85c04b6425c9aa290b58594b3c9473138dd839f11c4",
+      "rig": "none",
+      "rights": {
+        "samples": "13f1136df405b8782f8eecc0f312087aaacb3523e34c84692892c9c2ec09dbb2",
+        "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+        "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+        "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+        "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb",
+        "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f"
+      },
+      "grant": "CONTROL_PLUGINS",
+      "fallback": "block",
+      "schema": "instrumentBinding/1.0"
+    },
+    {
+      "id": "Synth",
+      "instrument": "Synth",
+      "family": "Synth.bright",
+      "profile": "western",
+      "part": "Synth",
+      "score": "adc7e03549f2a0878dbf777a938027ca9efd175df468bb2d23971c69c4164933",
+      "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+      "patch": "3a25e7b8df4b6d595a2e0355426fc31c0b6ed8dcab86ca145fa0ae58a2f8c1f3",
+      "rig": "none",
+      "rights": {
+        "samples": "13f1136df405b8782f8eecc0f312087aaacb3523e34c84692892c9c2ec09dbb2",
+        "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+        "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+        "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+        "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb",
+        "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f"
+      },
+      "grant": "CONTROL_PLUGINS",
+      "fallback": "block",
+      "schema": "instrumentBinding/1.0"
+    }
+  ],
+  "scopeFrames": [
+    1920000,
+    2880000
+  ],
+  "events": "cc45fbbecaee96ba12ae52f4d844be58b237c90ccbb42cbcda6dc388925d0a8f"
+}

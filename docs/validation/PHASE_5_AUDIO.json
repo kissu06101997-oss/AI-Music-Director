@@ -1,0 +1,868 @@
+{
+  "Original": {
+    "format": "FFprobe and FFmpeg float32 decode verified 9 files, stereo 48000 Hz, 4032000 frames, time reference 0",
+    "residualPeakDB": -162.55619765854985,
+    "regions": {
+      "Bass": {
+        "onsetFrame": 240000,
+        "first5msWindowDelay": 192,
+        "limitFrames": 480,
+        "minGateRmsDB": -46.8279409505174,
+        "minGatePeakDB": -35.21856247071532,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Cello": {
+        "onsetFrame": 360000,
+        "first5msWindowDelay": 12384,
+        "limitFrames": 14400,
+        "minGateRmsDB": -44.40480656154102,
+        "minGatePeakDB": -35.16666868455297,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Percussion": {
+        "onsetFrame": 645000,
+        "first5msWindowDelay": 192,
+        "limitFrames": 480,
+        "minGateRmsDB": -44.16925001961248,
+        "minGatePeakDB": -32.20622610762011,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Piano": {
+        "onsetFrame": 0,
+        "first5msWindowDelay": 384,
+        "limitFrames": 480,
+        "minGateRmsDB": -47.751230442389634,
+        "minGatePeakDB": -34.33469550229766,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Synth": {
+        "onsetFrame": 720000,
+        "first5msWindowDelay": 192,
+        "limitFrames": 480,
+        "minGateRmsDB": -40.38995315404285,
+        "minGatePeakDB": -34.59829912724956,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Tabla": {
+        "onsetFrame": 960000,
+        "first5msWindowDelay": 0,
+        "limitFrames": 480,
+        "minGateRmsDB": -44.93964970536328,
+        "minGatePeakDB": -28.520614326643646,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Veena": {
+        "onsetFrame": 1080000,
+        "first5msWindowDelay": 0,
+        "limitFrames": 480,
+        "minGateRmsDB": -40.42395316770691,
+        "minGatePeakDB": -23.804442766096088,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Violin": {
+        "onsetFrame": 480000,
+        "first5msWindowDelay": 4128,
+        "limitFrames": 14400,
+        "minGateRmsDB": -44.95774439777625,
+        "minGatePeakDB": -33.307666397480716,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      }
+    },
+    "mix": {
+      "blockMaxMs": 0.6636,
+      "blockP99ms": 0.0384,
+      "cpuMs": 295.0,
+      "frames": 4032000,
+      "last2sPeak": 0.0,
+      "pcm": "dd54b486d95bb7c35a3b3430ce6d334492332ebeb0094a1035a041862167e4e4",
+      "peak": 0.21410253644,
+      "peakKiB": 3888.0,
+      "plan": "e45a72c65feed10b5b942aa32e9a1f60bd53f3b7b9d86d2b47ea179964006567",
+      "rate": 48000,
+      "readBytes": 258131005.0,
+      "realTimeFactor": 0.0037905,
+      "rms": 0.0242439894567,
+      "wallMs": 318.402,
+      "worker": {
+        "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+        "options": [
+          "/nologo",
+          "/std:c++20",
+          "/O2",
+          "/EHsc",
+          "/MT",
+          "/utf-8",
+          "/Fe:engine.exe",
+          "psapi.lib"
+        ],
+        "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+        "system": "Windows-11-10.0.26300-SP0"
+      }
+    },
+    "stems": {
+      "Bass": {
+        "blockMaxMs": 0.197,
+        "blockP99ms": 0.0419,
+        "cpuMs": 417.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "c73a5dfecd418811bd5d0514c3c2d2fc6d67fe69c0ecdaf60e6c7d8cd682cf63",
+        "peak": 0.0509668663144,
+        "peakKiB": 7276.0,
+        "plan": "cb260f2e00e82c2d370451bd013731ee975b85057d52f95daf6996bd9a72b22b",
+        "rate": 48000,
+        "readBytes": 1557739.0,
+        "realTimeFactor": 0.0051961428571428575,
+        "rms": 0.00480811612369,
+        "wallMs": 436.476,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Cello": {
+        "blockMaxMs": 0.1608,
+        "blockP99ms": 0.0508,
+        "cpuMs": 533.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "6a798993c7a416e9a0be54c2f7b9b50e5fedf03f74537b3a6bdd45773f5daa0e",
+        "peak": 0.0818820595741,
+        "peakKiB": 21488.0,
+        "plan": "af2daae6a1152fe82a5892627857e90f54b8338f2c4736e600551bd70dc5fcdf",
+        "rate": 48000,
+        "readBytes": 11264274.0,
+        "realTimeFactor": 0.006570214285714286,
+        "rms": 0.0118940064742,
+        "wallMs": 551.898,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Percussion": {
+        "blockMaxMs": 0.114,
+        "blockP99ms": 0.0315,
+        "cpuMs": 341.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "c4c4559f179a8ecb920b6474a7a64e7f38354d7dd5bfa3e21b34e7b3e31193e0",
+        "peak": 0.0365596041083,
+        "peakKiB": 6972.0,
+        "plan": "1e7b74a477218b483f54a934d8eb79954cc5b6fec9f13d61c24568eec4be0f0b",
+        "rate": 48000,
+        "readBytes": 1818260.0,
+        "realTimeFactor": 0.004210678571428572,
+        "rms": 0.00391124692378,
+        "wallMs": 353.697,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Piano": {
+        "blockMaxMs": 0.07,
+        "blockP99ms": 0.0007,
+        "cpuMs": 109.0,
+        "external": {
+          "args": [
+            "-ni",
+            "-f",
+            "empty.cfg",
+            "-R",
+            "0",
+            "-C",
+            "0",
+            "-r",
+            "48000",
+            "-F",
+            "upright.wav",
+            "-T",
+            "wav",
+            "-O",
+            "s16",
+            "UprightPianoKW-small-20190703.sf2",
+            "input.mid"
+          ],
+          "build": "FluidSynth 2.6.4",
+          "files": {
+            "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+            "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f",
+            "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+            "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+            "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e"
+          },
+          "frames": 3890688,
+          "midi": "dc8bdfea86f05b8f024574d4b7a1ca5c30d52c1d40aecb59a273119c6b14b140",
+          "ms": 240.688,
+          "pcm": "96aa04ddeaea312c81f0b28709379a44ac1bdaff44ae647b414db010e8dd4cda",
+          "preset": [
+            0,
+            0
+          ],
+          "report": {
+            "errors": [],
+            "intentionallyLossy": [
+              "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+              "section, locks, pickup, phrase, chord and cue labels",
+              "tuning reference, technique and symbolic dynamics beyond explicit curves",
+              "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+              "trailing unplayed silence"
+            ],
+            "normalised": [
+              "absolute endpoints to PPQ",
+              "tempo to microseconds",
+              "ties merged",
+              "bend to 14-bit with two-semitone RPN"
+            ],
+            "preserved": [
+              "part track index and name",
+              "sounding MIDI number",
+              "velocity",
+              "tempo and meter changes",
+              "CC including sustain",
+              "pitch bend"
+            ],
+            "unsupported": [],
+            "warnings": []
+          },
+          "state": "a4cbfd4009a6922c4e100b9e7ed3a9a61b61e3d7e88c49f55917eb3beeee37bf"
+        },
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "c159043a58c1f70f9919ae3bee82b391eec542b8a820d29e1f6e00e9d324f5dd",
+        "peak": 0.0764026269317,
+        "peakKiB": 49204.0,
+        "plan": "7fc9ae3052c27fd6827036cdf565adc50842360bde0605343b4b48a2f190b957",
+        "rate": 48000,
+        "readBytes": 15645746.0,
+        "realTimeFactor": 0.002046047619047619,
+        "rms": 0.00871800756024,
+        "wallMs": 171.868,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Synth": {
+        "blockMaxMs": 0.3037,
+        "blockP99ms": 0.0665,
+        "cpuMs": 575.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "7bc9776501c23b55357456471e661d470386ee82f5125821fd2c52378e317322",
+        "peak": 0.024534791708,
+        "peakKiB": 3988.0,
+        "plan": "5bc595f4d67eff51a111b904e0f90e6e24fc92ca5d9b753a3440ec496d2a9c11",
+        "rate": 48000,
+        "readBytes": 85224.0,
+        "realTimeFactor": 0.007087011904761905,
+        "rms": 0.00786874969167,
+        "wallMs": 595.309,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Tabla": {
+        "blockMaxMs": 0.5856,
+        "blockP99ms": 0.2569,
+        "cpuMs": 1657.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "2b0ef9d3964b3527e8310f8221cc0a75367540db82fad1fd51199656dc67f75e",
+        "peak": 0.12405718863,
+        "peakKiB": 3860.0,
+        "plan": "d7997dbe0740f4e8241ac520eea8195254e66d2f041ee53db7e4383dd46b0d37",
+        "rate": 48000,
+        "readBytes": 86889.0,
+        "realTimeFactor": 0.019963095238095238,
+        "rms": 0.00881453215588,
+        "wallMs": 1676.9,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Veena": {
+        "blockMaxMs": 1.1294,
+        "blockP99ms": 0.487,
+        "cpuMs": 3138.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "1e78545f7e2a7b7bfffaafc6a53efa178e80bdf6a4cd59cd720bb2b41f2c8861",
+        "peak": 0.126750901341,
+        "peakKiB": 3988.0,
+        "plan": "e4682ad97d3ab0ef72040750bab5c98e2542746a4e9ccbb34127dd98cb698273",
+        "rate": 48000,
+        "readBytes": 85580.0,
+        "realTimeFactor": 0.03758294047619048,
+        "rms": 0.0100857390692,
+        "wallMs": 3156.967,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Violin": {
+        "blockMaxMs": 0.2952,
+        "blockP99ms": 0.0791,
+        "cpuMs": 557.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "c2ffdedc084ff7d2d5e43b4661fc17759dfbdf3cebee02d53da3977aad813971",
+        "peak": 0.0813583955169,
+        "peakKiB": 16912.0,
+        "plan": "7c252bb283c1aa09755405c79f508fc07cec12243952f879f971595b3edf94fd",
+        "rate": 48000,
+        "readBytes": 5513879.0,
+        "realTimeFactor": 0.006840607142857143,
+        "rms": 0.00746244060475,
+        "wallMs": 574.611,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      }
+    }
+  },
+  "Revised": {
+    "format": "FFprobe and FFmpeg float32 decode verified 9 files, stereo 48000 Hz, 4032000 frames, time reference 0",
+    "residualPeakDB": -162.55619765854985,
+    "regions": {
+      "Bass": {
+        "onsetFrame": 240000,
+        "first5msWindowDelay": 192,
+        "limitFrames": 480,
+        "minGateRmsDB": -46.8279409505174,
+        "minGatePeakDB": -35.21856247071532,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Cello": {
+        "onsetFrame": 360000,
+        "first5msWindowDelay": 12384,
+        "limitFrames": 14400,
+        "minGateRmsDB": -44.40480656154102,
+        "minGatePeakDB": -35.16666868455297,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Percussion": {
+        "onsetFrame": 645000,
+        "first5msWindowDelay": 192,
+        "limitFrames": 480,
+        "minGateRmsDB": -44.16925001961248,
+        "minGatePeakDB": -32.20622610762011,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Piano": {
+        "onsetFrame": 0,
+        "first5msWindowDelay": 384,
+        "limitFrames": 480,
+        "minGateRmsDB": -47.751230442389634,
+        "minGatePeakDB": -34.33469550229766,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Synth": {
+        "onsetFrame": 720000,
+        "first5msWindowDelay": 192,
+        "limitFrames": 480,
+        "minGateRmsDB": -40.38995315404285,
+        "minGatePeakDB": -34.59829912724956,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Tabla": {
+        "onsetFrame": 960000,
+        "first5msWindowDelay": 0,
+        "limitFrames": 480,
+        "minGateRmsDB": -44.93964970536328,
+        "minGatePeakDB": -28.520614326643646,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Veena": {
+        "onsetFrame": 1080000,
+        "first5msWindowDelay": 0,
+        "limitFrames": 480,
+        "minGateRmsDB": -40.42395316770691,
+        "minGatePeakDB": -23.804442766096088,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      },
+      "Violin": {
+        "onsetFrame": 480000,
+        "first5msWindowDelay": 4128,
+        "limitFrames": 14400,
+        "minGateRmsDB": -44.95774439777625,
+        "minGatePeakDB": -33.307666397480716,
+        "unexpectedQuiet": [],
+        "maxSMFTickError": 0
+      }
+    },
+    "mix": {
+      "blockMaxMs": 0.7098,
+      "blockP99ms": 0.0473,
+      "cpuMs": 332.0,
+      "frames": 4032000,
+      "last2sPeak": 0.0,
+      "pcm": "6d9dbc7d19089634ab36c77441e665e62f45bbdd54ec2ef8f111c4d14e94853b",
+      "peak": 0.22269448638,
+      "peakKiB": 3888.0,
+      "plan": "e45a72c65feed10b5b942aa32e9a1f60bd53f3b7b9d86d2b47ea179964006567",
+      "rate": 48000,
+      "readBytes": 258131005.0,
+      "realTimeFactor": 0.004186011904761905,
+      "rms": 0.0251984417609,
+      "wallMs": 351.625,
+      "worker": {
+        "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+        "options": [
+          "/nologo",
+          "/std:c++20",
+          "/O2",
+          "/EHsc",
+          "/MT",
+          "/utf-8",
+          "/Fe:engine.exe",
+          "psapi.lib"
+        ],
+        "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+        "system": "Windows-11-10.0.26300-SP0"
+      }
+    },
+    "stems": {
+      "Bass": {
+        "blockMaxMs": 0.197,
+        "blockP99ms": 0.0419,
+        "cpuMs": 417.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "c73a5dfecd418811bd5d0514c3c2d2fc6d67fe69c0ecdaf60e6c7d8cd682cf63",
+        "peak": 0.0509668663144,
+        "peakKiB": 7276.0,
+        "plan": "cb260f2e00e82c2d370451bd013731ee975b85057d52f95daf6996bd9a72b22b",
+        "rate": 48000,
+        "readBytes": 1557739.0,
+        "realTimeFactor": 0.0051961428571428575,
+        "rms": 0.00480811612369,
+        "wallMs": 436.476,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Cello": {
+        "blockMaxMs": 0.1601,
+        "blockP99ms": 0.0616,
+        "cpuMs": 672.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "b2567464bce760a5e0a968d2d9aaa0a62979a4cb19283571259f5959a652ceab",
+        "peak": 0.101143032312,
+        "peakKiB": 21488.0,
+        "plan": "7d0b5855c106f072dda07232e9e0aa861cea85fa6e0d790b238f731edf7048cf",
+        "rate": 48000,
+        "readBytes": 11347228.0,
+        "realTimeFactor": 0.008242488095238094,
+        "rms": 0.0137299413589,
+        "wallMs": 692.369,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Percussion": {
+        "blockMaxMs": 0.114,
+        "blockP99ms": 0.0315,
+        "cpuMs": 341.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "c4c4559f179a8ecb920b6474a7a64e7f38354d7dd5bfa3e21b34e7b3e31193e0",
+        "peak": 0.0365596041083,
+        "peakKiB": 6972.0,
+        "plan": "1e7b74a477218b483f54a934d8eb79954cc5b6fec9f13d61c24568eec4be0f0b",
+        "rate": 48000,
+        "readBytes": 1818260.0,
+        "realTimeFactor": 0.004210678571428572,
+        "rms": 0.00391124692378,
+        "wallMs": 353.697,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Piano": {
+        "blockMaxMs": 0.07,
+        "blockP99ms": 0.0007,
+        "cpuMs": 109.0,
+        "external": {
+          "args": [
+            "-ni",
+            "-f",
+            "empty.cfg",
+            "-R",
+            "0",
+            "-C",
+            "0",
+            "-r",
+            "48000",
+            "-F",
+            "upright.wav",
+            "-T",
+            "wav",
+            "-O",
+            "s16",
+            "UprightPianoKW-small-20190703.sf2",
+            "input.mid"
+          ],
+          "build": "FluidSynth 2.6.4",
+          "files": {
+            "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+            "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f",
+            "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+            "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+            "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e"
+          },
+          "frames": 3890688,
+          "midi": "dc8bdfea86f05b8f024574d4b7a1ca5c30d52c1d40aecb59a273119c6b14b140",
+          "ms": 240.688,
+          "pcm": "96aa04ddeaea312c81f0b28709379a44ac1bdaff44ae647b414db010e8dd4cda",
+          "preset": [
+            0,
+            0
+          ],
+          "report": {
+            "errors": [],
+            "intentionallyLossy": [
+              "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+              "section, locks, pickup, phrase, chord and cue labels",
+              "tuning reference, technique and symbolic dynamics beyond explicit curves",
+              "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+              "trailing unplayed silence"
+            ],
+            "normalised": [
+              "absolute endpoints to PPQ",
+              "tempo to microseconds",
+              "ties merged",
+              "bend to 14-bit with two-semitone RPN"
+            ],
+            "preserved": [
+              "part track index and name",
+              "sounding MIDI number",
+              "velocity",
+              "tempo and meter changes",
+              "CC including sustain",
+              "pitch bend"
+            ],
+            "unsupported": [],
+            "warnings": []
+          },
+          "state": "a4cbfd4009a6922c4e100b9e7ed3a9a61b61e3d7e88c49f55917eb3beeee37bf"
+        },
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "c159043a58c1f70f9919ae3bee82b391eec542b8a820d29e1f6e00e9d324f5dd",
+        "peak": 0.0764026269317,
+        "peakKiB": 49204.0,
+        "plan": "7fc9ae3052c27fd6827036cdf565adc50842360bde0605343b4b48a2f190b957",
+        "rate": 48000,
+        "readBytes": 15645746.0,
+        "realTimeFactor": 0.002046047619047619,
+        "rms": 0.00871800756024,
+        "wallMs": 171.868,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Synth": {
+        "blockMaxMs": 0.3037,
+        "blockP99ms": 0.0665,
+        "cpuMs": 575.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "7bc9776501c23b55357456471e661d470386ee82f5125821fd2c52378e317322",
+        "peak": 0.024534791708,
+        "peakKiB": 3988.0,
+        "plan": "5bc595f4d67eff51a111b904e0f90e6e24fc92ca5d9b753a3440ec496d2a9c11",
+        "rate": 48000,
+        "readBytes": 85224.0,
+        "realTimeFactor": 0.007087011904761905,
+        "rms": 0.00786874969167,
+        "wallMs": 595.309,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Tabla": {
+        "blockMaxMs": 0.5856,
+        "blockP99ms": 0.2569,
+        "cpuMs": 1657.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "2b0ef9d3964b3527e8310f8221cc0a75367540db82fad1fd51199656dc67f75e",
+        "peak": 0.12405718863,
+        "peakKiB": 3860.0,
+        "plan": "d7997dbe0740f4e8241ac520eea8195254e66d2f041ee53db7e4383dd46b0d37",
+        "rate": 48000,
+        "readBytes": 86889.0,
+        "realTimeFactor": 0.019963095238095238,
+        "rms": 0.00881453215588,
+        "wallMs": 1676.9,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Veena": {
+        "blockMaxMs": 1.1294,
+        "blockP99ms": 0.487,
+        "cpuMs": 3138.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "1e78545f7e2a7b7bfffaafc6a53efa178e80bdf6a4cd59cd720bb2b41f2c8861",
+        "peak": 0.126750901341,
+        "peakKiB": 3988.0,
+        "plan": "e4682ad97d3ab0ef72040750bab5c98e2542746a4e9ccbb34127dd98cb698273",
+        "rate": 48000,
+        "readBytes": 85580.0,
+        "realTimeFactor": 0.03758294047619048,
+        "rms": 0.0100857390692,
+        "wallMs": 3156.967,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      },
+      "Violin": {
+        "blockMaxMs": 0.2952,
+        "blockP99ms": 0.0791,
+        "cpuMs": 557.0,
+        "frames": 4032000,
+        "last2sPeak": 0.0,
+        "pcm": "c2ffdedc084ff7d2d5e43b4661fc17759dfbdf3cebee02d53da3977aad813971",
+        "peak": 0.0813583955169,
+        "peakKiB": 16912.0,
+        "plan": "7c252bb283c1aa09755405c79f508fc07cec12243952f879f971595b3edf94fd",
+        "rate": 48000,
+        "readBytes": 5513879.0,
+        "realTimeFactor": 0.006840607142857143,
+        "rms": 0.00746244060475,
+        "wallMs": 574.611,
+        "worker": {
+          "binary": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+          "options": [
+            "/nologo",
+            "/std:c++20",
+            "/O2",
+            "/EHsc",
+            "/MT",
+            "/utf-8",
+            "/Fe:engine.exe",
+            "psapi.lib"
+          ],
+          "source": "02fccb83b61a4757d2b395fc4bb928dd9d5d96f0cec9a9bd7ba19c76f1fc868c",
+          "system": "Windows-11-10.0.26300-SP0"
+        }
+      }
+    }
+  },
+  "celloDifferenceDB": -36.11704229123074,
+  "platform": "Windows-11-10.0.26300-SP0"
+}

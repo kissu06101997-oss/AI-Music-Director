@@ -1,0 +1,744 @@
+{
+  "scope": "reviewed local stereo patches, 256-frame offline, no plugin instrument claim",
+  "os": "Windows-11-10.0.26300-SP0",
+  "compilerHost": "AMD64",
+  "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852",
+  "rates": {
+    "44100": {
+      "Piano": {
+        "inventory": {
+          "key": "54c00e188525a78bef3837b47059af792b50bc6aaa2b5c36d4b169491a3cdef4",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Piano.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Piano",
+          "instrument": "Piano",
+          "part": "Piano",
+          "patch": "cc959e5d39ea6c98ce761d623cb88d5098c5deb87badf4fe051ae21d097f67fd",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "7d033c4bc69c1796f6135e7c342f9528436ce609768a6146d123d6aafc983656",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "2f5f2ef62ff3b5b9953e8fe3a7891997f528dbc8b466ec94f8079f8e165cadca",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "d34e56788d242c91e9751a7388294102fabdadd52c3e47810193aacd88ae74ed",
+        "printed": "20d00fc825f34c66319dddb146c529104dc6b2e0012e61bf5083d22907d17233",
+        "reopened": [
+          "20d00fc825f34c66319dddb146c529104dc6b2e0012e61bf5083d22907d17233",
+          "20d00fc825f34c66319dddb146c529104dc6b2e0012e61bf5083d22907d17233"
+        ],
+        "withoutCC11": "dab2e2d8f9e0aa457f23b0901dbfd80ff269149a031716aba264c5babe642527",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 37.274,
+          "readBytes": 721969.0,
+          "cpuMs": 19.0,
+          "peakKiB": 5484.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": {
+          "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+          "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f",
+          "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+          "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+          "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e"
+        }
+      },
+      "Violin": {
+        "inventory": {
+          "key": "5fb99ab21af0b0bc32620091acca0e0b585381a5465ae67bcd896c423099727a",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Violin.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Violin",
+          "instrument": "Violin",
+          "part": "Violin",
+          "patch": "eba2ee6953f5390e4787d5c96c3cfa1066ffe5541920ab14beeab9a6b70cfa1c",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "d2babeba59ca7f9b65a8108f47f01930f90599c424c4a16872bd84d4aaa607ff",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "03055055ff44e0db4d2b3dc43b387534f057233f538ea91f6a760dba02c82b58",
+        "printed": "634bdb3c275615d4016e61e24e041a3ed711cc097a07c3a5754a4d20ff7f2506",
+        "reopened": [
+          "634bdb3c275615d4016e61e24e041a3ed711cc097a07c3a5754a4d20ff7f2506",
+          "634bdb3c275615d4016e61e24e041a3ed711cc097a07c3a5754a4d20ff7f2506"
+        ],
+        "withoutCC11": "f0e69c62dc818d97cdec7ee47aeb6cd2befff93a65ebacaceac742c48deedb95",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 65.525,
+          "readBytes": 5594265.0,
+          "cpuMs": 49.0,
+          "peakKiB": 16912.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Cello": {
+        "inventory": {
+          "key": "dcfc24666ebb908d1b47b906ca48767e97032cdae7f1af90b7455f166b4cf0ce",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Cello.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Cello",
+          "instrument": "Cello",
+          "part": "Cello",
+          "patch": "c6c2737583c07d04f4e439d4770d35ea0ae6149b7a0eedccd6534bd9846d8321",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "d2babeba59ca7f9b65a8108f47f01930f90599c424c4a16872bd84d4aaa607ff",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "0db29d80d5718b14d9213287fa152a86f73c750abc61d6b4c2b88f2e7823e6db",
+        "printed": "81c3cd238c9d0ba7cf71e3f7f3b78db273451531832ce00cadc18be5d8d7ca5f",
+        "reopened": [
+          "81c3cd238c9d0ba7cf71e3f7f3b78db273451531832ce00cadc18be5d8d7ca5f",
+          "81c3cd238c9d0ba7cf71e3f7f3b78db273451531832ce00cadc18be5d8d7ca5f"
+        ],
+        "withoutCC11": "0d92065467bd93278876e23bb3ae1aaf9b62872b220328cc82e64f6b72f28680",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 98.557,
+          "readBytes": 11344618.0,
+          "cpuMs": 83.0,
+          "peakKiB": 21488.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Bass": {
+        "inventory": {
+          "key": "599675d57ba7b0156b5cdcd3336ac47dd17771c22b9d3cb12a70be5d179d9cb4",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Bass.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Bass",
+          "instrument": "Bass",
+          "part": "Bass",
+          "patch": "efc79570ad7c0fbbf71d71336b442c3d988772f62758ad8f9b8cb42d0ff4b5ce",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "d2babeba59ca7f9b65a8108f47f01930f90599c424c4a16872bd84d4aaa607ff",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "be383aa29f611f96083b2a62666ed17110c0ac3eeb2a95199c313c5b3f759746",
+        "printed": "1eb9884805dbb2b31720997c2357a50262f3b0cbb6268c67becb07f8bf2b4621",
+        "reopened": [
+          "1eb9884805dbb2b31720997c2357a50262f3b0cbb6268c67becb07f8bf2b4621",
+          "1eb9884805dbb2b31720997c2357a50262f3b0cbb6268c67becb07f8bf2b4621"
+        ],
+        "withoutCC11": "f9b7bffbc9130a63cbd9e7761e39fbd60cbdc0246c4eaf56e9b58d2e84f40dd7",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 67.762,
+          "readBytes": 1638891.0,
+          "cpuMs": 44.0,
+          "peakKiB": 7276.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Percussion": {
+        "inventory": {
+          "key": "5880268f5e09d2d5d6623429e768a0bb572d779b8ad8cce013925aaf5a5d775e",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Percussion.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Percussion",
+          "instrument": "Percussion",
+          "part": "Percussion",
+          "patch": "40bcde58d618fa0e8938cb1280d966111f417706d53ddf83fa916fcba569c64a",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "d2babeba59ca7f9b65a8108f47f01930f90599c424c4a16872bd84d4aaa607ff",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "07df942896614f76a8f396b6425ac0acdbaf3ece024df3205596694e2f48debb",
+        "printed": "2b6689b0f72198936792fbf043f88cb660a468a5086b07819f3f84a4c848f128",
+        "reopened": [
+          "2b6689b0f72198936792fbf043f88cb660a468a5086b07819f3f84a4c848f128",
+          "2b6689b0f72198936792fbf043f88cb660a468a5086b07819f3f84a4c848f128"
+        ],
+        "withoutCC11": "dab3f9f396458d9f56c88c9828121431fd700bc22c15e66bdadbb9d4cbec80c4",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 56.134,
+          "readBytes": 1816675.0,
+          "cpuMs": 40.0,
+          "peakKiB": 6988.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Synth": {
+        "inventory": {
+          "key": "bec5ee905b3621c5f7a0d2072c229f820837e821423bd2c734242123ca7792f9",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Synth.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Synth",
+          "instrument": "Synth",
+          "part": "Synth",
+          "patch": "5352ff88c30f1d3299ded85c04b6425c9aa290b58594b3c9473138dd839f11c4",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "13f1136df405b8782f8eecc0f312087aaacb3523e34c84692892c9c2ec09dbb2",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "2c2629ee49f8664433da4e0734af5c5a9b160dfdb70610a7786d912d98460164",
+        "printed": "601748359bdbacf7f1360a048ed37cbc317676484a341cc6aa92dc953a9b186c",
+        "reopened": [
+          "601748359bdbacf7f1360a048ed37cbc317676484a341cc6aa92dc953a9b186c",
+          "601748359bdbacf7f1360a048ed37cbc317676484a341cc6aa92dc953a9b186c"
+        ],
+        "withoutCC11": "944be1760611c3a8ef55dd6dd0c304cc9a4f1091f801a992f998002910dab8bc",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 45.883,
+          "readBytes": 83050.0,
+          "cpuMs": 31.0,
+          "peakKiB": 3648.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Tabla": {
+        "inventory": {
+          "key": "2978479b6e1e42b0ef936973e2591a9a915c54a6cc8ce1418ba6a7447a7f51c1",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Tabla.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Tabla",
+          "instrument": "Tabla",
+          "part": "Tabla",
+          "patch": "1f82d24b6eebbe5a8b7293023ef7a22188affead3122eae4b0171ab2406b3a2d",
+          "profile": "tabla",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "13f1136df405b8782f8eecc0f312087aaacb3523e34c84692892c9c2ec09dbb2",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "85345f063431a6a9611424e3036ef2c679d9caa175d32b6ba52517d1dcff9b22",
+        "printed": "5c8604a2dad3af79728498f8d89d7db39c9b216c9e757bbbeca560b63cfecf86",
+        "reopened": [
+          "5c8604a2dad3af79728498f8d89d7db39c9b216c9e757bbbeca560b63cfecf86",
+          "5c8604a2dad3af79728498f8d89d7db39c9b216c9e757bbbeca560b63cfecf86"
+        ],
+        "withoutCC11": "77b503699633e1d215b81045fe0d6a11934667698c5b5c7b8480d170c020fd30",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 57.15,
+          "readBytes": 83050.0,
+          "cpuMs": 32.0,
+          "peakKiB": 3648.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Veena": {
+        "inventory": {
+          "key": "8e349833fcbf1873edd1e9a9138274409487a9762109bc4894bb58f1a779a109",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Veena.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Veena",
+          "instrument": "Veena",
+          "part": "Veena",
+          "patch": "4853499913137dd1c3dfd8d4096e600895f2c64f145f1506e6f90a882c9f1201",
+          "profile": "carnatic",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "13f1136df405b8782f8eecc0f312087aaacb3523e34c84692892c9c2ec09dbb2",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "f6de7fc780cae26428ed046c47c25acc8df672ec776a8dd85a62b42645f45619",
+        "printed": "03d6daedb511a17d71e1833955bd25a6d9fc101d2f7b5a294e5a487a6e4e0334",
+        "reopened": [
+          "03d6daedb511a17d71e1833955bd25a6d9fc101d2f7b5a294e5a487a6e4e0334",
+          "03d6daedb511a17d71e1833955bd25a6d9fc101d2f7b5a294e5a487a6e4e0334"
+        ],
+        "withoutCC11": "d97fdbd4ae656b8b3b9469a80edbafdfa553979da45a7a0356701028818d3962",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 98.337,
+          "readBytes": 95.0,
+          "cpuMs": 78.0,
+          "peakKiB": 3648.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      }
+    },
+    "48000": {
+      "Piano": {
+        "inventory": {
+          "key": "f3e3d17ba80ca505b55247f9354c28a0620f37821fdedb966aecf30b47e659da",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Piano.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Piano",
+          "instrument": "Piano",
+          "part": "Piano",
+          "patch": "cc959e5d39ea6c98ce761d623cb88d5098c5deb87badf4fe051ae21d097f67fd",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "7d033c4bc69c1796f6135e7c342f9528436ce609768a6146d123d6aafc983656",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "2f5f2ef62ff3b5b9953e8fe3a7891997f528dbc8b466ec94f8079f8e165cadca",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "d34e56788d242c91e9751a7388294102fabdadd52c3e47810193aacd88ae74ed",
+        "printed": "1d0cc4070b419c86b7d2ff5aaeea011b046555e3c7e0828a91afa47a99fe4c3b",
+        "reopened": [
+          "1d0cc4070b419c86b7d2ff5aaeea011b046555e3c7e0828a91afa47a99fe4c3b",
+          "1d0cc4070b419c86b7d2ff5aaeea011b046555e3c7e0828a91afa47a99fe4c3b"
+        ],
+        "withoutCC11": "3c52f2f832b0bb4841d8500766b6cc8abeba4513041be802f9fedcdace3a2065",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 35.036,
+          "readBytes": 694311.0,
+          "cpuMs": 18.0,
+          "peakKiB": 5644.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": {
+          "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+          "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f",
+          "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+          "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+          "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e"
+        }
+      },
+      "Violin": {
+        "inventory": {
+          "key": "5cae7a22f79aa0c79915417c773a5f40a099ccaa647671fb00eacfb34e55f241",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Violin.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Violin",
+          "instrument": "Violin",
+          "part": "Violin",
+          "patch": "eba2ee6953f5390e4787d5c96c3cfa1066ffe5541920ab14beeab9a6b70cfa1c",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "d2babeba59ca7f9b65a8108f47f01930f90599c424c4a16872bd84d4aaa607ff",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "03055055ff44e0db4d2b3dc43b387534f057233f538ea91f6a760dba02c82b58",
+        "printed": "775ead8624e3dc218c78cd0d9c995cb562a6d90453c54588ba5243e1e1eb759f",
+        "reopened": [
+          "775ead8624e3dc218c78cd0d9c995cb562a6d90453c54588ba5243e1e1eb759f",
+          "775ead8624e3dc218c78cd0d9c995cb562a6d90453c54588ba5243e1e1eb759f"
+        ],
+        "withoutCC11": "fc59923a2e85d3f89c2ce0239aad8bc97ddab50618b94cc704c1968a40d1150b",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 67.414,
+          "readBytes": 5511311.0,
+          "cpuMs": 57.0,
+          "peakKiB": 16912.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Cello": {
+        "inventory": {
+          "key": "87a716000cd1b0688b738b6d17530ec0033c140a349c316eee988ffed4a0fb3e",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Cello.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Cello",
+          "instrument": "Cello",
+          "part": "Cello",
+          "patch": "c6c2737583c07d04f4e439d4770d35ea0ae6149b7a0eedccd6534bd9846d8321",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "d2babeba59ca7f9b65a8108f47f01930f90599c424c4a16872bd84d4aaa607ff",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "0db29d80d5718b14d9213287fa152a86f73c750abc61d6b4c2b88f2e7823e6db",
+        "printed": "2e1f49a49f9754f006fdcbfc03d966f8d9e732d6131911302ac988e2f85a4c5c",
+        "reopened": [
+          "2e1f49a49f9754f006fdcbfc03d966f8d9e732d6131911302ac988e2f85a4c5c",
+          "2e1f49a49f9754f006fdcbfc03d966f8d9e732d6131911302ac988e2f85a4c5c"
+        ],
+        "withoutCC11": "e93f6a8be2e8aa0d4e39351394e6cf2ffa930b73110b3f5c7fdd4c44885de005",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 88.667,
+          "readBytes": 11261664.0,
+          "cpuMs": 71.0,
+          "peakKiB": 21488.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Bass": {
+        "inventory": {
+          "key": "95b0a7e05fe5d0d006ae2e81617487fa970543238a5417ce20138f4025ff2d84",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Bass.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Bass",
+          "instrument": "Bass",
+          "part": "Bass",
+          "patch": "efc79570ad7c0fbbf71d71336b442c3d988772f62758ad8f9b8cb42d0ff4b5ce",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "d2babeba59ca7f9b65a8108f47f01930f90599c424c4a16872bd84d4aaa607ff",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "be383aa29f611f96083b2a62666ed17110c0ac3eeb2a95199c313c5b3f759746",
+        "printed": "cf050cc692ad3d6ed787b90f1ba5498540cbde5646aa1f6300838699051f186a",
+        "reopened": [
+          "cf050cc692ad3d6ed787b90f1ba5498540cbde5646aa1f6300838699051f186a",
+          "cf050cc692ad3d6ed787b90f1ba5498540cbde5646aa1f6300838699051f186a"
+        ],
+        "withoutCC11": "e839d79bd93101dd4301922494b0db094c230926811c2a06c758d6fc1e19f9fd",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 55.864,
+          "readBytes": 1555937.0,
+          "cpuMs": 46.0,
+          "peakKiB": 7276.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Percussion": {
+        "inventory": {
+          "key": "5288f5d7dc6495448fb6296aee0e6d0b41b679e2ea17d35e9f785f02d839a813",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Percussion.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Percussion",
+          "instrument": "Percussion",
+          "part": "Percussion",
+          "patch": "40bcde58d618fa0e8938cb1280d966111f417706d53ddf83fa916fcba569c64a",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "d2babeba59ca7f9b65a8108f47f01930f90599c424c4a16872bd84d4aaa607ff",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "07df942896614f76a8f396b6425ac0acdbaf3ece024df3205596694e2f48debb",
+        "printed": "3794b240d548be0b5401b74b07919839e40c04548579a3c5b2f244de43c6fff3",
+        "reopened": [
+          "3794b240d548be0b5401b74b07919839e40c04548579a3c5b2f244de43c6fff3",
+          "3794b240d548be0b5401b74b07919839e40c04548579a3c5b2f244de43c6fff3"
+        ],
+        "withoutCC11": "5425aa6d30d44d4491cbd2c8a7a3a7d49bfd46a2b137f5943de7026ab9eb1c16",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 56.459,
+          "readBytes": 1816675.0,
+          "cpuMs": 39.0,
+          "peakKiB": 6988.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Synth": {
+        "inventory": {
+          "key": "e80c0c7c8c1c0b88a06882c3a4272c8960053c7cecd56d3649c8f637dee620d0",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Synth.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Synth",
+          "instrument": "Synth",
+          "part": "Synth",
+          "patch": "5352ff88c30f1d3299ded85c04b6425c9aa290b58594b3c9473138dd839f11c4",
+          "profile": "western",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "13f1136df405b8782f8eecc0f312087aaacb3523e34c84692892c9c2ec09dbb2",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "2c2629ee49f8664433da4e0734af5c5a9b160dfdb70610a7786d912d98460164",
+        "printed": "06c9c5fbd33c5fa06c2fc90fd7127b2526015b61c8012b797bc08aff59fc8df7",
+        "reopened": [
+          "06c9c5fbd33c5fa06c2fc90fd7127b2526015b61c8012b797bc08aff59fc8df7",
+          "06c9c5fbd33c5fa06c2fc90fd7127b2526015b61c8012b797bc08aff59fc8df7"
+        ],
+        "withoutCC11": "2b801a028c3da4e297a9d7d870fc4f1b4857a8f87f3371e5a2dada27ab4e28d5",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 46.157,
+          "readBytes": 96.0,
+          "cpuMs": 35.0,
+          "peakKiB": 3660.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Tabla": {
+        "inventory": {
+          "key": "ba7b91d008edfc60a9e253d68e7efb41ffbb26e0787568521410f2a6475d3050",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Tabla.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Tabla",
+          "instrument": "Tabla",
+          "part": "Tabla",
+          "patch": "1f82d24b6eebbe5a8b7293023ef7a22188affead3122eae4b0171ab2406b3a2d",
+          "profile": "tabla",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "13f1136df405b8782f8eecc0f312087aaacb3523e34c84692892c9c2ec09dbb2",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "85345f063431a6a9611424e3036ef2c679d9caa175d32b6ba52517d1dcff9b22",
+        "printed": "72bf7a6520c66d2067d645d671b2e96030eeb259054635736d748cb64f6157b1",
+        "reopened": [
+          "72bf7a6520c66d2067d645d671b2e96030eeb259054635736d748cb64f6157b1",
+          "72bf7a6520c66d2067d645d671b2e96030eeb259054635736d748cb64f6157b1"
+        ],
+        "withoutCC11": "d1d25bb276f21ec99bb7cd02f6537dada1ba32a96c1db16aceb4cd37008173f0",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 56.62,
+          "readBytes": 96.0,
+          "cpuMs": 42.0,
+          "peakKiB": 3660.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      },
+      "Veena": {
+        "inventory": {
+          "key": "2418d342561573a6782da44fecfed6b112f176f76df56983ab368bab255ea50a",
+          "status": "Available",
+          "reasons": {}
+        },
+        "binding": {
+          "backend": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+          "fallback": "block",
+          "family": "Veena.main",
+          "grant": "CONTROL_PLUGINS",
+          "id": "Veena",
+          "instrument": "Veena",
+          "part": "Veena",
+          "patch": "4853499913137dd1c3dfd8d4096e600895f2c64f145f1506e6f90a882c9f1201",
+          "profile": "carnatic",
+          "rig": "none",
+          "rights": {
+            "instrument": "99ff4d8ac81e680d4b27b9c0d43f2df78de23671a44f04b0a8ad5ca04cef385f",
+            "preset": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "samples": "13f1136df405b8782f8eecc0f312087aaacb3523e34c84692892c9c2ec09dbb2",
+            "state": "4d60935329041e3d1b4fe23e4176dd769a0bedf3788f0c853b1da9ca5cf149a5",
+            "use": "54de8c2aa3a2a8c458b1a283f5f72694736f1b95091cb0d047f13648f75f397f",
+            "visuals": "c58adf463229109428832ff6b07ee1cebde4fe1e051cfd368913d707a2c234fb"
+          },
+          "schema": "instrumentBinding/1.0",
+          "score": "ea6e5515349579a0b312555c86cc0767da1d686f0bab9bcdaa1714c7d2606852"
+        },
+        "state": "f6de7fc780cae26428ed046c47c25acc8df672ec776a8dd85a62b42645f45619",
+        "printed": "41ffe35e818910fd34565a40bec7c22ce26d51f65a9294fbc24d009a8aca63af",
+        "reopened": [
+          "41ffe35e818910fd34565a40bec7c22ce26d51f65a9294fbc24d009a8aca63af",
+          "41ffe35e818910fd34565a40bec7c22ce26d51f65a9294fbc24d009a8aca63af"
+        ],
+        "withoutCC11": "c5c8696a3b7d56b23ba386e8054d310b309ca113a484b637777edde9e3140b19",
+        "missingPatchRejected": true,
+        "resources": {
+          "wallMs": 99.467,
+          "readBytes": 95.0,
+          "cpuMs": 79.0,
+          "peakKiB": 3660.0
+        },
+        "engine": "236ff3f99c975ebd9a2c163425b3b894b463b3eb2d9b12385e72f10b7e6dc1a2",
+        "external": null
+      }
+    }
+  }
+}
