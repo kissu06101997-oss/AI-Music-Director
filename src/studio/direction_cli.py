@@ -21,6 +21,8 @@ def add_direction(groups):
         "annotate",
         "export",
         "build-console",
+        "compare",
+        "suggest",
     ):
         cmd = verbs.add_parser(verb)
         if verb == "build-console":
@@ -32,6 +34,14 @@ def add_direction(groups):
             cmd.add_argument("--request-id", required=True)
         if verb == "produce":
             cmd.add_argument("--graph", action="store_true")
+        if verb in ("compare", "suggest"):
+            cmd.add_argument("--first", type=int, required=True)
+            cmd.add_argument("--last", type=int, required=True)
+            if verb == "compare":
+                cmd.add_argument("--before", required=True)
+            else:
+                cmd.add_argument("--part", required=True)
+                cmd.add_argument("--goal", required=True)
         if verb == "compose":
             cmd.add_argument("--choice", type=int, choices=[0, 1], required=True)
             cmd.add_argument("--draft", action="store_true")
@@ -108,6 +118,14 @@ def direction_command(root, a):
 
         return compile_native(BUILD, "console")
     with Project(root, a.project, owner(a.project)) as p:
+        if a.verb == "compare":
+            from .critique import difference
+
+            return difference(p, a.before, a.base, a.first, a.last)
+        if a.verb == "suggest":
+            from .critique import suggestion
+
+            return suggestion(p, a.base, a.part, a.first, a.last, a.goal)
         if a.verb == "produce":
             return produce(p, a.base, a.request_id, read_input() if a.graph else None)
         if a.verb == "annotate":

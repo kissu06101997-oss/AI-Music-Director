@@ -67,3 +67,5 @@ Checklist in execution order: M0 baseline → M1 direction → M2 reference revi
 - [x] M6 selected 10 generated EBU vectors passed, 14 QC mutations rejected. First 24-bit stereo candidate read back −23.0 LUFS / −5.6 dBTP. Next persist candidates, compare revisions and generate the listening packet.
 
 - [x] M7 four productions and one revised master under renders/Phase6. Verified 16 cello changes, seven retained stems, restored master, 4,472 applied actions and stale approval rejection in a disposable copy. [Evidence](../validation/PHASE_6_ACCEPTANCE.json). Remaining checks: regression, CI and owner handoff. R06/R12 panels and Q1–Q8 remain open.
+
+- [x] Reconciled written dynamics and performance envelopes on edit. Current listening packet is renders/Director, restored project in sessions/Director. Verified 119 hashes and [cello comparison](../validation/PHASE_6_COMPARISON.json). Windows 68 tests passed in 39.375 s plus locked checks and wheel. Next prepare blinded review sets and handoff.

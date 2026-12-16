@@ -100,19 +100,48 @@ def commission(p, base, key, choice, sources=None, draft=False):
 
 
 def evaluate(score, theme):
+    from fractions import Fraction as F
+
+    from .arranger import THEKA
+
     issues = []
     notes = {}
+    ensure(
+        score["tala"] == {"name": theme["cycle"], "cycle": sum(theme["groups"])},
+        "tala mismatch",
+    )
+    ensure(score["sa"] == theme["sa"] == score["drone"] + 12, "tonic mismatch")
     for t in score["parts"]:
         line = t["notes"]
         notes[t["id"]] = len(line)
         if t["instrument"] in ("Cello", "Bass"):
             issues.append({"part": t["id"], "review": "Q3 tuning screen pending"})
         if t["instrument"] == "Veena" and theme["syllables"]:
+            swaras = dict(zip(theme["steps"], theme["syllables"], strict=True))
+            for n in line:
+                ensure(
+                    n["swara"] == swaras.get((n["sounding"] - score["sa"]) % 12),
+                    "swara mismatch",
+                )
+                if n["gesture"]:
+                    bends = [v for v in n["points"] if v["control"] == "bend"]
+                    ensure(
+                        n["technique"] == n["gesture"]
+                        and bends
+                        and bends[-1]["value"] == 0,
+                        "ornament endpoint",
+                    )
             ensure(
                 all((n["sounding"] - score["sa"]) % 12 in theme["steps"] for n in line),
                 "pitch outside profile",
             )
             ensure(line[-1]["sounding"] == score["sa"], "cadence")
+        if t["instrument"] == "Tabla":
+            ensure(theme["cycle"] == "Tintal", "unsupported tabla cycle")
+            for n in line:
+                at = F(n["onset"])
+                if at.denominator == 1:
+                    ensure(n["bol"] == THEKA[int(at) % 16], "bol position")
     return {
         "notes": notes,
         "issues": issues,
@@ -153,6 +182,26 @@ def feedback(p, base, key, change):
         integer(change[field], 1, prev["bars"])
     integer(change["velocity"], 1, 127)
     proposed = edit(prev, **change)
+    # Align written dynamics and rescale existing envelopes to the new sounding gate.
+    from fractions import Fraction as F
+
+    from .score import ratio, validate
+
+    old = next(t for t in prev["parts"] if t["id"] == change["pid"])
+    edited = next(t for t in proposed["parts"] if t["id"] == change["pid"])
+    for a, b in zip(old["notes"], edited["notes"], strict=True):
+        if a == b:
+            continue
+        b["dynamic"] = (
+            "p" if b["velocity"] < 62 else "mf" if b["velocity"] < 89 else "f"
+        )
+        scale = F(
+            2 if a["technique"] == "staccato" else 1,
+            2 if b["technique"] == "staccato" else 1,
+        )
+        for point in b["points"]:
+            point["at"] = ratio(F(point["at"]) * scale)
+    validate(proposed)
     ensure(proposed != prev, "empty change")
     ensure(
         document(p, base, "iterations") < 4

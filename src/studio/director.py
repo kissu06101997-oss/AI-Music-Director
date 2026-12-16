@@ -272,6 +272,13 @@ def commit(p, base, key, request, artifacts, event):
         if prev:
             return prev
         state = p._base(base)
+        if event == "mix.evaluated":
+            p.need("WRITE_AUDIO")
+            p.need("CONTROL_PLUGINS")
+        if event in ("direction.revised", "direction.composed"):
+            for old in list(state["artifacts"]):
+                if old.startswith("master."):
+                    del state["artifacts"][old]
         state["artifacts"].update(artifacts)
         rev = p._save(state, "director", "revision.saved")
         p.db.execute(

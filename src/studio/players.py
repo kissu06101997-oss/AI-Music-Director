@@ -278,3 +278,41 @@ def assemble(brief, theme, tracks):
     for t in s["parts"]:
         compile_part(s, t, 48000, profile(t["instrument"]), "0" * 64)
     return s
+
+
+def phrase_budget(track, tempo, kind, maximum_seconds, recovery_ms):
+    """Check a monophonic breath or bow plan. Limits must come from a reviewed part."""
+    from .director import integer
+    from .timing import musical
+
+    ensure(kind in ("breath", "bow"), "unsupported budget")
+    limit = integer(maximum_seconds, 1, 60) * 48000
+    reset = integer(recovery_ms, 1, 3000) * 48
+    start = last = None
+    spans = []
+    for n in sorted(track["notes"], key=lambda x: F(x["onset"])):
+        if n["sounding"] is None:
+            continue
+        at = musical(F(n["onset"]), tempo, 48000)
+        stop = musical(F(n["onset"]) + F(n["duration"]), tempo, 48000)
+        ensure(last is None or last <= at, "requires monophonic assignment")
+        if (
+            last is None
+            or at - last >= reset
+            or (kind == "bow" and n["technique"] != "legato" and not n["tie"])
+        ):
+            start = at
+            spans.append({"start": at, "notes": []})
+        ensure(start is not None and stop - start <= limit, "budget exceeded: " + kind)
+        spans[-1]["end"] = stop
+        spans[-1]["notes"].append(n["id"])
+        last = stop
+    ensure(spans, "empty phrase")
+    return {
+        "kind": kind,
+        "rate": 48000,
+        "limit": limit,
+        "recovery": reset,
+        "groups": spans,
+        "render": "symbolic feasibility only",
+    }

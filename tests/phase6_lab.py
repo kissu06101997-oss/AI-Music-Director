@@ -239,7 +239,7 @@ def isolation(p, revs, base):
                     count += 1
                     assert (
                         17 <= int(x["measure"][1:]) <= 24
-                        and dict(x, velocity=49, technique="normal") == y
+                        and dict(x, velocity=49, technique="normal", dynamic="p") == y
                     )
     assert count > 0
     a, b = [
