@@ -3,7 +3,7 @@
 from fractions import Fraction
 
 from .audio_service import read_json, store_json
-from .cine_data import clearance, scope
+from .cine_data import check_sources, clearance, scope
 from .cine_plan import alternatives, brief
 from .cine_score import allocate, compile_ensemble, timeline, write_line
 from .cine_voices import registry
@@ -36,12 +36,16 @@ def commission(p, base, key, request, choice, sources=(), *, revoked=()):
     b = brief(request)
     ensure(set(b["ensemble"]) <= caps.keys(), "unknown player")
     clearance([caps[k] for k in b["ensemble"]], revoked)
+    ensure(type(sources) in (list, tuple) and len(sources) <= 8, "reference budget")
     token = fingerprint(["cinema", base, request, choice, sources])
     if previous := existing(p, key, token):
         return previous
     ensure(not p._base(base)["artifacts"], "fresh project required")
     if sources:
         approved(p, base, "sources:" + fingerprint(sources))
+        check_sources(
+            [{"id": x["id"], "digest": fingerprint(x)} for x in sources], revoked
+        )
     sections = sorted({caps[k]["family"] for k in b["ensemble"]})
     tasks = {
         "assign": Task(0, (), roles),
@@ -134,6 +138,7 @@ def reopen(p, base, revoked=()):
         rec["schema"] == "cinematicSession/1.0" and fingerprint(s) == rec["score"],
         "unreviewed change",
     )
+    check_sources(plan["style"]["sources"], revoked)
     audit = screen(s, plan["style"])
     ensure(
         fingerprint(audit) == rec["audit"] and not audit["matches"],

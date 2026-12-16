@@ -38,6 +38,9 @@ def save_music(p, base, s, origin=None, change=None):
     validate(s)
     with p.tx():
         state = p._base(base)
+        ensure(
+            "direction.cinema" not in state["artifacts"], "use scoped cinema revision"
+        )
         exists = "music" in state["artifacts"]
         previous = load(p, base) if exists else None
         if previous:

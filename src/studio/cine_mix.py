@@ -8,7 +8,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from .audio_service import read_json, store_file, store_json
-from .cine_data import RATE, clearance
+from .cine_data import RATE, check_sources, clearance
 from .cine_dsp import np, perform, preflight
 from .cine_voices import registry
 from .cinema import authority, reopen
@@ -306,6 +306,7 @@ def render(p, base, key, *, revoked=(), cancelled=lambda: False):
             rec["score"] == fingerprint(s),
         )
         checks = pauses(stage / "Master.wav", gaps)
+        ensure(all(g["peakDB"] < -70 for g in checks), "pause bleed")
         final = store_file(p, stage / "Master.wav")
         report = {
             "schema": "cinemaPrint/1.0",
@@ -325,6 +326,7 @@ def render(p, base, key, *, revoked=(), cancelled=lambda: False):
     if cancelled():
         raise InterruptedError("cancelled")
     clearance(used, revoked)
+    check_sources(plan["style"]["sources"], revoked)
     with p.tx():
         p._base(base)
         for i, result in [(14, graph), (16, final), (19, qc)]:

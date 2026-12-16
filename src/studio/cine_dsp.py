@@ -51,7 +51,7 @@ def sample(blob, digest, start):
     return sig / peak, rate
 
 
-def sampled(cap, e, t):
+def sampled(cap, e, t, hz):
     zones = [z for z in cap["zones"] if z["art"] == e["gesture"]]
     root = min(zones, key=lambda z: abs(e["pitch"] - z["pitch"]))["pitch"]
     pool = [z for z in zones if z["pitch"] == root]
@@ -61,7 +61,7 @@ def sampled(cap, e, t):
 
     def read(z):
         sig, rate = sample(z["sha"], z["digest"], z["start"])
-        return np.interp(pos * (rate / RATE), np.arange(len(sig)), sig, right=0)
+        return np.interp(pos * (rate / hz), np.arange(len(sig)), sig, right=0)
 
     if len(pool) >= 4 or e["gesture"] == "hit":
         if len(pool) >= 4:
@@ -121,7 +121,7 @@ def modal(name, e, t, rng):
     return sig, {"excitationHz": f, "damping": contact, "radius": radius}
 
 
-def electronic(name, e, t, rng):
+def electronic(name, e, t, rng, hz):
     a = e["gesture"]
     f = 440 * 2 ** ((e["pitch"] - 69) / 12)
     u = t / max(t[-1], 0.001)
@@ -132,14 +132,12 @@ def electronic(name, e, t, rng):
             for p in e["points"]
             if p["control"] == "bend"
         ]
-        bend = np.interp(
-            np.clip(t * RATE / (e["end"] - e["start"]), 0, 1), *zip(*curve)
-        )
-        x = TAU * f * np.cumsum(2 ** (bend / (8192 * 6))) / RATE
+        bend = np.interp(np.clip(t * hz / (e["end"] - e["start"]), 0, 1), *zip(*curve))
+        x = TAU * f * np.cumsum(2 ** (bend / (8192 * 6))) / hz
     env = 1 - np.exp(-90 * t)
     if name == "BassGuitar":
         # Fractional delay loop with frequency-dependent losses.
-        delay = RATE / f
+        delay = hz / f
         n = int(delay)
         z = np.empty(len(t) + n)
         z[:n] = rng.uniform(-1, 1, n)
@@ -215,7 +213,8 @@ def electronic(name, e, t, rng):
     return y, {"oscillator": a, "frequency": round(f, 5)}
 
 
-def perform(cap, events, frames, gaps, cancelled=lambda: False):
+def perform(cap, events, frames, gaps, cancelled=lambda: False, *, hz=RATE):
+    ensure(hz in (44100, 48000) and 0 < frames <= hz * 260, "render limits")
     pcm = np.zeros(frames, "<f4")
     log = []
     for index, ev in enumerate(events):
@@ -227,7 +226,7 @@ def perform(cap, events, frames, gaps, cancelled=lambda: False):
             frames,
             e["end"]
             + int(
-                RATE
+                hz
                 * (
                     0.55
                     if cap["family"] == "percussion"
@@ -242,21 +241,21 @@ def perform(cap, events, frames, gaps, cancelled=lambda: False):
             if start < left:
                 stop = min(stop, left)
         ensure(0 <= start < e["end"] <= stop, "render boundary")
-        t = np.arange(stop - start) / RATE
+        t = np.arange(stop - start) / hz
         rng = np.random.default_rng(int(fingerprint([e["note"], cap["id"]])[:12], 16))
         if cap["backend"] == "sample":
-            x, state = sampled(cap, e, t)
+            x, state = sampled(cap, e, t, hz)
         elif cap["backend"] == "modal":
             x, state = modal(cap["id"], e, t, rng)
         else:
-            x, state = electronic(cap["id"], e, t, rng)
+            x, state = electronic(cap["id"], e, t, rng, hz)
         curve = [
             (float(F(p["at"]) / F(e["duration"])), p["value"])
             for p in e["points"]
             if p["control"] == "cc11"
         ]
         if curve:
-            x *= np.interp(t * RATE / (e["end"] - start), *zip(*curve)) / 127
+            x *= np.interp(t * hz / (e["end"] - start), *zip(*curve)) / 127
         release = stop - e["end"]
         fade = max(release, min(720, len(t) // 3))
         x *= np.minimum(1, t * 1300) * np.clip(

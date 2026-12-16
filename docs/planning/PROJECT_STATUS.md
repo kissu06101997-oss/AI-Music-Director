@@ -24,7 +24,7 @@ Follow the [approved milestones](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.
 - [x] M6 23 sampler mappings tested. Legato and acoustic sign-off pending — orchestral expansion
 - [x] M7 107 catalogue entries tracked separately from 62 tested voice mappings. Human vocals blocked — catalogue and qualification
 - [x] M8 Private render, interruption and draft rollback tested. Hero master pause −138.47 dBFS. Larger freeze trials follow — section freeze, review and restoration
-- [ ] M9 T01 then T02–T15
+- [ ] M9 T01 delivered privately with 14 seats, 1,748 contacts, control study and scoped revision. Other full sessions in progress. Resume with tests.cinema_lab at saved indices and tests.cinema_package. Hold public release for B05/B06/B10.
 - [ ] M10 regression and owner handoff
 
 ## Earlier handoff | Phase 6B research

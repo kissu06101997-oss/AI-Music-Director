@@ -153,3 +153,9 @@ def compile_line(score, line, row, cap, contacts, rate=RATE):
             )
         )
     return result
+
+
+def check_sources(sources, revoked):
+    for source in sources:
+        if source["id"] in revoked or source["digest"] in revoked:
+            raise PermissionError("reference revoked")

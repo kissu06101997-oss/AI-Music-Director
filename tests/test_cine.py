@@ -221,3 +221,45 @@ class Draft(unittest.TestCase):
             self.assertNotEqual(old["parts"][1], after["parts"][1])
             self.assertRaises(PermissionError, reopen, p, new, {"Sub"})
             self.assertEqual(reopen(p, p.restore(new, base))[1], old)
+
+
+class Review(unittest.TestCase):
+    def test_expired_source_and_seek(self):
+        from studio.cine_data import check_sources
+        from studio.cine_replay import seek
+
+        self.assertRaises(
+            PermissionError, check_sources, [{"id": "Ref", "digest": "dead"}], {"dead"}
+        )
+        start = {"frame": 20, "seq": 1, "note": "S01N0", "kind": "apply"}
+        end = dict(start, frame=35, seq=2, kind="release")
+        self.assertEqual(seek([start, end], 27)["active"], {"S01N0": start})
+        self.assertFalse(seek([start, end], 35)["active"])
+        self.assertFalse(seek([start, end], 10)["active"])
+        self.assertRaises(ValueError, seek, [end], 35)
+
+    def test_chenda_fill_and_motif(self):
+        from studio.cine_plan import alternatives, brief
+        from studio.cine_score import allocate, compile_ensemble, timeline, write_line
+        from studio.cine_voices import registry
+
+        caps = registry()
+        req = {
+            "text": "panorama",
+            "schema": "cinema/1.0",
+            "seed": 724,
+            "bars": 16,
+            "instruments": ["Chenda", "Trumpet", "Veena"],
+        }
+        plan = alternatives(brief(req))[0]
+        rows = allocate(plan, caps)
+        output = [write_line(plan, r, caps[r["instrument"]]) for r in rows]
+        s = dict(timeline(plan), parts=[v["line"] for v in output])
+        events = compile_ensemble(
+            s,
+            rows,
+            caps,
+            {r["seat"]: v["contacts"] for r, v in zip(rows, output, strict=True)},
+        )
+        self.assertEqual(len(events["S01"]), 96)
+        self.assertNotEqual(events["S02"][0]["pitch"], events["S02"][2]["pitch"])

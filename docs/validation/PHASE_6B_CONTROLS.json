@@ -1,0 +1,392 @@
+{
+  "cello": {
+    "change": {
+      "pid": "Cello",
+      "first": 17,
+      "last": 24,
+      "technique": "normal",
+      "velocity": 49
+    },
+    "changed": 16,
+    "unchanged": 7,
+    "replay": "90969fad618246758b883107a976c8de",
+    "restored": "f7985844c5644054bb5642bf452a5387",
+    "master": "4ed2d16b6f9db72e5e45365fc55ae9d6b92370c98ed6af7bde5bc3a8cacb30f2",
+    "comparison": {
+      "before": "78ee820b136079e3a4370afc3ab63a17f0347089aef1ea82765ce8686ab1e756",
+      "after": "b437c74af108d8da518973f89216180c1370c4701c6e69aced8338af97c18b21",
+      "changed": [
+        "Cello"
+      ],
+      "deltaLU": -0.1
+    },
+    "verifiedOutsideFrames": [
+      1920000,
+      2976000
+    ],
+    "review": {
+      "scope": "synthetic decisions in copy only",
+      "staleRejected": true,
+      "deniedFiles": 0,
+      "blockedQCExports": [
+        "profile",
+        "tools",
+        "rights",
+        "provenance",
+        "frames",
+        "container",
+        "dropouts",
+        "origin",
+        "complete",
+        "invalid",
+        "peak",
+        "residualPeakDB",
+        "integratedLUFS",
+        "truePeakDBTP"
+      ],
+      "retained": [
+        "rejected",
+        "approved"
+      ]
+    }
+  },
+  "screen": {
+    "seed": 2006,
+    "source": "5229baed4c98cc029bf276dd1bb239cdae9b1838f37da53e26436ab7d124e64f",
+    "trials": [
+      {
+        "score": "4c321724bd58bfcb4cda02df7d10445891bb536e9aa9afc93a4ccc06cdd8f862",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "d45828f563f7ca8e1218b64cb682611cf357bc53b9e4a85500f389f6490cf646",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "d954bd8c8e1bb527e827e9403ef6e1838b1bb0b97430937c6bbf6ca391d46303",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "a8a8b699013de918506485ccc3bd87f51222344041cb1d5196bb9ff7810cb48f",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "9f3534bb351ab068780ece601092f210dd541fd27b00f5efe5ee2798b9d9f4b4",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "24a302fcc4a4f62bd076118aca8eb97676bfb430810f2d484f6a3ef81eaa8f0e",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "8557ec730b84d85656748b0ffbe3c5e39bff5efaab034b5f5dc1740b2335e264",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "25b59552f47767e0782179899ea8d894ee2f0ef6263976337fbfcc755d42d398",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "7b6562ad7e4dfed140ca88bce23abe7e3c2da3fb7bf5fb7990475110c73d59ea",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "65f076f6c987490baf3e35fcc3d96a9db1a235410ebd59d376a106e8e0088f29",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [
+          {
+            "part": "Violin",
+            "voice": "1",
+            "start": "2/1",
+            "last": "N9",
+            "source": "Study",
+            "referenceNote": 0,
+            "rhythmMatch": false,
+            "intervalDigest": "0988fe85c0146c2dda8b97c5403f83e06959e5bc0f899054fdefcefad8b7ae47"
+          }
+        ],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "aacad33a24e326d952df4fae967df5f8dfe78355570b9536dfcf5a0be4860b4a",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "1404319c9561a9a5562019ae3ba39e8753d2667d931b25282b766d76e06b7b65",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "08b9226130588be758a07d049ce0def5a0cc05ad2050fbf2d46c4785ff0a3e99",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "226d623d4a4fdba4eb34c1665f998a286672d3c89a41fcc0c273bc35d0dc518e",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "c209f9be9fed407a857f097eacbfbbcdd437c3a8e91f3ea6f2b4d0b8f77ab545",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "8af6496f48bd3d4fdd4fdd9463fdd9561b1ef92754ba3408e89f7ca44430ba1b",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "bb208465813f24dac7e3d450e1c4d3c6c107acab1a718b03581bc7b33eb4474c",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "5d7c76db4afe676ca147eaa850b3c0d4522b4a8b4822fb36863c9a99eac45f82",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "431dc81400aeaf7869353d23e1581a83013991156594dc08aa7ae275b5693b03",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "284eda594804bee9ca6683295af42a81e3d684b651b7073613854f2839c9d6c5",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "3a1a876a8d651e1f06a561a771e39442b2af25980595b31695888c65d1c2f33f",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "94f5b32782b4ec4df1e744bd7d6d2d92b1cf22cfd9ccc583a2fcf6028f855337",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "3ced90c1158e110281db4b2dd4259a80a30c326c030e009b7eba5a34f8cfcc26",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "eb12ec39196cadab857d6045a42ca21d9daeea4c4bf8c45b9b16439cf87494e2",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "3a9ad7ab6947f72a36e76ce5f660f14e7514484b23028cfd8d18906405c99eac",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "d2021bcd0ecc0fd554f7092731a18294fb0cd6b0cbd3127b59a9040767bb58ee",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "4ed757aab2eb8407ff890ae7e82fe9e449bd39fc2252cda415120bb1b2788636",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "f444f6db726b7705b9cd793d7b1980bc57ebbffb55825021c241367c4c962d47",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "a63c5cfa88d8cde1e130becf35e23be48434e3426e3e0162818c97a12d163a3b",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      },
+      {
+        "score": "5e9ccec1a7f5d49921bd6060001505cd31e8f3c1142e8f22d97b469d8a046d01",
+        "style": "1f9075c103231b2ecdfa3ac9719816b5bd64966cf1c329c9c2083356a1e99dba",
+        "matches": [],
+        "references": 1,
+        "scope": "supplied melodic lines only"
+      }
+    ],
+    "hits": 10,
+    "falseFlags": 0
+  },
+  "hero": {
+    "applied": 1748,
+    "replayDigest": "a61c81dc8a4ca3326b66460562959abc56e2f82a8aacbc5315b5efe62ef63e34",
+    "readSeekSeconds": 0.1352777000010974,
+    "recoveredAt": 500,
+    "bar31First": 2400001,
+    "bar31Last": 2490369,
+    "before": 8.6875,
+    "control": 7.75,
+    "controlSHA": "331019a8c7ce682a63da323cde69826024306c21aec11159c7b5a478074813cc"
+  }
+}

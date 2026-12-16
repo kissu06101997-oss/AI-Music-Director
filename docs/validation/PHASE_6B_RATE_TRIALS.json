@@ -1,0 +1,622 @@
+{
+  "Dappu": {
+    "44100": {
+      "cases": 9,
+      "digest": "3d8d34f54d5c2ee0ff32281176314b19b34d122c7c40d74a0e3a5f3eec5c17a8"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "03172a2ce2101ae5f84aca39fbd991fc5861238ebc8702d5a108be899ebfe599"
+    }
+  },
+  "Parai": {
+    "44100": {
+      "cases": 9,
+      "digest": "e4115f21ff8ab2fb8d2c3f18a3643ed8ad23a6d6023e883108b6de4c5f3954be"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "0bee01d254eb2ecda64a661f1a7de223442900fa17ea5b32db157ffc2c965d42"
+    }
+  },
+  "Chenda": {
+    "44100": {
+      "cases": 9,
+      "digest": "1f2db7a0111778a86b964ad097b2a3ab3a50642645f1ef8f3cf204e70973f19b"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "93d20d1666262cf43a318ba32eaf420681413060e61dab816889f1112a246992"
+    }
+  },
+  "Thavil": {
+    "44100": {
+      "cases": 9,
+      "digest": "09f5281b0d4d115a7e2b69a8a8e4a8714e0da4dc535bf30e1a61f77dfeb0e683"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "81ff4b3eb51d613d276d042dc2c5999681c4cebf33b71dddf420075ed6bb9dfe"
+    }
+  },
+  "Dhol": {
+    "44100": {
+      "cases": 9,
+      "digest": "dc73a76b7165343914c7d0530a03c68085cb465dccae2fbf5ce042cb8cc4d186"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "ac0d29e2004b2d46a9909cd93ec39a3bc3ce9a094965ef17fcc1f732bb8a6390"
+    }
+  },
+  "Dholak": {
+    "44100": {
+      "cases": 9,
+      "digest": "bed44748f6aa8bc71f55e8505cb7a2c89c4789c1bf097093313a3d2c5adfb0f3"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "b9b55bddfff8622bfd2697454630b8f428e1c1395d552936680aa5d89dc7a30a"
+    }
+  },
+  "Mridangam": {
+    "44100": {
+      "cases": 9,
+      "digest": "72988a2a7c09cb234f5f4906fd4cdf57144f213a7a7aa565d85868991c81a61a"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "58ed80afdfa624e94d51ddad1ed1ae73093273cf846d55cc1425d2f126f660b1"
+    }
+  },
+  "Kanjira": {
+    "44100": {
+      "cases": 9,
+      "digest": "79f977591106e53056e0bd6629ae9ab019f75f921ae81a52d0c6b8c66774e6ca"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "5aa2769a5f0e54c667b645a0518d9d5b15f90c6f145928623cc15a881645a746"
+    }
+  },
+  "Ghatam": {
+    "44100": {
+      "cases": 9,
+      "digest": "e839c46acb9a3567da492051049b0aac816d9f3cf627046a694e0e475999e906"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "721b6b5936e4485d63cba7892c6a5d9a4442a770d112ed6d0e80443c913a5f70"
+    }
+  },
+  "Urumi": {
+    "44100": {
+      "cases": 9,
+      "digest": "bf7397ceea275d5176ec4e680a4be439f095a433f753739aad0505f69e77e593"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "0bb944b343b9ab77be34fcddb55c5e48f9e4b1b9386f3bf1bc290fc410aaa3ac"
+    }
+  },
+  "Tabla": {
+    "44100": {
+      "cases": 27,
+      "digest": "0bcc6b9fabc21e982ef1b8227d1e3e962e79577f6c8f9ffd402302c970b7a2c4"
+    },
+    "48000": {
+      "cases": 27,
+      "digest": "e1c07b46489539765f8b78dceedf03005208b3c77e0d0c424fdbc67421cb247f"
+    }
+  },
+  "Frame": {
+    "44100": {
+      "cases": 9,
+      "digest": "7d3928dc7660876cd2488ea400b26cc7e5f1fdbe9d87d8b5989331c0ae1165e3"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "5faf9b028fb44e09c064f9b9f84c97e208fc03aa54f763577a676ba7d214b0a3"
+    }
+  },
+  "Tom": {
+    "44100": {
+      "cases": 9,
+      "digest": "6294b604af8b72c9051e17842477594b0dc73da7bec23f88b25f53b2fa7f4ba3"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "e6f7e2432827cf11eb8fa918fcb20d496f989f526630b26a89907794097ab32e"
+    }
+  },
+  "Taiko": {
+    "44100": {
+      "cases": 9,
+      "digest": "93cfd8cec8e1504b9f597827936393416137c1e1832076aea6780afab3478369"
+    },
+    "48000": {
+      "cases": 9,
+      "digest": "c47628ed7814ecd3a21054b23475f7b6f79a71e650f38e69dd69ebd1800f77c4"
+    }
+  },
+  "Kick": {
+    "44100": {
+      "cases": 3,
+      "digest": "da43c52fb2471451186dfd56536c8da112e55e74bb82df0634c1866ee2704822"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "e990ca90ccf10e3060341241c291bbff24ed5f4005dc53ee2bb01e8c0ae7cda1"
+    }
+  },
+  "Sub": {
+    "44100": {
+      "cases": 6,
+      "digest": "4aa6fe2e87716f1d53d24b424933f178c3d83d58558c8b3725b7e05244cf6945"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "cacd485cbfe9e7ce8c444861bf5c2d077833d45686341760e3a07847faeb1d6c"
+    }
+  },
+  "SynthBass": {
+    "44100": {
+      "cases": 6,
+      "digest": "d7d646e60a8208b0fdef5a51bb05eee3afff21b863e1a9733ba66a757be69d98"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "d2b2084d0fb3afa2c496dd1749bc656088a4a67a522c27b2e78685bf75a698ea"
+    }
+  },
+  "Lead": {
+    "44100": {
+      "cases": 6,
+      "digest": "afd952ae435f389ce9a0b9770d4337925e54305d9b6b9f2d2503ab978d2139a2"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "8574bd7150f83f93ea03172fef1cc8486d5c4f3852bd0e6d937e97a836504dc7"
+    }
+  },
+  "Pad": {
+    "44100": {
+      "cases": 6,
+      "digest": "bc590b04c9801dfb2f5ffe2ba98ee173f9eafbd1fe19cabeff45b39e27b1e31a"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "7ea0cbf9d80702ea30f13baaa13c3016765b34890dc095edc9eec2e07a5c9eca"
+    }
+  },
+  "Pluck": {
+    "44100": {
+      "cases": 6,
+      "digest": "826ac3b6d6220ddb81778f0073bbf79b919bc4e23222c812fce1d29f43e92e96"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "94ad4a958989ec3e37ca0fb4746750bab6cb7a46b5d84995193d6aaf0c88994d"
+    }
+  },
+  "Arp": {
+    "44100": {
+      "cases": 6,
+      "digest": "d92c42b71c42bfcfcb6cd1f1b6c594487e85e7a834d2be1788d7f63fb4492c4c"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "a1bc82c34fb61cfdeb4ded4e3f22ec64981d3664bba8d413090ea47cb761dbdd"
+    }
+  },
+  "Shaker": {
+    "44100": {
+      "cases": 3,
+      "digest": "6c0859ebd6ffaeafebebd18646168792cf9c7b8ad6802b0ae010a5ba3b388b62"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "6e7fede584f9943cf663f63d842177f3ed541bc4056585f1e91402203a2a4df3"
+    }
+  },
+  "Pulse": {
+    "44100": {
+      "cases": 6,
+      "digest": "fea66f4132c7c0f7c3f7e2ee9e8868e3712789fec81b40b3b2a8c5e8f171949d"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "e2a1bd4d81434e1f3287a59d0b2d7fc576a55364ca5847d46ff341f8f9918f93"
+    }
+  },
+  "LowPulse": {
+    "44100": {
+      "cases": 6,
+      "digest": "03736c4f65c445e9c9a0243c672d3cd47f6aacb4acdcc0b2c5d7f4aea1ad8082"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "b8272aadd357202f82fc49e305e2379e92a5d2b31543ec06909f0c4e66fed2cb"
+    }
+  },
+  "Drone": {
+    "44100": {
+      "cases": 6,
+      "digest": "039a4818a02f876a785734d39486eb4eada317e7a63bcd70f750513afe444e21"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "bf4cfac26b33c74e2fb4845361cba9218019c5a98cf7223bb29aff3a6b3661f5"
+    }
+  },
+  "Vowel": {
+    "44100": {
+      "cases": 6,
+      "digest": "d235613d4415665a6ef3133490f1b450d5150a1effbc7d27838fb6bc7bbeee48"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "60fe21bf98b280879b316b74f923d91170807cda030ac78a9429f96f85312e5f"
+    }
+  },
+  "FMKeys": {
+    "44100": {
+      "cases": 6,
+      "digest": "af0337ee12df13ddc87e644089aec07eee54d4082022fb60af565949b3f81034"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "f04e77e18259c2017749a79e128fef61310e4ccc7b843c89829f35bfddbcacdb"
+    }
+  },
+  "Organ": {
+    "44100": {
+      "cases": 6,
+      "digest": "70512c689d0de097c48d554be30e16afb3fa2603d5fb66acb451ebfc6d65f5cc"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "1915d5b604ed223caa4560f10d5ed4f3028a0abde7f3c8a161ddf4094a5eca17"
+    }
+  },
+  "BassGuitar": {
+    "44100": {
+      "cases": 6,
+      "digest": "9d6956634a26be31f0cd2748869786e213679aaad64ab5a9164320a4ae24a80f"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "beb4b42b4b0d441bc67f46c73a5edf7b597444781b2691794a15a234d95f826f"
+    }
+  },
+  "Tanpura": {
+    "44100": {
+      "cases": 6,
+      "digest": "d2ff1a347815ad07e995da15f08e61281fefde3c83ee7a6e8d145df5ed9f6892"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "ef76652581c334b925fac392cb601c2648e5139153eb5f0d7a93b11589b5ee75"
+    }
+  },
+  "Veena": {
+    "44100": {
+      "cases": 18,
+      "digest": "9b880a7e805c51058ac68c57ddac5a547bdcbbc59f69bd96960dc05228f6383b"
+    },
+    "48000": {
+      "cases": 18,
+      "digest": "497a8ef80cb07586c5d591635130147a20df2ea848723e637f1b29e1d0e2b5aa"
+    }
+  },
+  "Atmos": {
+    "44100": {
+      "cases": 6,
+      "digest": "a8a68f6a3771a2cb3564c73fc2a94c6f1bd774d517c9f8d41034de2efb3d0084"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "197026966e291628498f4078015b0702108e27d45bbed62fd55def9946519b71"
+    }
+  },
+  "Grit": {
+    "44100": {
+      "cases": 6,
+      "digest": "623d7f32bdbc78dbc0b92c5120f9a1b56bf206629cc5916b559c866a26908d09"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "688b0f8b1c05b71e2daed82d37de986891264ac90594e4762efb678efbb0061b"
+    }
+  },
+  "Rise": {
+    "44100": {
+      "cases": 3,
+      "digest": "60282b233ebe922477d2328a412e24a58eb08b224b5ee469beb2c8e32a9eea6d"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "e229e7a11a32bf90fa0791cfb35de4b381b5024ac5c18d2088863bc0716a818b"
+    }
+  },
+  "Drop": {
+    "44100": {
+      "cases": 3,
+      "digest": "f91d9354079998db23deb9f68ac1f8465f31c56bf01c66138cdd888fe9c81990"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "2b678dafdc46b4a727dff7dc262e13041ab112669d9491f28f04d4d03ce6afc9"
+    }
+  },
+  "Swell": {
+    "44100": {
+      "cases": 3,
+      "digest": "661195136173d02de610faa2fe09618588de04911e0ef291f59b6eb52fdabc93"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "14cfa0199c27a6eda38325ca3778e052386abaf9eb756012d4d43fcc2ce7df42"
+    }
+  },
+  "Whoosh": {
+    "44100": {
+      "cases": 3,
+      "digest": "e9eb1a1b6713e290c48528f9b02f693e7e1068a511c98cb6fa893b358734d1a4"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "9b97d24b0b989940d7b4a808245f7cb6e33e30f76b35e6bf3ad91f448c87945b"
+    }
+  },
+  "Impact": {
+    "44100": {
+      "cases": 3,
+      "digest": "665281404b262963c88686e79b188007ec40839bf123e3a3ab3449cd2c3737c9"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "72bc54f49dcea35c18ba04d8eda7f497ef6475573c0f2f7328bcea0da1162eef"
+    }
+  },
+  "CymbalFX": {
+    "44100": {
+      "cases": 3,
+      "digest": "f96f822bdc8657552c95afe73aa2152fc8441805f65ea917347653969611e6df"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "5994dce478bcd22144d9ad9d3ad12352ca4cc5e60eb0235e1de1f9398dafb3f1"
+    }
+  },
+  "Bass": {
+    "44100": {
+      "cases": 24,
+      "digest": "497350ace62c3b5c47b8e7e13c694aa82f6341f79be539fe5c43599e240d4e05"
+    },
+    "48000": {
+      "cases": 24,
+      "digest": "d5d4dcf92a9831763c0a15eede92fe48f2f00a12feae960e953109fcfd1f96f2"
+    }
+  },
+  "Bassoon": {
+    "44100": {
+      "cases": 12,
+      "digest": "d752b0946be659c640c9fdeed638a5fc19f7cc410faf3e5f818256ecdffe3ff7"
+    },
+    "48000": {
+      "cases": 12,
+      "digest": "3af17c15dffdc8c539d6b6fc5da2144f7e3d027d1fd1849ea49c0f12a92ebea8"
+    }
+  },
+  "Bells": {
+    "44100": {
+      "cases": 6,
+      "digest": "33beb47e843c8b68fe21cdfaca173bf306684eb6657dd2384ca2ce908e0de86b"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "5d1c0c5764602fe9efaf3754c9d5f022559c88fc38fe95cc689725a9428c22c8"
+    }
+  },
+  "BigDrum": {
+    "44100": {
+      "cases": 3,
+      "digest": "6b7e9064ade23e93efc7a2fdff133afc482d0691cd2c6a307d24c71fcdc529a7"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "99b732b68db4377adb2b3020382ec40ee41060ec5c36b3331e281966e127ff51"
+    }
+  },
+  "Cello": {
+    "44100": {
+      "cases": 24,
+      "digest": "88ec5d3f4ecbea57a5aee0def9c909ec59f900470d8e8e582524dc63cec1e31c"
+    },
+    "48000": {
+      "cases": 24,
+      "digest": "b39314392e4c6a17892ec48d5e1ffbfcdb9b9be5197b3ea7356a3be9dc1e894f"
+    }
+  },
+  "Clarinet": {
+    "44100": {
+      "cases": 12,
+      "digest": "5d57aa9a4d768c668cc6844762c1436339556e250d10b3713bd9a12d85acf8e9"
+    },
+    "48000": {
+      "cases": 12,
+      "digest": "fbf6b1c8c0379f332ac58f7173175f46cf7a1550efd426656a42cee740747b09"
+    }
+  },
+  "Claves": {
+    "44100": {
+      "cases": 3,
+      "digest": "57b758903a1589d328779044907106d5d2d2a28e693e683ae67c1cf4300d9a1c"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "66e242a45852bfe4919a5960b87334de05d29d6015780b7fc0dfc3722a257e64"
+    }
+  },
+  "Crash": {
+    "44100": {
+      "cases": 3,
+      "digest": "c42ea692fc6ede7b33e6ecd2103f9b185edb77028fc5c21ea60a0576b9c90f4d"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "856ff393932d685cf533d11aa2819b67950a9e76abfaea5b627ff067654397d2"
+    }
+  },
+  "Flute": {
+    "44100": {
+      "cases": 12,
+      "digest": "301c2fb288d7d0ef83de1b1684a5ac0a51a482143dacc3fec85f252cd8cb0691"
+    },
+    "48000": {
+      "cases": 12,
+      "digest": "ab578c0b038d38978362677c86bb44630243ca3c1c36a5916c96cdfb706f727c"
+    }
+  },
+  "Gong": {
+    "44100": {
+      "cases": 3,
+      "digest": "a62607524a3140ca28f2f20f18b5c4228b741122da07a61a816c25ecfd6e68f1"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "cb4790632bdf364abe0a6f17d22fb88cf49281e9713535bad568e2e2c8a36586"
+    }
+  },
+  "Harp": {
+    "44100": {
+      "cases": 6,
+      "digest": "c68ddd4aadb647b00dc2ef50cfeea6bb7b35ee285ddccd74ed2c02dc8bfbbec2"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "1b02726b3f16d850e8d702d9d661b76f46bf09955da1491108664f2994f8f1aa"
+    }
+  },
+  "Horn": {
+    "44100": {
+      "cases": 12,
+      "digest": "40458725eec7a51cb8037312b953c09427d195a93484954b6b6c9f7e0ddb57b1"
+    },
+    "48000": {
+      "cases": 12,
+      "digest": "7aa5592f7e4e3c2fb615b32db9d43503558e0447b1c8e62db545e9f803a554b1"
+    }
+  },
+  "Oboe": {
+    "44100": {
+      "cases": 12,
+      "digest": "2167c989e74cbb2e12d6d45c9192bb8ce2c31ca7281916b7b886f265ec6f15c9"
+    },
+    "48000": {
+      "cases": 12,
+      "digest": "91e0bf13da539ff1e03cd782c4cdf3c04fdd3326ec607c0f91d1ebe0f2b420b8"
+    }
+  },
+  "Snare": {
+    "44100": {
+      "cases": 3,
+      "digest": "b12202594cb20091905128566d695db5c2c00d44208039baf70887efb6762057"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "9cce6fb34d69aa8152bb22829f551d41b2fdf7d888805e4704d396d41df6abcf"
+    }
+  },
+  "Tambourine": {
+    "44100": {
+      "cases": 3,
+      "digest": "aa92cb491d702379500444a39f31aab50153fa7916ed7c4b1cf7afc20ccdd492"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "44e53534668e8fe386da9d6b30cc0a7dbe2eda139df3e8b946b4c422ba4a39b1"
+    }
+  },
+  "Timpani": {
+    "44100": {
+      "cases": 6,
+      "digest": "846daa51197a15ce5f24df08ede3043eac34de3744161fe04ee1e1a4bb3e84fb"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "ca281c16576ec6044b6a0bf3c34a537ae43db12ad65ccdde4b4e447714a39865"
+    }
+  },
+  "Triangle": {
+    "44100": {
+      "cases": 3,
+      "digest": "851a348d287ec8239146731e49dd0bbcf3e9d28404b60be2ab12391f9b6928fb"
+    },
+    "48000": {
+      "cases": 3,
+      "digest": "a5ce5416937d5f662530d0e73a55c91a33d297d488d552f73aef446547824422"
+    }
+  },
+  "Trombone": {
+    "44100": {
+      "cases": 12,
+      "digest": "935d680a4d248134981ca3d6901d41ed4cde49a2baf4e1e1107225673b00143c"
+    },
+    "48000": {
+      "cases": 12,
+      "digest": "67ea5c1a8151ed27056d59d8236f4d64210422afa6dc418052480f5e9485923c"
+    }
+  },
+  "Trumpet": {
+    "44100": {
+      "cases": 12,
+      "digest": "6e885c624ca47cc5f25dc7868a3b479d1d9b5b05e9af12c55f11a287d4e2b75c"
+    },
+    "48000": {
+      "cases": 12,
+      "digest": "a315545ebd2aeb5c9e83b130d7092e2adcfcccd29fa2544c99102e3070660680"
+    }
+  },
+  "Tuba": {
+    "44100": {
+      "cases": 12,
+      "digest": "63108dcc30910ebe39b3de39727cf0f0cfa13a0f81a1dffd3f1a6b58896a7a31"
+    },
+    "48000": {
+      "cases": 12,
+      "digest": "059eabc751a2edc6f324d506395965a0d64a737371db641b3b06f63bbc515992"
+    }
+  },
+  "Upright": {
+    "44100": {
+      "cases": 6,
+      "digest": "9b06212d83a2bbae0a5ebcc1b688c43ea95ec9be05b785916be2a347660c8183"
+    },
+    "48000": {
+      "cases": 6,
+      "digest": "51333144d19b88e101c9bb750790646a93011d9baa15bb9fe19301abba925b05"
+    }
+  },
+  "Viola": {
+    "44100": {
+      "cases": 24,
+      "digest": "aed40a3e136ee56b57326224174875ac10beb8e08a89674d6a9b801c84bd252b"
+    },
+    "48000": {
+      "cases": 24,
+      "digest": "a4547055f6d7c05b26d507d5c47e2f44331ce4cdba37ff62caf9a60a8e70d399"
+    }
+  },
+  "Violin": {
+    "44100": {
+      "cases": 24,
+      "digest": "2b84a71ce6058e44d177eabaf13d899744bcde4ff71b81c9f7df18c80a91cde7"
+    },
+    "48000": {
+      "cases": 24,
+      "digest": "c640a263049a507ebd0a88e6c13fa88d8b23b22822a2f5e168c98a26ff84db52"
+    }
+  }
+}
