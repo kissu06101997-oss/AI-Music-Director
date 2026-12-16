@@ -16,3 +16,7 @@ Allocate independent channels for simultaneous incompatible bends. Set range bef
 For example, a monophonic legato patch cannot play a double stop. Offer two instances, another binding or an approved revoicing. A library swap recompiles only binding-dependent data. Missing content leaves a relink request and any authorised frozen preview. No copied presets or samples in the catalogue.
 
 [Acceptance tests](../planning/ACCEPTANCE_CRITERIA.md) · R06, R07, R35 · [Decisions](../decisions/README.md)
+
+## Phase 5 readiness refinement
+
+Instrument identity, physical constraints and tradition remain independent of local presets. Intersect these with probed patch and platform capabilities at binding time. Preserve missing and denied reasons. See the [family catalogue](INSTRUMENT_CAPABILITY_CATALOGUE.md), [proposed record boundaries](../implementation/INSTRUMENT_CAPABILITY_CONTRACTS.md) and [twin design](DIGITAL_TWIN_INSTRUMENT_ARCHITECTURE.md). Rendering must work with no visual assets and no model provider.

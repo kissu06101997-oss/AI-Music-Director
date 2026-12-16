@@ -24,3 +24,7 @@ Implemented under D1/D2/D9/D10. R02/20/26/29/32 need real publication recovery b
 Phase 4 implements D3 without rewriting existing score/1.0 artifacts. Select a strict scoreIR/1.0 under music, with a deterministic legacy migration on read. Plain MusicXML and SMF files require a loss report. Embedding a private score dump would hide interoperability failures. The trade-off is that restoration of nonprojected fields requires the project. R03 therefore compares separate oracles and whole-document recovery.
 
 For R07 allocate channels per part for the full file and per live note through pedal release. This avoids ambiguous cross-track reuse and sacrifices density. Reject exhaustion explicitly. Reassess after R06 musician review or negotiated MIDI 2.0 capabilities. Keep R35 mock mappings outside canonical snapshots. No audio worker changes.
+
+## D13 | Proposed Phase 5 execution and twin boundary
+
+Retain D1–D12. Prefer an external FluidSynth reference and separate C++20 graph worker with a miniaudio device trial, PortAudio comparator and format-specific adapters. A DAW-only solution would constrain portability, JUCE linking awaits licence review and SMF timing alone misses the one-frame impulse target. Add an absolute rational-to-sample plan, genuine applied-event stream and independent visual consumer. Preserve per-binding limitations and test exact tuples. Costs are extra adapters, clock calibration and platform qualification. Revisit on failed isolation, timing, licensing or loopback evidence. This record awaits production approval.

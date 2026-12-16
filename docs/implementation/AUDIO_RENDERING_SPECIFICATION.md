@@ -1,0 +1,19 @@
+# Proposed audio execution specification
+
+R08/09/11. Compile from immutable score plus human-approved performance, binding and routing revisions. Preserve absolute beats through the compiler alongside MIDI ticks. For tempo segment i integrate quarter span × 60/BPM in fractions. Round the absolute sum times sample rate once. A frame f belongs to the half-open block [start,start+count) at offset f−start. Retain deterministic ordering at equal positions, including controller endpoints, releases, pedal lift, resets and new attacks. Send offsets to capable backends or split processing where supported. Measure actual minimum quantum. Never label a 960 PPQ file path sample accurate.
+
+## Graph and devices
+
+Build acyclic source → insert → track → return/group → reference sum graphs off-thread. Include sidechain and shared send dependencies. Reject implicit feedback. Preallocate planar float32 buffers, use ordered float64 summing for reference, isolate conversions at port boundaries. Validate layouts, rates and block support. Retain explicit L/R, multichannel speaker roles, objects and separate bed metadata. No implicit fold-down. Detect unreported layout or latency changes and rebuild at a safe point.
+
+At a merge let L equal the longest incoming cumulative algorithmic delay. Add L minus each path delay to that input. Include resamplers, lookahead, oversampling and worker buffers. For paths 0 and 137 samples delay the first by 137, then compensate the common origin once. Calibrate capture offset separately. Preserve natural attack delay and avoid trimming to the first nonzero sample. Schedule early articulation triggers with preroll. Rebuild on buffer change and verify with impulses.
+
+Offline primary mode uses fixed blocks and no device. For unsafe faster-than-real-time engines require a disclosed real-time print. Live mode uses a native callback, bounded preallocated rings and prepared graph swaps. No locks, allocation, logging, file I/O, process waits, networking or Python there. When a worker misses a deadline mark the gap, mute or bypass safely and reject the affected print. Keep source takes unchanged and flush input from a disk worker. A 256-frame period at 48 kHz lasts 5.333 ms. Measure the actual negotiated period.
+
+## Files and lifecycle
+
+Use 48 kHz default for film and test 44.1 kHz too. Reference stems are float32 WAV, with explicit sample zero, common end and silence padding. Use one final dither when reducing to PCM24 if requested. The experiment used PCM16 only. For BWF apply [EBU Tech 3285](https://tech.ebu.ch/publications/tech3285) bext originator, reference, date, time and sample time reference. Validate independent readback and reserve RF64/BW64 for large outputs. Keep channel masks and interleaving explicit. Future ADM mapping follows the existing spatial architecture. No official Dolby output.
+
+Record musical end separately. Release pedal and outstanding voices then drain declared tails, or require two seconds below −90 dBFS after release. At 30 seconds mark unresolved for review. Never silently truncate or flatten infinite effects. Seed stochastic sources when possible. Freeze approved nondeterministic takes.
+
+Write to bounded staging storage, verify content and rights, then publish immutable blobs and receipt in a short revision-checked transaction. On timeout, cancellation, disk full or stale lease abandon staging, retain old head and record failure. Reconcile unreferenced files after interruption. Cache key includes score part and relevant tempo slice, performance, patch, preset, samples, seed, worker binary, platform, rate, layout, block, graph and upstream hashes. Never cache by title or whole project head alone. Reprint stateful parts from a safe checkpoint through tails or reprint the whole affected track. Recompute dependent buses and QC only.

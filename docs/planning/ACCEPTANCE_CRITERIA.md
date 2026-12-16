@@ -49,3 +49,7 @@ Phase 2 passes documentation review when all 35 mappings resolve, the source dig
 ## Phase 4 evidence
 
 R03 compares [20 independent notation and performance projections](../validation/R03.json). R07 verifies [100 twice-compiled stress cases](../validation/R07.json) and a separate explicit exhaustion failure. Tests regenerate and compare both reports in memory. See [limits and procedures](../validation/PHASE_4_TEST_RESULTS.md). Symbolic binding qualifies the Phase 4 dry run only. R06 and R35 remain future gates.
+
+## Audio Laboratory planning
+
+The [Phase 5 checklist](../implementation/AUDIO_QUALITY_VALIDATION.md) decomposes R08/09/11 without replacing any threshold. The isolated piano and impulse experiments cannot pass those full gates. Physical loopback and installed plugin evidence must be recorded separately from ordinary CI.

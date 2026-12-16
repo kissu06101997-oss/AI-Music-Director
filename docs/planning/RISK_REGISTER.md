@@ -28,3 +28,15 @@ R02/20/26/29/32 local regression checks pass. Storage lead must test sustained W
 - R07 performance lead, high likelihood of exhaustion in dense scores. Stop on unsafe allocation. Future routing or multiple ports need a separate test matrix.
 - R06/35 music lead, high impact. Expert musicians must review vocabulary, bends, playing constraints and real patch mapping before claims about idiomatic sound.
 - R20/26/29 storage lead, medium impact. Output publication and event commit cannot be atomic across two stores. Reconcile exported digests before retry after interruption. Keep the trusted local owner boundary.
+
+## D13 readiness risks
+
+| Risk | Likelihood / impact | Owner, mitigation and exit |
+|---|---|---|
+| Quantized SMF and backend block latency | H/H | Audio lead. Retain absolute frames and measure applied offsets before R11 claims |
+| Native crash, licensing prompts or network egress | H/H | Security lead. Fail closed on unsupported containment. Demonstrate R09 fault matrix and R29 denials |
+| Missing tabla/veena assets or unauthentic mapping | H/H | Music and rights leads. Clear exact content and obtain specialist review. Never rename substitutes to satisfy R08 |
+| Missing device or licensed host on CI | H/H | Lab owner. Dedicated OS and digital loopback sessions, leave unsupported rows unverified |
+| Tail truncation and nondeterministic recall | M/H | DSP lead. Bounded drain, pinned state and freeze. Verify R11 and independent stems |
+| GPU backlog or stale seek | M/H | Experience lead. Epoch and replay checks, disable visuals without affecting sound. R24 later |
+| Memory pressure and streamed underflow | H/H | Platform lead. Cold cache tests and admission control before parallel prints. R33 later |

@@ -55,3 +55,7 @@ R02, R20, R26, R29 and R32 retain their original gates. [D11](../decisions/READM
 ## Phase 4 evidence
 
 R03 and R07 use [D12](../decisions/README.md) and [measured evidence](../validation/PHASE_4_TEST_RESULTS.md). R05 retains absolute clocks. R06 receives symbolic contracts only. R20/25/26 cover events and scoped revision recovery. R29 adds bounded local import paths. R30–32 retain the six CI jobs and dependency lock. R34 remains pending owner licensing. R35 receives only a dry binding test. Later requirements and deadlines remain unchanged.
+
+## Phase 5 readiness only
+
+D13 proposes [R08/09/11 gates](../implementation/AUDIO_QUALITY_VALIDATION.md), informed by R03/07 and R06/35. Preserve R20 and R25–29 for actual state, approvals, revision integrity, host neutrality and permissions. R22–24 are contract dependencies only. R30–34 guide packaging, test, resource and rights evidence. R10, R12–19, R21 and the remaining creative and production requirements keep their existing roadmap deadlines.
