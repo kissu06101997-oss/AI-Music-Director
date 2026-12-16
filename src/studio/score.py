@@ -62,7 +62,7 @@ PROFILES = {
             "Hindustani tabla",
             ["normal", "stroke"],
             [],
-            ["Dha", "Dhin", "Na", "Tin"],
+            ["Dha", "Dhin", "Na", "Tin", "Tun", "Ta", "Te", "Ge", "Ke"],
         ),
     ]
 }

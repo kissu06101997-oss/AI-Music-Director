@@ -1,0 +1,370 @@
+{
+  "Qualification/Listen/Bass-before.wav": {
+    "bytes": 4608158,
+    "sha256": "608c36e5ce20a8242ceed80f3352b2aec8017a68f10f4b773b7934e5239c7863"
+  },
+  "Qualification/Listen/Bass.wav": {
+    "bytes": 4608158,
+    "sha256": "57d09eac6d910267b24fd078965a7727fd85d8c8f4cca4577ec232cbf7d3aed0"
+  },
+  "Qualification/Listen/Cello-bars17-24-Original.wav": {
+    "bytes": 3840158,
+    "sha256": "66d2ccb5c66f0482e4fe1b4f8468b869bae97d573efa4c2b377460ad55d2f773"
+  },
+  "Qualification/Listen/Cello-bars17-24-Revised.wav": {
+    "bytes": 3840158,
+    "sha256": "b86d85c136647a04d66d627e0a31a40cef036d7f4fc59c63cd8a64754b442247"
+  },
+  "Qualification/Listen/Cello.wav": {
+    "bytes": 4608158,
+    "sha256": "dd842b7390e3c7785eef1b547a266ac6e82ffd522f1b552c31bc81bff7e91e39"
+  },
+  "Qualification/Listen/Mix-Original.wav": {
+    "bytes": 16128158,
+    "sha256": "0a81581c5278268f0e158c8c8a8af45d971bc09c3f1a7248f5566426bae71d70"
+  },
+  "Qualification/Listen/Mix-Revised.wav": {
+    "bytes": 16128158,
+    "sha256": "a31032659842dbd9ec03e8a71a3b5b1e550e2e7b96b8b8065686a7794cb8caef"
+  },
+  "Qualification/Listen/Percussion.wav": {
+    "bytes": 4608158,
+    "sha256": "ce253e7c1936c018849f614f4bc4be053ee34acf37086b4e6a6ef1bf1815a777"
+  },
+  "Qualification/Listen/Piano.wav": {
+    "bytes": 4608158,
+    "sha256": "3fa323a2b349755bdb2a8d1a1c5f4cacb22fdd225981daaf89f4dffbef079833"
+  },
+  "Qualification/Listen/Synth.wav": {
+    "bytes": 4608158,
+    "sha256": "f4d45a59536ff729113f33defda9d17fb0b9fac94df16ec97c13be7fe42a8565"
+  },
+  "Qualification/Listen/Tabla-before.wav": {
+    "bytes": 4608158,
+    "sha256": "dce0dea42d22b9b8afedcd99cd846998205c61d26ba4dd6ba9be17485d14592c"
+  },
+  "Qualification/Listen/Tabla.wav": {
+    "bytes": 4608158,
+    "sha256": "c0faccbfd0f824122e91b3d67799bfc6b6eb0ccb2053067fed360cfd621a5537"
+  },
+  "Qualification/Listen/TablaVocabulary.wav": {
+    "bytes": 4608158,
+    "sha256": "72ff3c55be18f30c67cdac146be959457152f30991f2930f34457969b8743d65"
+  },
+  "Qualification/Listen/Veena-before.wav": {
+    "bytes": 4608158,
+    "sha256": "f9079c3910769930951182ef71b044337889f97a307e986c8b3786114f3cfca7"
+  },
+  "Qualification/Listen/Veena.wav": {
+    "bytes": 4608158,
+    "sha256": "e3038cc3f7b49539de395781afd3f8258388fd491443f3d08d72ba4de49f42ab"
+  },
+  "Qualification/Listen/Violin-before.wav": {
+    "bytes": 4608158,
+    "sha256": "aa5575f1ac10cbf3e08c84af8d724981fad905766591ae6e3a6bc3b7e9d21e27"
+  },
+  "Qualification/Listen/Violin.wav": {
+    "bytes": 4608158,
+    "sha256": "c25eaf5eaa4bcce3b68d0ad42a454b4d3a43e6ef8f1279f91126f4331626a65f"
+  },
+  "Qualification/Before/Bass.json": {
+    "bytes": 13477,
+    "sha256": "dda24dc599b6f3d229d23e130c2ca91fa4df233563388b8e48fa6f8a005dd974"
+  },
+  "Qualification/Before/Bass.qc.json": {
+    "bytes": 814,
+    "sha256": "dd2a1a5f199b0ea2d908d8a2486cd91d422d6725ba251e6558313e2770206cfe"
+  },
+  "Qualification/Before/Bass.wav": {
+    "bytes": 9216668,
+    "sha256": "a3e88f1e44078b83008545f0fddee8b1743b3b6427b5a64c0c7e39f73d8dbcce"
+  },
+  "Qualification/Before/Cello.json": {
+    "bytes": 13809,
+    "sha256": "d7d406f583a0972c9efd22cdbcc3a31069c71f0c46d2423d932bdfadcd0433a0"
+  },
+  "Qualification/Before/Cello.qc.json": {
+    "bytes": 814,
+    "sha256": "a9918af9336535635381b132986cdaebb7339c9cf579130337e749834fb5de8a"
+  },
+  "Qualification/Before/Cello.wav": {
+    "bytes": 9216668,
+    "sha256": "388aeef3cd3fff7daddf547d29ddc2f14852b8d9e26735a00901953c1a08d389"
+  },
+  "Qualification/Before/Percussion.json": {
+    "bytes": 13173,
+    "sha256": "87119bd4a142456c3bcdc6b2da2890ac7923c52dd7c3cabd2d5fdc6c1cb5d334"
+  },
+  "Qualification/Before/Percussion.qc.json": {
+    "bytes": 815,
+    "sha256": "8cac9aed4dec223fcf63806a5baf0964e9484d5e6e052ca8110a4594b4ac26a8"
+  },
+  "Qualification/Before/Percussion.wav": {
+    "bytes": 9216668,
+    "sha256": "a0504edfff1d90baa193ba3b807f1952c406c933133898882a887744bd50de3d"
+  },
+  "Qualification/Before/Piano.json": {
+    "bytes": 13077,
+    "sha256": "57fa3e5da3a7f157a3dcde607d67e71784722758403f9124eef3c54cc09634d3"
+  },
+  "Qualification/Before/Piano.qc.json": {
+    "bytes": 2421,
+    "sha256": "368de1e57a2b11cc02ab8eec4042e0506af1f3e917379b8a5b46a5c3acafa4f9"
+  },
+  "Qualification/Before/Piano.wav": {
+    "bytes": 9216668,
+    "sha256": "be3e0c0442f36a7fee362f432f9f8b5aa08d90974bd9c331b9d2d197f3551780"
+  },
+  "Qualification/Before/Synth.json": {
+    "bytes": 13050,
+    "sha256": "ce652c1fc84b5076829720ccbbd27b795a69cd84f6ce607c90546d80bdd89d9a"
+  },
+  "Qualification/Before/Synth.qc.json": {
+    "bytes": 800,
+    "sha256": "7be32bcc7ffc0eea69d35144d1001b6807902a3d2c474bfd5403b73bc8981894"
+  },
+  "Qualification/Before/Synth.wav": {
+    "bytes": 9216668,
+    "sha256": "2009ff61af654c9dd23bb9fe821acb6b808c323b8f57b6fd19259d155a58c966"
+  },
+  "Qualification/Before/Tabla.json": {
+    "bytes": 12578,
+    "sha256": "37b97a3ca2a07927ef25fcec2e230fdffda1a9d60535909dc905d98cd880ba9f"
+  },
+  "Qualification/Before/Tabla.qc.json": {
+    "bytes": 810,
+    "sha256": "83bf52708c8c615c3d58c990bf3cdbf5726f9eab4af25e6fb047e7a13a64fd11"
+  },
+  "Qualification/Before/Tabla.wav": {
+    "bytes": 9216668,
+    "sha256": "1703ed798559a2defc93220b1236ac7b221cf73005a0b68b7acc36f44a4cafbd"
+  },
+  "Qualification/Before/Veena.json": {
+    "bytes": 13662,
+    "sha256": "47a4fa9bc0146e42781ab7e4c286cf45165e89d4ee0ed5094010e00bab134699"
+  },
+  "Qualification/Before/Veena.qc.json": {
+    "bytes": 811,
+    "sha256": "13151d2ca772589a564d2d35e50660a8dde7c056ef8a25998aed1ecc8ceb63b8"
+  },
+  "Qualification/Before/Veena.wav": {
+    "bytes": 9216668,
+    "sha256": "d0466887276cce5a0812aaa08f245fe053e02d128b18d1b37277c66c48111b25"
+  },
+  "Qualification/Before/Violin.json": {
+    "bytes": 13225,
+    "sha256": "6f017865e8f5d6a72d5f4f46998eeca405bb9bf3b568400d1b709cb83f35fe71"
+  },
+  "Qualification/Before/Violin.qc.json": {
+    "bytes": 814,
+    "sha256": "17597a94ac10cd76b7011ea5631b15638bfd49d55010a4f4da8916d4df8a7aad"
+  },
+  "Qualification/Before/Violin.wav": {
+    "bytes": 9216668,
+    "sha256": "0e88136669689bba9badae08379d627d0c8454c446b44851cd1d9b202808114a"
+  },
+  "Qualification/Final/Bass.json": {
+    "bytes": 13513,
+    "sha256": "ea371dc7b0dd02602bb69b3d2452b234399b3b92b4df371fc1fadbaf423c167e"
+  },
+  "Qualification/Final/Bass.qc.json": {
+    "bytes": 2444,
+    "sha256": "af4507cddcb777287ce44f60698fd339bc4dfa6db35b3dafba91be39f9b06c7c"
+  },
+  "Qualification/Final/Bass.wav": {
+    "bytes": 9216668,
+    "sha256": "078108e65208e228824b0750ca9bb2c6d5db9151724cbbc681b67792145cea62"
+  },
+  "Qualification/Final/Cello.json": {
+    "bytes": 13809,
+    "sha256": "76a930c854c05b860ffb6a575f4c6f9616d1bfaaa1fc05455617b302da40ea01"
+  },
+  "Qualification/Final/Cello.qc.json": {
+    "bytes": 2444,
+    "sha256": "83149dbd3152973102ec86059845bd089475f8e17f014e542036feb454516159"
+  },
+  "Qualification/Final/Cello.wav": {
+    "bytes": 9216668,
+    "sha256": "e6a58b79be8e7c2f9a50eab37b813df58a3c548279e3a0ece1478ee1d249205b"
+  },
+  "Qualification/Final/Percussion.json": {
+    "bytes": 13173,
+    "sha256": "42c8062c9883600fe216924bbe96548657fac28e31c9333fd5e79284bd7f4ef2"
+  },
+  "Qualification/Final/Percussion.qc.json": {
+    "bytes": 2454,
+    "sha256": "e971d4a0f0f57171f48021a1e47b8dc7e05b41616f90ea6fc717a0568524e0bc"
+  },
+  "Qualification/Final/Percussion.wav": {
+    "bytes": 9216668,
+    "sha256": "54c06050564d7b46be4deda57e1f5978e6eac6632925c1f544035f08b3d89f28"
+  },
+  "Qualification/Final/Piano.json": {
+    "bytes": 13077,
+    "sha256": "3098c0031841e9c9c55f2f2a17ccc68095c48f779930968eb1f76f49c653f111"
+  },
+  "Qualification/Final/Piano.qc.json": {
+    "bytes": 7270,
+    "sha256": "2cd5d832721d1e317a7a8e102faf1a4ab791ac440d9fad2ea1f8d44ac1ec6f5a"
+  },
+  "Qualification/Final/Piano.wav": {
+    "bytes": 9216668,
+    "sha256": "9a795540a069a6a08a9279e70c933239725dde3f482b986d87421742c100ed19"
+  },
+  "Qualification/Final/Synth.json": {
+    "bytes": 13050,
+    "sha256": "a55a18ff4731a7bca2737c2717c79c6a2811a875ffb4b99e563874c6da3ce95a"
+  },
+  "Qualification/Final/Synth.qc.json": {
+    "bytes": 2443,
+    "sha256": "19c3a71ca077747269bfbe31a0ebf5df7644e0382455c230a0fcc0f6ac419354"
+  },
+  "Qualification/Final/Synth.wav": {
+    "bytes": 9216668,
+    "sha256": "bf02d9370cbf3fa21a4611df412c35639f663fa624c9e7c6ba9370205ad45bb5"
+  },
+  "Qualification/Final/Tabla.json": {
+    "bytes": 12617,
+    "sha256": "3c2dd34054243a7921f1129011501bd65ad3daf46f280007ff84958842c3b592"
+  },
+  "Qualification/Final/Tabla.qc.json": {
+    "bytes": 3231,
+    "sha256": "751006b6f6c7c043f3b7f555938d987e6c39bc665f451f7e2411b517b530c9c9"
+  },
+  "Qualification/Final/Tabla.wav": {
+    "bytes": 9216668,
+    "sha256": "f6d4afe14d88901a24a6dfa04117d77c8278000d2bddd5986947427c5d869e9b"
+  },
+  "Qualification/Final/TablaVocabulary.json": {
+    "bytes": 12707,
+    "sha256": "319498caef8765d0b11353a0f116dbf13ef0761b9f45dcbb683c1e21c7005dcc"
+  },
+  "Qualification/Final/TablaVocabulary.wav": {
+    "bytes": 9216668,
+    "sha256": "0d83ee25b4dec531b64a44d397dd70684a39e8063169386c3974331dafa5f570"
+  },
+  "Qualification/Final/Veena.json": {
+    "bytes": 13662,
+    "sha256": "faa17b1b9e20d1c9c0b5b0083e45f316dbea80cfd4eed096c94c56c87e71c559"
+  },
+  "Qualification/Final/Veena.qc.json": {
+    "bytes": 2434,
+    "sha256": "962360718f98de9541a68f078465d46b0a5d23223e7ed909c8e7f67bbff8685c"
+  },
+  "Qualification/Final/Veena.wav": {
+    "bytes": 9216668,
+    "sha256": "091e7df5940fcee47f7f9ca902c731a32a5a73c247e2d8de0a1659312075bb94"
+  },
+  "Qualification/Final/Violin.json": {
+    "bytes": 13272,
+    "sha256": "383f07d064fa2dd8aa35722faf63bf1315d9365ecb3783f263d1f6105624e029"
+  },
+  "Qualification/Final/Violin.qc.json": {
+    "bytes": 2422,
+    "sha256": "dbb0ed4043933fb9f43486db08acec15407509fec5a6bb6366a3c6ea38280c2b"
+  },
+  "Qualification/Final/Violin.wav": {
+    "bytes": 9216668,
+    "sha256": "16db1cd1338e3b7446cfa212f60ef3654c70e72cc009fd1395ed3404bfe312c5"
+  },
+  "EveningCourtyardFinal/comparison.json": {
+    "bytes": 3939,
+    "sha256": "1c5316a9e00fcf92b607fde0d43bde59c170dc65d5428db5ab258908af19640e"
+  },
+  "EveningCourtyardFinal/events.json": {
+    "bytes": 31930,
+    "sha256": "49479c1701380a93170b15dcb7669877f4ed3ae0e5bbb19537a3cef5a69febc7"
+  },
+  "EveningCourtyardFinal/files.json": {
+    "bytes": 3309,
+    "sha256": "f1fda24531f79e47bcd3c19d8f396ef08aff45ab0bfb1a745d2412eec18ccfa5"
+  },
+  "EveningCourtyardFinal/Original/Bass.wav": {
+    "bytes": 32256668,
+    "sha256": "5f975d90f2d432fa3041cc826dc2ee8f03c828f91bfbe68e4f8b74441e1fc42a"
+  },
+  "EveningCourtyardFinal/Original/Cello.wav": {
+    "bytes": 32256668,
+    "sha256": "5bb07708e51ede2a6ddc74eb5bd3b0fb249cf2648c714d7031dba6038a1511ad"
+  },
+  "EveningCourtyardFinal/Original/manifest.json": {
+    "bytes": 22349,
+    "sha256": "201c3bfd08fc04d4d7b630f693d530484f36c80a5122d9faa301f00c743383a6"
+  },
+  "EveningCourtyardFinal/Original/Percussion.wav": {
+    "bytes": 32256668,
+    "sha256": "125cef44bbca71adaf3abff1579ada1c0a795b108d3400f8da4d03800e8131e0"
+  },
+  "EveningCourtyardFinal/Original/Piano.wav": {
+    "bytes": 32256668,
+    "sha256": "40c03ab4d32f5c5a6314bb3f254547a017864de085eff70035c1e6d8e9f35810"
+  },
+  "EveningCourtyardFinal/Original/plans.json": {
+    "bytes": 76259,
+    "sha256": "2850596b46329a98f5258d7ba309ef0ec288b17446e4fdccda4f8104c17c085a"
+  },
+  "EveningCourtyardFinal/Original/projection.json": {
+    "bytes": 759,
+    "sha256": "e3f61e041a987283e67165f13331676602ec1eb03b01b68c9bff859a7c5dd0f7"
+  },
+  "EveningCourtyardFinal/Original/Reference.wav": {
+    "bytes": 32256668,
+    "sha256": "5914a448ab47467f1c35c4dae92b4f6e88cc7e5e2643d0fb609ab670a23f3ba5"
+  },
+  "EveningCourtyardFinal/Original/score.json": {
+    "bytes": 179108,
+    "sha256": "adc7e03549f2a0878dbf777a938027ca9efd175df468bb2d23971c69c4164933"
+  },
+  "EveningCourtyardFinal/Original/score.mid": {
+    "bytes": 38253,
+    "sha256": "b459bb0adee140e5c2ae8ad367cc67fe53db0704bc911e2d9e9f75a67647cdd9"
+  },
+  "EveningCourtyardFinal/Original/Synth.wav": {
+    "bytes": 32256668,
+    "sha256": "0974456aba817438e8701c2c98c17b778868d1bec15fa8de5802281683a5f4b7"
+  },
+  "EveningCourtyardFinal/Original/Tabla.wav": {
+    "bytes": 32256668,
+    "sha256": "d6e93ef75fd8e98186a881ee3ebfac4aa1c8b642e8e0c0d6f8863d30d6cc77d9"
+  },
+  "EveningCourtyardFinal/Original/Veena.wav": {
+    "bytes": 32256668,
+    "sha256": "a6aa06fe317cdc681492773a185f9fe198d30af38b9e00a0f304443f97ebff13"
+  },
+  "EveningCourtyardFinal/Original/Violin.wav": {
+    "bytes": 32256668,
+    "sha256": "3c00bfc9def16535f0f9e546a1009914ffcdcb2a1b413c9514b115f31ed19a44"
+  },
+  "EveningCourtyardFinal/Revised/Cello.wav": {
+    "bytes": 32256668,
+    "sha256": "436bbaad58a0d1d9e4d35d00441c70ce460524660825902a582a7348cd1b9d8d"
+  },
+  "EveningCourtyardFinal/Revised/manifest.json": {
+    "bytes": 22684,
+    "sha256": "fc5abb49ee3dd8327f63c3b07f030cb6f22b2395c70f283521e502a70cd733c8"
+  },
+  "EveningCourtyardFinal/Revised/plans.json": {
+    "bytes": 76259,
+    "sha256": "c25e7c224b4cfd837de88bcb3de5524c9f4fef9b328095c0877d36095eb9d8b1"
+  },
+  "EveningCourtyardFinal/Revised/projection.json": {
+    "bytes": 759,
+    "sha256": "e3f61e041a987283e67165f13331676602ec1eb03b01b68c9bff859a7c5dd0f7"
+  },
+  "EveningCourtyardFinal/Revised/Reference.wav": {
+    "bytes": 32256668,
+    "sha256": "8bfad9f30b81e1bdef3fcc44916d1e1a1ab975c3fbb42a7505e601b0ec2723ed"
+  },
+  "EveningCourtyardFinal/Revised/score.json": {
+    "bytes": 179108,
+    "sha256": "bd26006e47d310efc8a47a195c8d5994d348ecfb03ba6dd6cbdee82ffcaa1afe"
+  },
+  "EveningCourtyardFinal/Revised/score.mid": {
+    "bytes": 38253,
+    "sha256": "b459bb0adee140e5c2ae8ad367cc67fe53db0704bc911e2d9e9f75a67647cdd9"
+  },
+  "EveningCourtyardFinal/twin.json": {
+    "bytes": 1627,
+    "sha256": "a12c8513ac6a160fe94925e4c4515e82b1f826c8461e10b9d5a0880561e1124c"
+  }
+}

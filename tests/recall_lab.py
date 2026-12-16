@@ -92,7 +92,7 @@ def reference_check(p, r, rate, folder):
     return result
 
 
-def run():
+def run(name="R08"):
     rows = {}
     for rate in (44100, 48000):
         with TemporaryDirectory() as work:
@@ -103,7 +103,7 @@ def run():
                 assert rev == p.head
                 rows[rate] = reference_check(p, receipt(p), rate, Path(work))
     save(
-        "R08",
+        name,
         {
             "scope": "reviewed local stereo patches, 256-frame offline, no plugin instrument claim",
             "os": platform.platform(),

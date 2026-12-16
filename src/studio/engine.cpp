@@ -69,6 +69,7 @@ struct Point {
 struct Voice {
   int start, stop, midi, velocity, action, zone, root, cents;
   vector<Point> points;
+  double body1 = 0, body2 = 0;
   double phase = 0, position = 0, bayan = 0, low = 0, pressure = 0;
   uint32_t seed = 1;
   double control(int frame, int kind, double def) const {
@@ -119,34 +120,66 @@ struct Voice {
     } else if (model == 3) {
       // Loaded treble membrane. Distinct rim / open modes and left-hand bass
       // pressure.
+      // Action ids follow the locked stroke map in render.py.
       bool rim = action == 2 || action == 4;
-      double decay = rim ? 12 : 5;
+      bool center = action == 6;
+      bool closed = action == 7 || action == 8;
+      bool left = action == 2 || action == 3 || action == 9 || action == 10;
+      double energy = velocity / 127.;
+      double decay = closed   ? (action == 8 ? 54. : 36.)
+                     : rim    ? 12.
+                     : center ? 3.6
+                              : 5.;
       seed = 1664525u * seed + 1013904223u;
       double noise = int32_t(seed) / 2147483648.;
-      double attack = noise * .44 * exp(-210 * t);
-      double treble =
-          ((rim ? .22 : .62) * sin(phase) + .55 * sin(phase * 2.008) +
-           (rim ? .46 : .17) * sin(phase * 3.019) +
-           .15 * sin(phase * 4.13) * exp(-20 * t)) *
-          exp(-decay * t);
-      pressure = (action == 3 ? .24 : .10) * (1 - exp(-15 * t)) * exp(-3 * t);
+      double attack = noise * (.14 + .44 * energy) *
+                      (closed || action == 10 ? 1.4 : 1.) * exp(-190 * t);
+      double treble = action >= 9
+                          ? 0
+                          : ((center ? .91
+                              : rim  ? .22
+                                     : .62) *
+                                 sin(phase) +
+                             (center ? .23 : .55) * sin(phase * 2.008) +
+                             (rim ? .46 : .17) * (.5 + energy) *
+                                 sin(phase * 3.019) * exp(-3 * t) +
+                             .21 * energy * sin(phase * 4.13) * exp(-20 * t)) *
+                                exp(-decay * t);
+      pressure = (action == 3 ? .24 : .10) * (1 - exp(-15 * t)) * exp(-3 * t) +
+                 control(at, 2, 0) * .003;
       bayan += tau * freq * .36 * (1 + pressure + .22 * exp(-50 * t)) / rate;
-      double bass = action <= 3
-                        ? (sin(bayan) + .34 * sin(2.12 * bayan)) * exp(-5.5 * t)
-                        : 0;
-      y = attack + treble + .9 * bass;
+      double bass = left ? (sin(bayan) + .34 * sin(2.12 * bayan)) *
+                               exp(-(action == 10 ? 46. : 3.4) * t)
+                         : 0;
+      // Faster attenuation of the strike than of the hand-loaded bass modes.
+      double rasp = noise * .018 * energy * exp(-42 * t);
+      y = attack + rasp + treble + .9 * bass;
     } else if (model == 4) {
       // Plucked modes, dispersive decay and asymmetric bridge contact. Drone
       // coupling.
+      // The pluck excites a triangular displacement. Strong strokes excite
+      // more high modes. Stiffness splits the upper partials from exact
+      // multiples.
+      double energy = velocity / 127.;
       double stringMotion = 0;
-      for (int h = 1; h <= 12 && h * freq < rate * .46; h++)
-        stringMotion += sin(.64 * h) *
-                        sin(phase * h * sqrt(1 + .000035 * h * h)) *
-                        exp(-(.99 + .087 * h * h) * t) / h;
-      double bridge = max(0., stringMotion - .18);
+      for (int h = 1; h <= 16 && h * freq < rate * .44; h++) {
+        double drive = sin(.64 * h) / h;
+        double decay = 1.0 + (.078 - .052 * energy) * h * h;
+        stringMotion += drive * sin(phase * h * sqrt(1 + .000035 * h * h)) *
+                        exp(-decay * t);
+      }
+      double contact = max(0., stringMotion - .22 + .13 * energy);
+      double bridge =
+          stringMotion + color * (.25 + .65 * energy) * contact * contact;
+      // Damped soundboard response, provisional body frequency and loss.
+      double pole = exp(-65. / rate), angle = tau * 315. / rate;
+      double next = 2 * pole * cos(angle) * body1 - pole * pole * body2 +
+                    (1 - pole) * sin(angle) * bridge;
+      body2 = body1;
+      body1 = next;
       double sympathetic = tau * tuning * exp2((drone - 69) / 12.) * t;
-      y = stringMotion + color * .41 * bridge * bridge +
-          .11 * sin(sympathetic) * (1 - exp(-17 * t)) * exp(-2.4 * t);
+      y = bridge + .52 * next +
+          .09 * sin(sympathetic) * (1 - exp(-17 * t)) * exp(-2.4 * t);
     } else
       throw runtime_error("unknown model");
     float v = float(y * gain * env);

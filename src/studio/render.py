@@ -31,10 +31,21 @@ PROFILES = {
         ["normal", "tenuto", "staccato", "accent"],
         ["cc11", "cc1", "bend"],
     ),
-    "Tabla": (3, 48, 72, 0.053, -0.27, ["stroke"], ["cc11"]),
+    "Tabla": (3, 48, 72, 0.053, -0.27, ["stroke"], ["cc11", "cc1"]),
     "Veena": (4, 43, 83, 0.047, 0.34, ["normal", "gamaka", "meend"], ["cc11", "bend"]),
 }
-ACTIONS = {"accent": 1, "Dha": 2, "Dhin": 3, "Na": 4, "Tin": 5}
+ACTIONS = {
+    "accent": 1,
+    "Dha": 2,
+    "Dhin": 3,
+    "Na": 4,
+    "Tin": 5,
+    "Tun": 6,
+    "Ta": 7,
+    "Te": 8,
+    "Ge": 9,
+    "Ke": 10,
+}
 CONTROLS = {"bend": 0, "cc11": 1, "cc1": 2}
 
 
@@ -60,7 +71,7 @@ def profile(instrument, bright=False):
             "trigger": {
                 "accent": "forte + attack",
                 "staccato": "short gate",
-                "stroke": "Dha/Dhin/Na/Tin",
+                "stroke": "Dha/Dhin/Na/Tin/Tun/Ta/Te/Ge/Ke",
                 "gamaka": "bridge bend",
                 "meend": "bridge bend",
             }.get(k, "sustain" if k == "tenuto" else instrument),
@@ -76,7 +87,7 @@ def profile(instrument, bright=False):
         id=instrument + (".bright" if bright else ".main"),
         dependencies=deps,
         preset=fingerprint(settings),
-        state=fingerprint([settings, deps]),
+        state=fingerprint([settings, deps, BANK["zones"].get(instrument, [])]),
         bank=-1 if model else 0,
         program=-1 if model else 0,
         low=lo,
@@ -86,7 +97,7 @@ def profile(instrument, bright=False):
         layers=[{"low": 1, "high": 127, "sequence": "fixed"}],
         cc={
             k: {
-                "cc1": "cutoff",
+                "cc1": "bayan pressure" if model == 3 else "cutoff",
                 "cc11": "expression",
                 "cc64": "sustain",
                 "bend": "pitch",
@@ -165,7 +176,10 @@ def compile_part(score, part, rate, patch, backend):
         midi = note["sounding"]
         match = note["bol"] if model == 3 else note["technique"]
         ensure(
-            (model == 3 and match in ("Dha", "Dhin", "Tin", "Na"))
+            (
+                model == 3
+                and match in ("Dha", "Dhin", "Tin", "Na", "Tun", "Ta", "Te", "Ge", "Ke")
+            )
             or (model != 3 and not note["bol"]),
             "invalid stroke",
         )
@@ -202,7 +216,8 @@ def compile_part(score, part, rate, patch, backend):
                     action,
                     index,
                     root,
-                    note["cents"],
+                    note["cents"]
+                    + (zones[index].get("correctionCents", 0) if zones else 0),
                 ],
                 "points": pts,
             }

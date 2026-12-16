@@ -53,7 +53,8 @@
         "root": 36,
         "accent": false,
         "source": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
-        "sha256": "706d82ca773408bb6cd6f22466d5d017c1d36a9055f3a6b6af864407b26c5a0d"
+        "sha256": "706d82ca773408bb6cd6f22466d5d017c1d36a9055f3a6b6af864407b26c5a0d",
+        "correctionCents": 30
       },
       {
         "root": 40,
@@ -79,7 +80,8 @@
         "root": 64,
         "accent": false,
         "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav",
-        "sha256": "57c5aec0678a5d582d87ab33cd2f8954fea26ffd04c932eb6753d6a78e08736b"
+        "sha256": "57c5aec0678a5d582d87ab33cd2f8954fea26ffd04c932eb6753d6a78e08736b",
+        "correctionCents": -6
       }
     ]
   }

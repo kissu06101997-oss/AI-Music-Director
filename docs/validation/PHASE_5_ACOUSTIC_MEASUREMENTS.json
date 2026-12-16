@@ -1,0 +1,922 @@
+{
+  "analysis": "central 500 ms target-band peak, tuning screening only. 1 ms RMS. Negative end means natural decay before gate. Energy floor -200 dB.",
+  "numpy": "2.4.2",
+  "instruments": {
+    "Bass": {
+      "Before": {
+        "peakDB": -23.0501,
+        "levelsDB": [
+          -47.6354,
+          -42.4841,
+          -39.2725
+        ],
+        "dynamicDB": 8.362899999999996,
+        "attack": {
+          "first10PercentMs": 5,
+          "peakMs": 74,
+          "earlyVsLateDB": 11.5565,
+          "dominantHz": 64.09,
+          "centroidHz": 413.07,
+          "above2kEnergyPct": 0.001
+        },
+        "decayDB": 12.339799999999997,
+        "lastAboveMinus80MsRelativeOff": 104,
+        "pitch": {
+          "dominantHz": 130.74,
+          "centroidHz": 576.54,
+          "above2kEnergyPct": 0.0009,
+          "targetHz": 65.406,
+          "candidateHz": 63.959,
+          "cents": -38.73,
+          "relativePartialDB": [
+            -1.1909,
+            0.0,
+            -10.6068,
+            -12.4262,
+            -35.569,
+            -47.4145
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -60.5453,
+        "overlapDB": -39.15,
+        "transitionDB": -36.1715,
+        "bendPeakHz": [
+          64.45,
+          62.99,
+          63.35,
+          130.37,
+          64.45
+        ],
+        "pcm": "5f3990fc40257643591514dbaaed6597ccf0b9044453ad4cd7fbfc1fd3e120f0"
+      },
+      "After": {
+        "peakDB": -23.0504,
+        "levelsDB": [
+          -47.7104,
+          -42.5591,
+          -39.3475
+        ],
+        "dynamicDB": 8.362900000000003,
+        "attack": {
+          "first10PercentMs": 5,
+          "peakMs": 72,
+          "earlyVsLateDB": 12.1308,
+          "dominantHz": 65.55,
+          "centroidHz": 418.87,
+          "above2kEnergyPct": 0.001
+        },
+        "decayDB": 12.704299999999996,
+        "lastAboveMinus80MsRelativeOff": 91,
+        "pitch": {
+          "dominantHz": 132.93,
+          "centroidHz": 579.78,
+          "above2kEnergyPct": 0.0009,
+          "targetHz": 65.406,
+          "candidateHz": 65.131,
+          "cents": -7.3,
+          "relativePartialDB": [
+            -0.9689,
+            0.0,
+            -10.9185,
+            -11.5937,
+            -31.9122,
+            -47.3439
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -60.8049,
+        "overlapDB": -39.1618,
+        "transitionDB": -36.1674,
+        "bendPeakHz": [
+          65.55,
+          64.09,
+          64.45,
+          132.2,
+          64.82
+        ],
+        "pcm": "4a9f157f459d2570aa110a09a4e0c370e0681b170a2822cb2644b80b8e9a9da9"
+      },
+      "expressionOff": "2885092a3305b4892842a846b8d435947f5128a1fa5607167be26c42cf090540",
+      "changed": true
+    },
+    "Cello": {
+      "Before": {
+        "peakDB": -17.9093,
+        "levelsDB": [
+          -38.464,
+          -33.3127,
+          -30.1011
+        ],
+        "dynamicDB": 8.3629,
+        "attack": {
+          "first10PercentMs": 35,
+          "peakMs": 319,
+          "earlyVsLateDB": -14.910699999999999,
+          "dominantHz": 294.8,
+          "centroidHz": 979.32,
+          "above2kEnergyPct": 0.2627
+        },
+        "decayDB": -6.056699999999999,
+        "lastAboveMinus80MsRelativeOff": 317,
+        "pitch": {
+          "dominantHz": 147.58,
+          "centroidHz": 940.73,
+          "above2kEnergyPct": 0.1439,
+          "targetHz": 146.832,
+          "candidateHz": 147.737,
+          "cents": 10.63,
+          "relativePartialDB": [
+            0.0,
+            -2.5278,
+            -16.4284,
+            -13.3239,
+            -13.841,
+            -29.8463
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -30.7372,
+        "overlapDB": -33.8511,
+        "transitionDB": -43.4162,
+        "bendPeakHz": [
+          145.02,
+          294.43,
+          294.43,
+          294.07,
+          146.48
+        ],
+        "pcm": "abd83eca34c7a6f1522266ff51451540172aaff26e70625cba15425b72b20a66"
+      },
+      "After": {
+        "peakDB": -17.9093,
+        "levelsDB": [
+          -38.464,
+          -33.3127,
+          -30.1011
+        ],
+        "dynamicDB": 8.3629,
+        "attack": {
+          "first10PercentMs": 35,
+          "peakMs": 319,
+          "earlyVsLateDB": -14.910699999999999,
+          "dominantHz": 294.8,
+          "centroidHz": 979.32,
+          "above2kEnergyPct": 0.2627
+        },
+        "decayDB": -6.056699999999999,
+        "lastAboveMinus80MsRelativeOff": 317,
+        "pitch": {
+          "dominantHz": 147.58,
+          "centroidHz": 940.73,
+          "above2kEnergyPct": 0.1439,
+          "targetHz": 146.832,
+          "candidateHz": 147.737,
+          "cents": 10.63,
+          "relativePartialDB": [
+            0.0,
+            -2.5278,
+            -16.4284,
+            -13.3239,
+            -13.841,
+            -29.8463
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -30.7372,
+        "overlapDB": -33.8511,
+        "transitionDB": -43.4162,
+        "bendPeakHz": [
+          145.02,
+          294.43,
+          294.43,
+          294.07,
+          146.48
+        ],
+        "pcm": "abd83eca34c7a6f1522266ff51451540172aaff26e70625cba15425b72b20a66"
+      },
+      "expressionOff": "8c6b4474adde625a1d71caffa0d1ebec10be2fca7ca81d675cb6533a33d0e0b2",
+      "changed": false
+    },
+    "Percussion": {
+      "Before": {
+        "peakDB": -26.3546,
+        "levelsDB": [
+          -52.9294,
+          -47.7782,
+          -44.5666
+        ],
+        "dynamicDB": 8.3628,
+        "attack": {
+          "first10PercentMs": 5,
+          "peakMs": 10,
+          "earlyVsLateDB": 13.569600000000001,
+          "dominantHz": 524.41,
+          "centroidHz": 1024.27,
+          "above2kEnergyPct": 1.2938
+        },
+        "decayDB": 20.99949999999999,
+        "lastAboveMinus80MsRelativeOff": -35,
+        "pitch": {
+          "dominantHz": 524.78,
+          "centroidHz": 542.72,
+          "above2kEnergyPct": 0.0002,
+          "targetHz": 523.251,
+          "candidateHz": 524.616,
+          "cents": 4.51,
+          "relativePartialDB": [
+            0.0,
+            -66.2305,
+            -71.985,
+            -66.8113,
+            -98.4065,
+            -102.6314
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -190.858,
+        "overlapDB": -41.2097,
+        "transitionDB": -40.2758,
+        "bendPeakHz": [
+          524.05,
+          524.41,
+          524.78,
+          524.78,
+          524.78
+        ],
+        "pcm": "f6a9ddb3ad04df83f39d39eee55924938cf489c4cea672d87b36c8e4cc1bac44"
+      },
+      "After": {
+        "peakDB": -26.3546,
+        "levelsDB": [
+          -52.9294,
+          -47.7782,
+          -44.5666
+        ],
+        "dynamicDB": 8.3628,
+        "attack": {
+          "first10PercentMs": 5,
+          "peakMs": 10,
+          "earlyVsLateDB": 13.569600000000001,
+          "dominantHz": 524.41,
+          "centroidHz": 1024.27,
+          "above2kEnergyPct": 1.2938
+        },
+        "decayDB": 20.99949999999999,
+        "lastAboveMinus80MsRelativeOff": -35,
+        "pitch": {
+          "dominantHz": 524.78,
+          "centroidHz": 542.72,
+          "above2kEnergyPct": 0.0002,
+          "targetHz": 523.251,
+          "candidateHz": 524.616,
+          "cents": 4.51,
+          "relativePartialDB": [
+            0.0,
+            -66.2305,
+            -71.985,
+            -66.8113,
+            -98.4065,
+            -102.6314
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -190.858,
+        "overlapDB": -41.2097,
+        "transitionDB": -40.2758,
+        "bendPeakHz": [
+          524.05,
+          524.41,
+          524.78,
+          524.78,
+          524.78
+        ],
+        "pcm": "f6a9ddb3ad04df83f39d39eee55924938cf489c4cea672d87b36c8e4cc1bac44"
+      },
+      "expressionOff": "df7fa3563266e486db56450524abcd85873a583a3444e2d992bd58b82c686694",
+      "changed": false
+    },
+    "Piano": {
+      "Before": {
+        "peakDB": -17.521,
+        "levelsDB": [
+          -51.4196,
+          -41.1198,
+          -34.7199
+        ],
+        "dynamicDB": 16.6997,
+        "attack": {
+          "first10PercentMs": 3,
+          "peakMs": 34,
+          "earlyVsLateDB": 19.933899999999998,
+          "dominantHz": 439.45,
+          "centroidHz": 1257.15,
+          "above2kEnergyPct": 0.4679
+        },
+        "decayDB": 18.479599999999998,
+        "lastAboveMinus80MsRelativeOff": 89,
+        "pitch": {
+          "dominantHz": 439.09,
+          "centroidHz": 3762.75,
+          "above2kEnergyPct": 3.4589,
+          "targetHz": 440.0,
+          "candidateHz": 439.136,
+          "cents": -3.4,
+          "relativePartialDB": [
+            0.0,
+            -2.512,
+            -5.7732,
+            -32.7047,
+            -55.4318,
+            -54.8573
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -120.1185,
+        "overlapDB": -37.7559,
+        "transitionDB": -32.0856,
+        "bendPeakHz": [
+          439.45,
+          880.0,
+          879.64,
+          438.72,
+          879.64
+        ],
+        "pcm": "0e42c8e1aa9916df0a72699310b6264fe5e0bf0a6f166bf21a74c3b9954dea87"
+      },
+      "After": {
+        "peakDB": -17.521,
+        "levelsDB": [
+          -51.4196,
+          -41.1198,
+          -34.7199
+        ],
+        "dynamicDB": 16.6997,
+        "attack": {
+          "first10PercentMs": 3,
+          "peakMs": 34,
+          "earlyVsLateDB": 19.933899999999998,
+          "dominantHz": 439.45,
+          "centroidHz": 1257.15,
+          "above2kEnergyPct": 0.4679
+        },
+        "decayDB": 18.479599999999998,
+        "lastAboveMinus80MsRelativeOff": 89,
+        "pitch": {
+          "dominantHz": 439.09,
+          "centroidHz": 3762.75,
+          "above2kEnergyPct": 3.4589,
+          "targetHz": 440.0,
+          "candidateHz": 439.136,
+          "cents": -3.4,
+          "relativePartialDB": [
+            0.0,
+            -2.512,
+            -5.7732,
+            -32.7047,
+            -55.4318,
+            -54.8573
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -120.1185,
+        "overlapDB": -37.7559,
+        "transitionDB": -32.0856,
+        "bendPeakHz": [
+          439.45,
+          880.0,
+          879.64,
+          438.72,
+          879.64
+        ],
+        "pcm": "0e42c8e1aa9916df0a72699310b6264fe5e0bf0a6f166bf21a74c3b9954dea87"
+      },
+      "expressionOff": "0c662a70a2e87503e5b722d569847c0c10a68f095095f35932c17081f175bb68",
+      "changed": false
+    },
+    "Synth": {
+      "Before": {
+        "peakDB": -20.5844,
+        "levelsDB": [
+          -36.9921,
+          -31.8385,
+          -28.6263
+        ],
+        "dynamicDB": 8.3658,
+        "attack": {
+          "first10PercentMs": 1,
+          "peakMs": 36,
+          "earlyVsLateDB": 1.4788999999999994,
+          "dominantHz": 439.82,
+          "centroidHz": 695.01,
+          "above2kEnergyPct": 0.0
+        },
+        "decayDB": 0.1964999999999968,
+        "lastAboveMinus80MsRelativeOff": 499,
+        "pitch": {
+          "dominantHz": 439.82,
+          "centroidHz": 694.91,
+          "above2kEnergyPct": 0.0,
+          "targetHz": 440.0,
+          "candidateHz": 440.0,
+          "cents": 0.0,
+          "relativePartialDB": [
+            0.0,
+            -9.6835,
+            -16.0139,
+            -20.8816,
+            -167.1217,
+            -177.9148
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -36.9704,
+        "overlapDB": -29.2559,
+        "transitionDB": -30.4793,
+        "bendPeakHz": [
+          439.82,
+          439.82,
+          439.82,
+          439.82,
+          439.82
+        ],
+        "pcm": "4f50577ab487ec97203fd381229c87f9732d3d525ad4558d54c4b6feed0018cd"
+      },
+      "After": {
+        "peakDB": -20.5844,
+        "levelsDB": [
+          -36.9921,
+          -31.8385,
+          -28.6263
+        ],
+        "dynamicDB": 8.3658,
+        "attack": {
+          "first10PercentMs": 1,
+          "peakMs": 36,
+          "earlyVsLateDB": 1.4788999999999994,
+          "dominantHz": 439.82,
+          "centroidHz": 695.01,
+          "above2kEnergyPct": 0.0
+        },
+        "decayDB": 0.1964999999999968,
+        "lastAboveMinus80MsRelativeOff": 499,
+        "pitch": {
+          "dominantHz": 439.82,
+          "centroidHz": 694.91,
+          "above2kEnergyPct": 0.0,
+          "targetHz": 440.0,
+          "candidateHz": 440.0,
+          "cents": 0.0,
+          "relativePartialDB": [
+            0.0,
+            -9.6835,
+            -16.0139,
+            -20.8816,
+            -167.1217,
+            -177.9148
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -36.9704,
+        "overlapDB": -29.2559,
+        "transitionDB": -30.4793,
+        "bendPeakHz": [
+          439.82,
+          439.82,
+          439.82,
+          439.82,
+          439.82
+        ],
+        "pcm": "4f50577ab487ec97203fd381229c87f9732d3d525ad4558d54c4b6feed0018cd"
+      },
+      "expressionOff": "6ea267617d54bdc25917db102a46a280211733b2a9a04f641a71077b5f8110e2",
+      "changed": false
+    },
+    "Tabla": {
+      "Before": {
+        "peakDB": -16.0819,
+        "levelsDB": [
+          -46.2952,
+          -41.1397,
+          -37.9308
+        ],
+        "dynamicDB": 8.364400000000003,
+        "attack": {
+          "first10PercentMs": 0,
+          "peakMs": 0,
+          "earlyVsLateDB": 17.4289,
+          "dominantHz": 220.09,
+          "centroidHz": 436.55,
+          "above2kEnergyPct": 0.0
+        },
+        "decayDB": 32.5508,
+        "lastAboveMinus80MsRelativeOff": -238,
+        "pitch": {
+          "dominantHz": 220.09,
+          "centroidHz": 367.39,
+          "above2kEnergyPct": 0.0,
+          "targetHz": 220.0,
+          "candidateHz": 220.0,
+          "cents": -0.0,
+          "relativePartialDB": [
+            0.0,
+            -1.0451,
+            -11.3033,
+            -136.7331,
+            -152.1447,
+            -160.3085
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -45.5756,
+        "overlapDB": -35.7518,
+        "transitionDB": -32.5745,
+        "bendPeakHz": [
+          441.65,
+          441.65,
+          441.65,
+          441.65,
+          441.65
+        ],
+        "pcm": "a4cf0ccf7f3f809a6604e9dd007ca06d4aa638d1e7672d59f25d43884fb8adf9"
+      },
+      "After": {
+        "peakDB": -15.6448,
+        "levelsDB": [
+          -46.4271,
+          -41.1903,
+          -37.8756
+        ],
+        "dynamicDB": 8.551500000000004,
+        "attack": {
+          "first10PercentMs": 0,
+          "peakMs": 0,
+          "earlyVsLateDB": 17.5788,
+          "dominantHz": 220.09,
+          "centroidHz": 489.03,
+          "above2kEnergyPct": 0.0
+        },
+        "decayDB": 32.5727,
+        "lastAboveMinus80MsRelativeOff": -247,
+        "pitch": {
+          "dominantHz": 220.09,
+          "centroidHz": 331.45,
+          "above2kEnergyPct": 0.0,
+          "targetHz": 220.0,
+          "candidateHz": 220.0,
+          "cents": -0.0,
+          "relativePartialDB": [
+            0.0,
+            -1.0451,
+            -28.6879,
+            -143.1155,
+            -154.7144,
+            -161.6207
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -45.5765,
+        "overlapDB": -35.8385,
+        "transitionDB": -31.6502,
+        "bendPeakHz": [
+          441.65,
+          441.65,
+          441.65,
+          441.65,
+          441.65
+        ],
+        "pcm": "ddb7de350ddb4c3f39ef8c0db63a0e4fd0f9f3556053c0c7edd2d3ad2ff3965e"
+      },
+      "expressionOff": "f06ccba7db7dbf4bda1de2319e2b40d6e0c26fbf2833d72b9eea6ac545804ca7",
+      "changed": true
+    },
+    "Veena": {
+      "Before": {
+        "peakDB": -14.1631,
+        "levelsDB": [
+          -40.8378,
+          -35.6865,
+          -32.4749
+        ],
+        "dynamicDB": 8.362900000000003,
+        "attack": {
+          "first10PercentMs": 0,
+          "peakMs": 0,
+          "earlyVsLateDB": 5.541700000000002,
+          "dominantHz": 220.09,
+          "centroidHz": 593.67,
+          "above2kEnergyPct": 0.0253
+        },
+        "decayDB": 8.314299999999996,
+        "lastAboveMinus80MsRelativeOff": 217,
+        "pitch": {
+          "dominantHz": 220.09,
+          "centroidHz": 403.66,
+          "above2kEnergyPct": 0.0001,
+          "targetHz": 220.0,
+          "candidateHz": 219.996,
+          "cents": -0.03,
+          "relativePartialDB": [
+            0.0,
+            -3.5313,
+            -10.0139,
+            -21.6963,
+            -40.9663,
+            -35.7486
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -34.1509,
+        "overlapDB": -31.5861,
+        "transitionDB": -30.4606,
+        "bendPeakHz": [
+          223.02,
+          235.47,
+          216.43,
+          222.66,
+          229.25
+        ],
+        "pcm": "eed2d3a40c78d16076d042ef6ddc6c88fc9881063bfbcfb0b7ba31f2a2be2c4f"
+      },
+      "After": {
+        "peakDB": -10.8906,
+        "levelsDB": [
+          -40.4146,
+          -34.6887,
+          -30.8023
+        ],
+        "dynamicDB": 9.612300000000001,
+        "attack": {
+          "first10PercentMs": 0,
+          "peakMs": 0,
+          "earlyVsLateDB": 5.754400000000004,
+          "dominantHz": 220.09,
+          "centroidHz": 716.68,
+          "above2kEnergyPct": 0.1293
+        },
+        "decayDB": 8.235800000000005,
+        "lastAboveMinus80MsRelativeOff": 226,
+        "pitch": {
+          "dominantHz": 220.09,
+          "centroidHz": 474.89,
+          "above2kEnergyPct": 0.001,
+          "targetHz": 220.0,
+          "candidateHz": 219.989,
+          "cents": -0.09,
+          "relativePartialDB": [
+            0.0,
+            -3.0863,
+            -8.1726,
+            -18.3653,
+            -33.6547,
+            -26.9044
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -33.1812,
+        "overlapDB": -31.1966,
+        "transitionDB": -29.2648,
+        "bendPeakHz": [
+          223.02,
+          235.47,
+          216.43,
+          222.66,
+          229.25
+        ],
+        "pcm": "3db2f5b0be3490e8ca1e0e565f8380f6bd69487de8b0bec7d7d6095c60018b8a"
+      },
+      "expressionOff": "28f8a6a27e741badf12167ff29ff37cd2891d02373e8caed9c4262450f3a3f24",
+      "changed": true
+    },
+    "Violin": {
+      "Before": {
+        "peakDB": -19.268,
+        "levelsDB": [
+          -40.3301,
+          -35.1788,
+          -31.9672
+        ],
+        "dynamicDB": 8.362900000000003,
+        "attack": {
+          "first10PercentMs": 14,
+          "peakMs": 481,
+          "earlyVsLateDB": -14.264500000000005,
+          "dominantHz": 330.32,
+          "centroidHz": 2222.82,
+          "above2kEnergyPct": 5.8484
+        },
+        "decayDB": -3.3182000000000045,
+        "lastAboveMinus80MsRelativeOff": 329,
+        "pitch": {
+          "dominantHz": 330.69,
+          "centroidHz": 2264.89,
+          "above2kEnergyPct": 9.2047,
+          "targetHz": 329.628,
+          "candidateHz": 330.683,
+          "cents": 5.54,
+          "relativePartialDB": [
+            0.0,
+            -7.6753,
+            -8.586,
+            -22.9335,
+            -19.9984,
+            -23.0081
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -127.8605,
+        "overlapDB": -33.0771,
+        "transitionDB": -40.6256,
+        "bendPeakHz": [
+          329.59,
+          329.96,
+          330.32,
+          329.96,
+          331.05
+        ],
+        "pcm": "a93ec92117872f1c2b3f0e47c334ff892ab7b8137963325df631a3e123c2a74c"
+      },
+      "After": {
+        "peakDB": -17.7722,
+        "levelsDB": [
+          -40.3437,
+          -35.1925,
+          -31.9809
+        ],
+        "dynamicDB": 8.3628,
+        "attack": {
+          "first10PercentMs": 17,
+          "peakMs": 479,
+          "earlyVsLateDB": -14.2667,
+          "dominantHz": 329.22,
+          "centroidHz": 2215.88,
+          "above2kEnergyPct": 5.8414
+        },
+        "decayDB": -3.2685999999999993,
+        "lastAboveMinus80MsRelativeOff": 323,
+        "pitch": {
+          "dominantHz": 329.59,
+          "centroidHz": 2259.01,
+          "above2kEnergyPct": 9.3261,
+          "targetHz": 329.628,
+          "candidateHz": 329.538,
+          "cents": -0.47,
+          "relativePartialDB": [
+            0.0,
+            -7.6421,
+            -8.5645,
+            -22.9755,
+            -20.053,
+            -22.965
+          ]
+        },
+        "tailDB": -200.0,
+        "techniqueDeltaDB": -127.3597,
+        "overlapDB": -33.038,
+        "transitionDB": -40.636,
+        "bendPeakHz": [
+          328.49,
+          328.86,
+          329.22,
+          328.86,
+          329.96
+        ],
+        "pcm": "138549ad7c50d8e2987bb63743397d3e24d436cca4080625a05ac7053fb84a09"
+      },
+      "expressionOff": "42426ba9ece576f4cf29b1b3bf5bedf81bed9085cba5c0ab93edbad2657eb942",
+      "changed": true
+    }
+  },
+  "comparison": {
+    "Tabla": {
+      "file": "19b0a0f7d5affcc1b52a8700a9c042169524c9b978f9f8f6dde5f306af19ceb9",
+      "referenceStart": 0,
+      "reference": {
+        "first10PercentMs": 0,
+        "peakMs": 30,
+        "earlyVsLateDB": 12.4864,
+        "dominantHz": 91.92,
+        "centroidHz": 1233.42,
+        "above2kEnergyPct": 0.0223
+      },
+      "Before": {
+        "first10PercentMs": 0,
+        "peakMs": 8,
+        "earlyVsLateDB": 20.683899999999998,
+        "dominantHz": 83.13,
+        "centroidHz": 267.49,
+        "above2kEnergyPct": 0.0
+      },
+      "After": {
+        "first10PercentMs": 0,
+        "peakMs": 8,
+        "earlyVsLateDB": 13.2726,
+        "dominantHz": 83.13,
+        "centroidHz": 271.73,
+        "above2kEnergyPct": 0.0
+      }
+    },
+    "Veena": {
+      "file": "b8f3c5045a3ff1afbde18f9e054058c5fd1b1a119d4053d1d1d02c08d7a5eb06",
+      "referenceStart": 10522080,
+      "reference": {
+        "first10PercentMs": 0,
+        "peakMs": 35,
+        "earlyVsLateDB": 4.612000000000002,
+        "dominantHz": 338.01,
+        "centroidHz": 1629.83,
+        "above2kEnergyPct": 1.2627
+      },
+      "Before": {
+        "first10PercentMs": 0,
+        "peakMs": 0,
+        "earlyVsLateDB": 5.585300000000004,
+        "dominantHz": 232.54,
+        "centroidHz": 793.28,
+        "above2kEnergyPct": 0.0412
+      },
+      "After": {
+        "first10PercentMs": 0,
+        "peakMs": 0,
+        "earlyVsLateDB": 5.819100000000002,
+        "dominantHz": 232.54,
+        "centroidHz": 972.94,
+        "above2kEnergyPct": 0.1726
+      }
+    }
+  },
+  "bolWindows": {
+    "Dha": {
+      "first10PercentMs": 0,
+      "peakMs": 8,
+      "earlyVsLateDB": 5.828099999999996,
+      "dominantHz": 83.86,
+      "centroidHz": 432.84,
+      "above2kEnergyPct": 0.0001
+    },
+    "Dhin": {
+      "first10PercentMs": 0,
+      "peakMs": 8,
+      "earlyVsLateDB": 6.118099999999998,
+      "dominantHz": 90.09,
+      "centroidHz": 347.03,
+      "above2kEnergyPct": 0.0
+    },
+    "Na": {
+      "first10PercentMs": 0,
+      "peakMs": 9,
+      "earlyVsLateDB": 16.228900000000003,
+      "dominantHz": 441.65,
+      "centroidHz": 722.96,
+      "above2kEnergyPct": 0.0004
+    },
+    "Tin": {
+      "first10PercentMs": 0,
+      "peakMs": 8,
+      "earlyVsLateDB": 6.692,
+      "dominantHz": 220.09,
+      "centroidHz": 625.56,
+      "above2kEnergyPct": 0.0001
+    },
+    "Tun": {
+      "first10PercentMs": 0,
+      "peakMs": 17,
+      "earlyVsLateDB": 5.331299999999999,
+      "dominantHz": 220.09,
+      "centroidHz": 599.95,
+      "above2kEnergyPct": 0.0001
+    },
+    "Ta": {
+      "first10PercentMs": 0,
+      "peakMs": 0,
+      "earlyVsLateDB": 19.915399999999998,
+      "dominantHz": 220.09,
+      "centroidHz": 1279.68,
+      "above2kEnergyPct": 0.001
+    },
+    "Te": {
+      "first10PercentMs": 0,
+      "peakMs": 0,
+      "earlyVsLateDB": 39.221799999999995,
+      "dominantHz": 220.09,
+      "centroidHz": 3874.12,
+      "above2kEnergyPct": 0.059
+    },
+    "Ge": {
+      "first10PercentMs": 0,
+      "peakMs": 8,
+      "earlyVsLateDB": 4.337799999999998,
+      "dominantHz": 98.14,
+      "centroidHz": 298.22,
+      "above2kEnergyPct": 0.0
+    },
+    "Ke": {
+      "first10PercentMs": 0,
+      "peakMs": 1,
+      "earlyVsLateDB": 19.1762,
+      "dominantHz": 101.81,
+      "centroidHz": 1817.99,
+      "above2kEnergyPct": 0.0048
+    }
+  }
+}
