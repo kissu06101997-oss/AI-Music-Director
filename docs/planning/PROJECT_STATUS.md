@@ -26,7 +26,7 @@ Owner authorized 5A–H only. Baseline main b501d6617a7657df5f42e76a3c784476aa36
 - [x] 5C Supervised piano. Windows offline, pedal A/B and three repeat prints per rate. See R08_PIANO.json.
 - [x] 5D Native dry path. Both rates and compensated impulses tested. Publication, host and lab gates follow.
 - [ ] 5E Host laboratory. Windows VST3 processor fixture passed both rates and worker faults. Hosted matrix and instrument extensions pending.
-- [ ] 5F Device tests
+- [ ] 5F Device tests. Built miniaudio 0.11.23. WASAPI listed speakers and two microphones, no dedicated digital return. No capture started. Next run the armed loopback with a calibrated digital pair. Continue 5G.
 - [ ] 5G Ensemble and revision
 - [ ] 5H Evidence and review
 
