@@ -99,7 +99,7 @@ class Queue:
         else:
             self._record(j, "failed")
 
-    def claim(self):
+    def claim(self, reserved=None):
         self.p.need("WRITE_SCORE")
         with self.p.tx():
             jobs = self.jobs()
@@ -117,6 +117,15 @@ class Queue:
                 if j["state"] != "queued":
                     continue
                 s = j["spec"]
+                # Only an explicit, same-actor domain runner may execute its closures.
+                if reserved is None and s["worker"] == "director":
+                    continue
+                if reserved is not None and (
+                    key not in reserved
+                    or j["owner"] != self.p.grant.actor
+                    or s["worker"] != "director"
+                ):
+                    continue
                 deps = [jobs[k] for k in s["dependencies"]]
                 if j["base"] != self.p.head or any(
                     d["state"] in ["cancelled", "failed"] or d["base"] != j["base"]
@@ -150,6 +159,8 @@ class Queue:
 
     def execute(self, j):
         s = j["spec"]
+        if s["worker"] == "director":
+            raise ValueError("domain runner required")
         text = s["input"]["text"]
         if s["worker"] == "join":
             jobs = self.jobs()

@@ -53,3 +53,5 @@ Phase 5 is **IMPLEMENTED — FINAL QUALIFICATION PENDING**. [Q1–Q8](../validat
 Checklist in execution order: M0 baseline → M1 direction → M2 reference review → M3 players → M4 diagnostics → M5 mix → M6 QC → M7 cue and isolation.
 
 - [x] M0 main matched 997ebca, [CI](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49770765863) 6/6, 54 tests in 29.329 s including denied export, CLI demo and [16 patch/rate recalls](../validation/R08_PHASE6.json) passed. No new hardware qualification.
+
+- [x] M1 typed proposals, 21 roles, lease isolation and keyed replay. Eight Director and queue tests passed. Next connect research and players.

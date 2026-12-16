@@ -682,6 +682,13 @@
         "type": {
           "enum": [
             "agent.started",
+            "direction.proposed",
+            "direction.assigned",
+            "direction.completed",
+            "direction.reviewed",
+            "direction.composed",
+            "direction.revised",
+            "mix.evaluated",
             "agent.stopped",
             "job.created",
             "job.started",
@@ -931,7 +938,8 @@
         "worker": {
           "enum": [
             "digest",
-            "join"
+              "join",
+              "director"
           ]
         },
         "dependencies": {
