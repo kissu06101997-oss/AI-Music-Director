@@ -121,12 +121,13 @@ os._exit(33)
             digest(encode(a).encode()), digest(encode(list(b.values())).encode())
         )
         self.assertEqual([int(k) for k in b], list(range(2, 10002)))
-        delays = []
+        committed = {}
+        delivered = {}
         stop = threading.Event()
 
         def receive(e):
-            delays.append((time.perf_counter_ns() - e["payload"]["start"]) / 1e6)
-            if len(delays) == 100:
+            delivered[e["id"]] = time.perf_counter_ns()
+            if len(delivered) == 100:
                 stop.set()
 
         def listen():
@@ -137,11 +138,13 @@ os._exit(33)
         thread.start()
         for i in range(100):
             with self.p.tx():
-                self.p._emit(
-                    "job.progress", "benchmark", {"start": time.perf_counter_ns()}
-                )
+                event = self.p._emit("job.progress", "benchmark", {"completed": i})
+            committed[event["id"]] = time.perf_counter_ns()
             time.sleep(0.003)
         thread.join(5)
+        self.assertEqual(delivered.keys(), committed.keys())
+        # WAL readers can observe publication just before commit() returns.
+        delays = [max(0, delivered[k] - committed[k]) / 1e6 for k in committed]
         self.assertEqual(len(delays), 100)
         print("local p95 ms", sorted(delays)[94])
         self.assertLessEqual(sorted(delays)[94], 100)

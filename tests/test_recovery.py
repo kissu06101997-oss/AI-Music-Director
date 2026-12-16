@@ -9,6 +9,35 @@ from tests.test_store import Base
 
 
 class Recovery(Base):
+    def test_scoped_edit_and_replay(self):
+        base = self.p.head
+        g = Grant(
+            "player",
+            "p",
+            frozenset({"READ_PROJECT", "WRITE_SCORE"}),
+            owner("p").expires,
+            revision=base,
+            artifacts=frozenset({"cello"}),
+        )
+        with Project(self.root, "p", g) as player:
+            self.assertRaises(
+                PermissionError, player.save, base, {"tabla": fixtures["performance"]}
+            )
+            self.assertRaises(PermissionError, Queue(player).submit, base, [spec("x")])
+            edits = {"cello": fixtures["performance"]}
+            result = player.save(base, edits, request_id="1")
+            for _ in range(100):
+                self.assertEqual(player.save(base, edits, request_id="1"), result)
+            self.assertRaises(
+                ValueError,
+                player.save,
+                base,
+                {"cello": fixtures["part"]},
+                request_id="1",
+            )
+            self.assertRaises(PermissionError, player.save, result, edits)
+        self.assertEqual(self.p.validate()["revisions"], 2)
+
     def test_first_publication(self):
         with patch("os.link", side_effect=OSError):
             self.assertRaises(OSError, Project, self.root, "new", owner("new"), True)

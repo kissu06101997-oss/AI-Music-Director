@@ -27,6 +27,11 @@ class CLI(unittest.TestCase):
         path = self.call("project archive p --base " + report["head"])
         with zipfile.ZipFile(self.root / "p" / path) as z:
             self.assertIsNone(z.testzip())
+            z.extractall(self.root / "backup" / "p")
+        from studio.store import Project, owner
+
+        with Project(self.root / "backup", "p", owner("p")) as restored:
+            self.assertEqual(restored.validate()["head"], report["head"])
 
     def test_cli(self):
         self.assertTrue(self.call("doctor")["offline"])

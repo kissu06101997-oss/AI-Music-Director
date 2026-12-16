@@ -36,6 +36,8 @@ class Grant:
     caps: frozenset[str]
     expires: float
     human: bool = False
+    revision: str | None = None
+    artifacts: frozenset[str] | None = None
 
     def require(self, p, cap):
         if (
@@ -137,6 +139,9 @@ class Project:
                     final.as_uri() + "?mode=rw", uri=True, isolation_level=None
                 )
                 self.db.execute("PRAGMA trusted_schema=OFF")
+                if self.db.execute("PRAGMA journal_mode=WAL").fetchone()[0] != "wal":
+                    raise RuntimeError("local WAL unavailable")
+            self.db.execute("PRAGMA synchronous=FULL")
             if self.snapshot()["id"] != name:
                 raise ValueError("wrong project")
         except BaseException:
@@ -145,6 +150,10 @@ class Project:
 
     def need(self, cap):
         self.grant.require(self.name, cap)
+        if cap != "READ_PROJECT" and (
+            self.grant.revision is not None or self.grant.artifacts is not None
+        ):
+            raise PermissionError("only scoped edits supported")
 
     def close(self):
         self.db.close()
@@ -286,11 +295,32 @@ class Project:
             os.replace(tmp, dest)
         return key
 
-    def save(self, base, changes, title=None):
+    def save(self, base, changes, title=None, *, request_id=None):
         from io import BytesIO
 
-        self.need("WRITE_SCORE")
+        self.grant.require(self.name, "WRITE_SCORE")
+        if self.grant.revision is not None and base != self.grant.revision:
+            raise PermissionError("revision denied")
+        if self.grant.artifacts is not None and (
+            title is not None
+            or not changes
+            or not self.grant.artifacts.issuperset(changes)
+        ):
+            raise PermissionError("artifact denied")
+        actor = self.grant.actor
+        fingerprint = digest(encode([base, changes, title]).encode())
         with self.tx():
+            if request_id is not None:
+                if not isinstance(request_id, str) or not request_id:
+                    raise ValueError("invalid request")
+                row = self.db.execute(
+                    "SELECT hash,result FROM requests WHERE actor=? AND key=?",
+                    (actor, request_id),
+                ).fetchone()
+                if row:
+                    if row[0] != fingerprint:
+                        raise ValueError("request conflict")
+                    return row[1]
             state = self._base(base)
             if title is not None:
                 state["title"] = title
@@ -308,11 +338,19 @@ class Project:
                     raise ValueError("invalid artifact")
                 check(kind, value)
                 state["artifacts"][key] = self._blob(BytesIO(encode(value).encode()))
-            return self._save(
+            revision = self._save(
                 state, ",".join(sorted(changes)) or "metadata", "revision.saved"
             )
+            if request_id is not None:
+                self.db.execute(
+                    "INSERT INTO requests VALUES(?,?,?,?)",
+                    (actor, request_id, fingerprint, revision),
+                )
+            return revision
 
     def restore(self, base, target=None):
+        if self.grant.artifacts is not None or self.grant.revision is not None:
+            raise PermissionError("full project grant required")
         self.need("WRITE_SCORE")
         self.need("IMPORT_ASSETS")
         self.need("WRITE_AUDIO")
@@ -454,10 +492,22 @@ class Project:
                 blobs.update(s["artifacts"].values())
                 blobs.update(s["assets"])
             tmp = child(self.path, uid() + ".partial")
-            with zipfile.ZipFile(tmp, "x") as z:
-                z.write(child(self.path, "index.sqlite"), "index.sqlite")
-                for k in sorted(blobs):
-                    z.write(child(self.blobs, k), "blobs/" + k)
+            # A WAL database cannot be archived by copying its main file.
+            from contextlib import closing
+            from tempfile import TemporaryDirectory
+
+            with TemporaryDirectory(dir=self.path) as stage:
+                index = Path(stage) / "snapshot"
+                source = child(self.path, "index.sqlite").as_uri() + "?mode=ro"
+                with (
+                    closing(sqlite3.connect(source, uri=True)) as reader,
+                    closing(sqlite3.connect(index)) as dest,
+                ):
+                    reader.backup(dest)
+                with zipfile.ZipFile(tmp, "x") as z:
+                    z.write(index, "index.sqlite")
+                    for k in sorted(blobs):
+                        z.write(child(self.blobs, k), "blobs/" + k)
             out = child(self.path, uid() + ".zip")
             os.replace(tmp, out)
             return out.name

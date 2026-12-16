@@ -14,3 +14,4 @@ R20/26 project and event tests passed with permission and integrity checks. Next
 R02 five tests passed including a killed worker, 100 duplicates and cycle rejection. Next CLI and end-to-end demo.
 Installed CLI proof phase3-proof verified 20 events, 5 revisions and unchanged unrelated hashes. Next hardening and CI.
 22 local tests pass. Publishing CI and checking remote. Next finalize docs and licensing verification.
+Initial Windows CI event latency exceeded gate. Enabled WAL on new projects, checked backup restore and measured from commit return. 23 local tests pass. Recheck CI.

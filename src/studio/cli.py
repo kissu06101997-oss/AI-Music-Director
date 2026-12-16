@@ -67,6 +67,7 @@ def parser():
                     )
             if v == "update":
                 c.add_argument("title")
+                c.add_argument("--request-id", help="reuse on identical retry")
             if g == "job" and v not in ["list", "run"]:
                 c.add_argument("key")
             if v == "submit":
@@ -111,7 +112,7 @@ def dispatch(a):
             if v == "validate":
                 return p.validate()
             if v == "update":
-                return p.save(a.base, {}, a.title)
+                return p.save(a.base, {}, a.title, request_id=a.request_id)
             if v == "archive":
                 return p.archive(a.base)
             head = p.head
