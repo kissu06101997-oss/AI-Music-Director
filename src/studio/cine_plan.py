@@ -270,7 +270,7 @@ def alternatives(b, sources=()):
                 if u < 0.66
                 else "climax"
             )
-            if k == "club" and i in (3, 8):
+            if k == "club" and i in (2, 3, 7, 8):
                 role = "build"
             if k == "club" and i in (4, 9):
                 role = "climax"

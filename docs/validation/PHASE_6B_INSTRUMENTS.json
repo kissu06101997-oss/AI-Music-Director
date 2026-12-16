@@ -1,0 +1,6668 @@
+{
+  "pack": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.2",
+  "voices": 62,
+  "backends": {
+    "modal": 14,
+    "synthesis": 25,
+    "sample": 23
+  },
+  "qualified": 0,
+  "catalogueCount": 107,
+  "catalogue": [
+    {
+      "item": "Dappu, Telugu practice",
+      "section": "Proposed per-instrument profiles",
+      "study": "Dappu",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Dhol, specify locality",
+      "section": "Proposed per-instrument profiles",
+      "study": "Dhol",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Dholak",
+      "section": "Proposed per-instrument profiles",
+      "study": "Dholak",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Chenda, Kerala",
+      "section": "Proposed per-instrument profiles",
+      "study": "Chenda",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Thavil, Tamil practice",
+      "section": "Proposed per-instrument profiles",
+      "study": "Thavil",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Urumi",
+      "section": "Proposed per-instrument profiles",
+      "study": "Urumi",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Parai, Tamil practice",
+      "section": "Proposed per-instrument profiles",
+      "study": "Parai",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Pambai",
+      "section": "Proposed per-instrument profiles",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Thappu",
+      "section": "Proposed per-instrument profiles",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Tasha",
+      "section": "Proposed per-instrument profiles",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Nagara",
+      "section": "Proposed per-instrument profiles",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Mridangam",
+      "section": "Proposed per-instrument profiles",
+      "study": "Mridangam",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Tabla",
+      "section": "Proposed per-instrument profiles",
+      "study": "Tabla",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Ghatam",
+      "section": "Proposed per-instrument profiles",
+      "study": "Ghatam",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Kanjira",
+      "section": "Proposed per-instrument profiles",
+      "study": "Kanjira",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Khol",
+      "section": "Proposed per-instrument profiles",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Maddalam",
+      "section": "Proposed per-instrument profiles",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Udukkai",
+      "section": "Proposed per-instrument profiles",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Taiko",
+      "section": "Cinematic percussion",
+      "study": "Taiko",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Timpani",
+      "section": "Cinematic percussion",
+      "study": "Timpani",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Gran cassa",
+      "section": "Cinematic percussion",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Concert bass drum",
+      "section": "Cinematic percussion",
+      "study": "BigDrum",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Snare",
+      "section": "Cinematic percussion",
+      "study": "Snare",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Tom-toms",
+      "section": "Cinematic percussion",
+      "study": "Tom",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Drum kit",
+      "section": "Cinematic percussion",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Cymbals",
+      "section": "Cinematic percussion",
+      "study": "Crash",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Gong",
+      "section": "Cinematic percussion",
+      "study": "Gong",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Tam-tam",
+      "section": "Cinematic percussion",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Tension drums",
+      "section": "Cinematic percussion",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Frame drums",
+      "section": "Cinematic percussion",
+      "study": "Frame",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Shakers",
+      "section": "Cinematic percussion",
+      "study": "Shaker",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Marimba",
+      "section": "Cinematic percussion",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Xylophone",
+      "section": "Cinematic percussion",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Vibraphone",
+      "section": "Cinematic percussion",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Tubular bells",
+      "section": "Cinematic percussion",
+      "study": "Bells",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Triangle",
+      "section": "Cinematic percussion",
+      "study": "Triangle",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Trumpet",
+      "section": "Brass and winds",
+      "study": "Trumpet",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Trombone",
+      "section": "Brass and winds",
+      "study": "Trombone",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Bass trombone",
+      "section": "Brass and winds",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "French horn",
+      "section": "Brass and winds",
+      "study": "Horn",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Tuba",
+      "section": "Brass and winds",
+      "study": "Tuba",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Euphonium",
+      "section": "Brass and winds",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Regional brass, kombu study",
+      "section": "Brass and winds",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Flute",
+      "section": "Brass and winds",
+      "study": "Flute",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Piccolo",
+      "section": "Brass and winds",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Clarinet",
+      "section": "Brass and winds",
+      "study": "Clarinet",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Oboe",
+      "section": "Brass and winds",
+      "study": "Oboe",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Bassoon",
+      "section": "Brass and winds",
+      "study": "Bassoon",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Saxophone, alto",
+      "section": "Brass and winds",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Bansuri",
+      "section": "Brass and winds",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Shehnai",
+      "section": "Brass and winds",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Nadaswaram",
+      "section": "Brass and winds",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Violin",
+      "section": "Strings",
+      "study": "Violin",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Viola",
+      "section": "Strings",
+      "study": "Viola",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Cello",
+      "section": "Strings",
+      "study": "Cello",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Double bass",
+      "section": "Strings",
+      "study": "Bass",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Harp",
+      "section": "Strings",
+      "study": "Harp",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Acoustic guitar",
+      "section": "Strings",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Electric guitar",
+      "section": "Strings",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Bass guitar",
+      "section": "Strings",
+      "study": "BassGuitar",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Veena",
+      "section": "Strings",
+      "study": "Veena",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Sitar",
+      "section": "Strings",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Sarod",
+      "section": "Strings",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Santoor",
+      "section": "Strings",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Sarangi",
+      "section": "Strings",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Esraj",
+      "section": "Strings",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Tanpura",
+      "section": "Strings",
+      "study": "Tanpura",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Regional lute, ektara study",
+      "section": "Strings",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Grand piano",
+      "section": "Keys",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Upright piano",
+      "section": "Keys",
+      "study": "Upright",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Electric piano",
+      "section": "Keys",
+      "study": "FMKeys",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Organ",
+      "section": "Keys",
+      "study": "Organ",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Harmonium",
+      "section": "Keys",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Harpsichord",
+      "section": "Keys",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Celesta",
+      "section": "Keys",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Tape replay keyboard",
+      "section": "Keys",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Analog",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Virtual analog",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "FM",
+      "section": "Electronic and hybrid instruments",
+      "study": "Lead",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Wavetable",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Additive",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Subtractive",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Granular",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Physical modelling",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Modular",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Drum machine",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Sub-bass",
+      "section": "Electronic and hybrid instruments",
+      "study": "Sub",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Sampler",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Hybrid",
+      "section": "Electronic and hybrid instruments",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "verified design or asset, mapping and qualification"
+    },
+    {
+      "item": "Male choir section",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Female choir section",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Ensemble texture",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Wordless solo",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Crowd chants",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Rhythmic vocal phrase",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Cinematic vocal effect",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Layered group shout",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Impact",
+      "section": "Voice and musical effects",
+      "study": "Impact",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Riser",
+      "section": "Voice and musical effects",
+      "study": "Rise",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Downlifter",
+      "section": "Voice and musical effects",
+      "study": "Drop",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Whoosh",
+      "section": "Voice and musical effects",
+      "study": "Whoosh",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Drone",
+      "section": "Voice and musical effects",
+      "study": "Drone",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Pulse",
+      "section": "Voice and musical effects",
+      "study": "Pulse",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Atmosphere",
+      "section": "Voice and musical effects",
+      "study": "Atmos",
+      "status": "PARTIAL",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "matched references, contact and player validation"
+    },
+    {
+      "item": "Rhythmic effect",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Cinematic transition",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    },
+    {
+      "item": "Acoustic-electronic layer",
+      "section": "Voice and musical effects",
+      "study": null,
+      "status": "BLOCKED",
+      "owner": "instrument lead and rights reviewer",
+      "needs": "cleared performances, context and releases"
+    }
+  ],
+  "sourceBytes": 320943806,
+  "players": {
+    "Dappu": {
+      "id": "Dappu",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "body",
+        "cut",
+        "stop"
+      ],
+      "effectors": [
+        "heavy",
+        "light"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "a8cafbf9a21cc651fc89041a592ec2a62182f3e8a374c8c2e0e3f7ffc2f644fd",
+      "cases": [
+        {
+          "action": "body",
+          "pitch": 60,
+          "levels": [
+            [
+              2.475523,
+              1,
+              22560
+            ],
+            [
+              5.705147,
+              1,
+              22560
+            ],
+            [
+              9.43661,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "cut",
+          "pitch": 60,
+          "levels": [
+            [
+              2.475523,
+              1,
+              22560
+            ],
+            [
+              5.705147,
+              1,
+              22560
+            ],
+            [
+              9.43661,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "stop",
+          "pitch": 60,
+          "levels": [
+            [
+              1.473081,
+              1,
+              22560
+            ],
+            [
+              3.393472,
+              1,
+              22560
+            ],
+            [
+              5.609845,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Parai": {
+      "id": "Parai",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "open",
+        "rim",
+        "mute"
+      ],
+      "effectors": [
+        "long",
+        "short"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "1e9d71a3aec64de022c18d9a28f5c096937bc2f31f6de55c936d30ad71ab49af",
+      "cases": [
+        {
+          "action": "open",
+          "pitch": 60,
+          "levels": [
+            [
+              2.210622,
+              1,
+              22560
+            ],
+            [
+              5.090438,
+              1,
+              22560
+            ],
+            [
+              8.412405,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "rim",
+          "pitch": 60,
+          "levels": [
+            [
+              2.210622,
+              1,
+              22560
+            ],
+            [
+              5.090438,
+              1,
+              22560
+            ],
+            [
+              8.412405,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "mute",
+          "pitch": 60,
+          "levels": [
+            [
+              1.308231,
+              1,
+              22560
+            ],
+            [
+              3.007489,
+              1,
+              22560
+            ],
+            [
+              4.961328,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Chenda": {
+      "id": "Chenda",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "center",
+        "edge",
+        "stop"
+      ],
+      "effectors": [
+        "leftStick",
+        "rightStick"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "d66c24139b448d40c04a3dcf6afeb88841d8dc8e91dc639f0ec614ceb4bc21f7",
+      "cases": [
+        {
+          "action": "center",
+          "pitch": 60,
+          "levels": [
+            [
+              2.698358,
+              1,
+              22560
+            ],
+            [
+              6.218011,
+              1,
+              22560
+            ],
+            [
+              10.284701,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "edge",
+          "pitch": 60,
+          "levels": [
+            [
+              2.698358,
+              1,
+              22560
+            ],
+            [
+              6.218011,
+              1,
+              22560
+            ],
+            [
+              10.284701,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "stop",
+          "pitch": 60,
+          "levels": [
+            [
+              1.611495,
+              1,
+              22560
+            ],
+            [
+              3.706496,
+              1,
+              22560
+            ],
+            [
+              6.117839,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Thavil": {
+      "id": "Thavil",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "finger",
+        "bass",
+        "muted"
+      ],
+      "effectors": [
+        "fingerCap",
+        "stick"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "cbce59c3996bf72f53d163a2904e48ddd6a1617bf608e48f68151306bc0661f2",
+      "cases": [
+        {
+          "action": "finger",
+          "pitch": 60,
+          "levels": [
+            [
+              2.471045,
+              1,
+              22560
+            ],
+            [
+              5.691332,
+              1,
+              22560
+            ],
+            [
+              9.407953,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "bass",
+          "pitch": 60,
+          "levels": [
+            [
+              2.474287,
+              1,
+              22560
+            ],
+            [
+              5.701729,
+              1,
+              22560
+            ],
+            [
+              9.429987,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "muted",
+          "pitch": 60,
+          "levels": [
+            [
+              1.464751,
+              1,
+              22560
+            ],
+            [
+              3.365922,
+              1,
+              22560
+            ],
+            [
+              5.550426,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Dhol": {
+      "id": "Dhol",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "bass",
+        "edge",
+        "stop"
+      ],
+      "effectors": [
+        "bassStick",
+        "trebleStick"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "ea9754a6fd5aea13efa0a147430e14ba4881aafd0190663434de273a1b2714db",
+      "cases": [
+        {
+          "action": "bass",
+          "pitch": 60,
+          "levels": [
+            [
+              2.940351,
+              1,
+              22560
+            ],
+            [
+              6.786914,
+              1,
+              22560
+            ],
+            [
+              11.245822,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "edge",
+          "pitch": 60,
+          "levels": [
+            [
+              2.93791,
+              1,
+              22560
+            ],
+            [
+              6.778976,
+              1,
+              22560
+            ],
+            [
+              11.228535,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "stop",
+          "pitch": 60,
+          "levels": [
+            [
+              1.782644,
+              1,
+              22560
+            ],
+            [
+              4.114732,
+              1,
+              22560
+            ],
+            [
+              6.81563,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Dholak": {
+      "id": "Dholak",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "bass",
+        "open",
+        "slap"
+      ],
+      "effectors": [
+        "palm",
+        "fingers"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "b30450cc6b5ee57feacac590b6cdd23ce23ebf32f84b1e0ed5420362cdeebcc4",
+      "cases": [
+        {
+          "action": "bass",
+          "pitch": 60,
+          "levels": [
+            [
+              2.376509,
+              1,
+              22560
+            ],
+            [
+              5.479313,
+              1,
+              22560
+            ],
+            [
+              9.067471,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "open",
+          "pitch": 60,
+          "levels": [
+            [
+              2.373461,
+              1,
+              22560
+            ],
+            [
+              5.468432,
+              1,
+              22560
+            ],
+            [
+              9.042581,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "slap",
+          "pitch": 60,
+          "levels": [
+            [
+              1.407459,
+              1,
+              22560
+            ],
+            [
+              3.239843,
+              1,
+              22560
+            ],
+            [
+              5.352634,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Mridangam": {
+      "id": "Mridangam",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "bass",
+        "ring",
+        "stop"
+      ],
+      "effectors": [
+        "left",
+        "right"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "0e1c0af27f7b61cd35a82d312cfcee545b8301193a61205b40f5f982a69cdd82",
+      "cases": [
+        {
+          "action": "bass",
+          "pitch": 60,
+          "levels": [
+            [
+              2.937139,
+              1,
+              22560
+            ],
+            [
+              6.775246,
+              1,
+              22560
+            ],
+            [
+              11.219042,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "ring",
+          "pitch": 60,
+          "levels": [
+            [
+              2.934616,
+              1,
+              22560
+            ],
+            [
+              6.766788,
+              1,
+              22560
+            ],
+            [
+              11.200591,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "stop",
+          "pitch": 60,
+          "levels": [
+            [
+              1.77581,
+              1,
+              22560
+            ],
+            [
+              4.087723,
+              1,
+              22560
+            ],
+            [
+              6.751982,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Kanjira": {
+      "id": "Kanjira",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "snap",
+        "pressure",
+        "closed"
+      ],
+      "effectors": [
+        "freeHand"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "8a2502883a3a8386d9dc47afdf0d770f149d22393111d6ae139d851941351a39",
+      "cases": [
+        {
+          "action": "snap",
+          "pitch": 60,
+          "levels": [
+            [
+              1.842291,
+              1,
+              22560
+            ],
+            [
+              4.238173,
+              1,
+              22560
+            ],
+            [
+              6.99628,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pressure",
+          "pitch": 60,
+          "levels": [
+            [
+              1.842306,
+              1,
+              22560
+            ],
+            [
+              4.238237,
+              1,
+              22560
+            ],
+            [
+              6.996433,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "closed",
+          "pitch": 60,
+          "levels": [
+            [
+              1.099581,
+              1,
+              22560
+            ],
+            [
+              2.523063,
+              1,
+              22560
+            ],
+            [
+              4.153037,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Ghatam": {
+      "id": "Ghatam",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "mouth",
+        "neck",
+        "tap"
+      ],
+      "effectors": [
+        "left",
+        "right"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "9103ef921f7fee9ff71e8fe3fbb9098facb3af656b5fd564d574fa3f0c7c6162",
+      "cases": [
+        {
+          "action": "mouth",
+          "pitch": 60,
+          "levels": [
+            [
+              1.528134,
+              1,
+              22560
+            ],
+            [
+              3.527538,
+              2,
+              22560
+            ],
+            [
+              5.84253,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "neck",
+          "pitch": 60,
+          "levels": [
+            [
+              1.512611,
+              1,
+              22560
+            ],
+            [
+              3.474751,
+              1,
+              22560
+            ],
+            [
+              5.728837,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tap",
+          "pitch": 60,
+          "levels": [
+            [
+              1.512611,
+              1,
+              22560
+            ],
+            [
+              3.474751,
+              1,
+              22560
+            ],
+            [
+              5.728837,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Urumi": {
+      "id": "Urumi",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "rub",
+        "beat",
+        "damp"
+      ],
+      "effectors": [
+        "rubber",
+        "striker"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "392a99e0ad96cc13f435034d42d0c77a2d35db2b9917aa7e68c5e23c920475c8",
+      "cases": [
+        {
+          "action": "rub",
+          "pitch": 60,
+          "levels": [
+            [
+              2.979154,
+              1,
+              22560
+            ],
+            [
+              6.864499,
+              1,
+              22560
+            ],
+            [
+              11.349983,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "beat",
+          "pitch": 60,
+          "levels": [
+            [
+              2.898909,
+              1,
+              22560
+            ],
+            [
+              6.686279,
+              1,
+              22560
+            ],
+            [
+              11.070318,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "damp",
+          "pitch": 60,
+          "levels": [
+            [
+              1.751689,
+              1,
+              22560
+            ],
+            [
+              4.037263,
+              1,
+              22560
+            ],
+            [
+              6.677324,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Tabla": {
+      "id": "Tabla",
+      "family": "regional",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "Dha",
+        "Dhin",
+        "Tin",
+        "Ta",
+        "Na",
+        "Tun",
+        "Te",
+        "Ge",
+        "Ke"
+      ],
+      "effectors": [
+        "dayan",
+        "bayan"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "7808d1302b7fe7dc01d54f67b6faeb9ac2276a589f2a0b86e21c02649887fe41",
+      "cases": [
+        {
+          "action": "Dha",
+          "pitch": 60,
+          "levels": [
+            [
+              3.141864,
+              1,
+              22560
+            ],
+            [
+              7.188257,
+              1,
+              22560
+            ],
+            [
+              11.771675,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "Dhin",
+          "pitch": 60,
+          "levels": [
+            [
+              3.141864,
+              1,
+              22560
+            ],
+            [
+              7.188257,
+              1,
+              22560
+            ],
+            [
+              11.771675,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "Tin",
+          "pitch": 60,
+          "levels": [
+            [
+              2.469281,
+              1,
+              22560
+            ],
+            [
+              5.687758,
+              1,
+              22560
+            ],
+            [
+              9.403172,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "Ta",
+          "pitch": 60,
+          "levels": [
+            [
+              1.463095,
+              1,
+              22560
+            ],
+            [
+              3.362823,
+              1,
+              22560
+            ],
+            [
+              5.546602,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "Na",
+          "pitch": 60,
+          "levels": [
+            [
+              2.470093,
+              1,
+              22560
+            ],
+            [
+              5.689741,
+              1,
+              22560
+            ],
+            [
+              9.4064,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "Tun",
+          "pitch": 60,
+          "levels": [
+            [
+              2.470093,
+              1,
+              22560
+            ],
+            [
+              5.689741,
+              1,
+              22560
+            ],
+            [
+              9.4064,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "Te",
+          "pitch": 60,
+          "levels": [
+            [
+              1.463095,
+              1,
+              22560
+            ],
+            [
+              3.362823,
+              1,
+              22560
+            ],
+            [
+              5.546602,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "Ge",
+          "pitch": 60,
+          "levels": [
+            [
+              2.473992,
+              1,
+              22560
+            ],
+            [
+              5.699939,
+              1,
+              22560
+            ],
+            [
+              9.424863,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "Ke",
+          "pitch": 60,
+          "levels": [
+            [
+              1.463095,
+              1,
+              22560
+            ],
+            [
+              3.362823,
+              1,
+              22560
+            ],
+            [
+              5.546602,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Frame": {
+      "id": "Frame",
+      "family": "percussion",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "center",
+        "rim",
+        "mute"
+      ],
+      "effectors": [
+        "left",
+        "right"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "c61cc9157b1310e236cb7723ade0319fe1ad39bbe8190a9483757d21fdb80c93",
+      "cases": [
+        {
+          "action": "center",
+          "pitch": 60,
+          "levels": [
+            [
+              2.093137,
+              1,
+              38400
+            ],
+            [
+              4.820173,
+              1,
+              38400
+            ],
+            [
+              7.96607,
+              1,
+              38400
+            ]
+          ]
+        },
+        {
+          "action": "rim",
+          "pitch": 60,
+          "levels": [
+            [
+              2.093137,
+              1,
+              38400
+            ],
+            [
+              4.820173,
+              1,
+              38400
+            ],
+            [
+              7.96607,
+              1,
+              38400
+            ]
+          ]
+        },
+        {
+          "action": "mute",
+          "pitch": 60,
+          "levels": [
+            [
+              1.235848,
+              1,
+              38400
+            ],
+            [
+              2.843157,
+              1,
+              38400
+            ],
+            [
+              4.693809,
+              1,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Tom": {
+      "id": "Tom",
+      "family": "percussion",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "center",
+        "rim",
+        "mute"
+      ],
+      "effectors": [
+        "left",
+        "right"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "3f065c4f2dbf142af603257cbaad7cadafd521b5fe38b58014862bd4aa10dcad",
+      "cases": [
+        {
+          "action": "center",
+          "pitch": 60,
+          "levels": [
+            [
+              2.382594,
+              1,
+              38400
+            ],
+            [
+              5.492401,
+              1,
+              38400
+            ],
+            [
+              9.086516,
+              1,
+              38400
+            ]
+          ]
+        },
+        {
+          "action": "rim",
+          "pitch": 60,
+          "levels": [
+            [
+              2.382594,
+              1,
+              38400
+            ],
+            [
+              5.492401,
+              1,
+              38400
+            ],
+            [
+              9.086516,
+              1,
+              38400
+            ]
+          ]
+        },
+        {
+          "action": "mute",
+          "pitch": 60,
+          "levels": [
+            [
+              1.416685,
+              1,
+              38400
+            ],
+            [
+              3.27211,
+              1,
+              38400
+            ],
+            [
+              5.422477,
+              1,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Taiko": {
+      "id": "Taiko",
+      "family": "percussion",
+      "role": "cycle",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "center",
+        "edge",
+        "mute"
+      ],
+      "effectors": [
+        "left",
+        "right"
+      ],
+      "backend": "modal",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "hypothesized modes and effectors, no recorded or authenticated local technique",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "aeeccc27ef22d39476987a0d80efbca3785a33bcdc54f7edd7d13043f5cc0a8c",
+      "cases": [
+        {
+          "action": "center",
+          "pitch": 60,
+          "levels": [
+            [
+              3.222281,
+              1,
+              38400
+            ],
+            [
+              7.433581,
+              1,
+              38400
+            ],
+            [
+              12.310324,
+              1,
+              38400
+            ]
+          ]
+        },
+        {
+          "action": "edge",
+          "pitch": 60,
+          "levels": [
+            [
+              3.222281,
+              1,
+              38400
+            ],
+            [
+              7.433581,
+              1,
+              38400
+            ],
+            [
+              12.310324,
+              1,
+              38400
+            ]
+          ]
+        },
+        {
+          "action": "mute",
+          "pitch": 60,
+          "levels": [
+            [
+              1.952263,
+              1,
+              38400
+            ],
+            [
+              4.503151,
+              1,
+              38400
+            ],
+            [
+              7.454456,
+              1,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Kick": {
+      "id": "Kick",
+      "family": "electronic",
+      "role": "pulse",
+      "range": [
+        36,
+        36
+      ],
+      "techniques": [
+        "sweep"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "5f585079acc0c397843b6e70371022f8949cdcd7fc46ae9df39e77b5ba716baf",
+      "cases": [
+        {
+          "action": "sweep",
+          "pitch": 36,
+          "levels": [
+            [
+              2.047773,
+              1,
+              15600
+            ],
+            [
+              4.636152,
+              1,
+              15600
+            ],
+            [
+              7.474128,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Sub": {
+      "id": "Sub",
+      "family": "electronic",
+      "role": "anchor",
+      "range": [
+        28,
+        46
+      ],
+      "techniques": [
+        "sine"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "609e2419d7e42ff9cca1990980f39ef4bb50714fdea4c48cd1112f67bdf74160",
+      "cases": [
+        {
+          "action": "sine",
+          "pitch": 28,
+          "levels": [
+            [
+              5.435526,
+              10,
+              15600
+            ],
+            [
+              12.306013,
+              8,
+              15600
+            ],
+            [
+              19.839024,
+              7,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "sine",
+          "pitch": 46,
+          "levels": [
+            [
+              5.436014,
+              7,
+              15600
+            ],
+            [
+              12.307117,
+              6,
+              15600
+            ],
+            [
+              19.840807,
+              5,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "SynthBass": {
+      "id": "SynthBass",
+      "family": "electronic",
+      "role": "anchor",
+      "range": [
+        29,
+        48
+      ],
+      "techniques": [
+        "saw"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "5628b2c4b7f0ce1de696ce86c2b301d1770d80dc13915de3fc1c6b9715f39a71",
+      "cases": [
+        {
+          "action": "saw",
+          "pitch": 29,
+          "levels": [
+            [
+              4.45951,
+              4,
+              15600
+            ],
+            [
+              10.096315,
+              4,
+              15600
+            ],
+            [
+              16.27668,
+              3,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "saw",
+          "pitch": 48,
+          "levels": [
+            [
+              4.466583,
+              3,
+              15600
+            ],
+            [
+              10.11233,
+              3,
+              15600
+            ],
+            [
+              16.302498,
+              2,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Lead": {
+      "id": "Lead",
+      "family": "electronic",
+      "role": "hook",
+      "range": [
+        60,
+        80
+      ],
+      "techniques": [
+        "fm"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "f40b38ed5026da5c990db7a59f3fb5d558fef4ff60618969e88962b50d640f6b",
+      "cases": [
+        {
+          "action": "fm",
+          "pitch": 60,
+          "levels": [
+            [
+              6.563385,
+              3,
+              15600
+            ],
+            [
+              14.859482,
+              3,
+              15600
+            ],
+            [
+              23.955574,
+              2,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "fm",
+          "pitch": 80,
+          "levels": [
+            [
+              6.56339,
+              2,
+              15600
+            ],
+            [
+              14.859494,
+              2,
+              15600
+            ],
+            [
+              23.955593,
+              2,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Pad": {
+      "id": "Pad",
+      "family": "electronic",
+      "role": "bed",
+      "range": [
+        48,
+        72
+      ],
+      "techniques": [
+        "ensemble"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "a9d1ef2e3a6b322cd3852e7a91c8b0d2c9eb8982c90c1311934571125cfea082",
+      "cases": [
+        {
+          "action": "ensemble",
+          "pitch": 48,
+          "levels": [
+            [
+              2.683305,
+              13,
+              15600
+            ],
+            [
+              6.074992,
+              10,
+              15600
+            ],
+            [
+              9.793742,
+              9,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "ensemble",
+          "pitch": 72,
+          "levels": [
+            [
+              1.743843,
+              9,
+              15600
+            ],
+            [
+              3.948056,
+              7,
+              15600
+            ],
+            [
+              6.364822,
+              6,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Pluck": {
+      "id": "Pluck",
+      "family": "electronic",
+      "role": "motor",
+      "range": [
+        55,
+        80
+      ],
+      "techniques": [
+        "pluck"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e0f6bafe9b2b0338b37b4eb33c7a2d85ee7c71fa88edac155324115c1d7f22f5",
+      "cases": [
+        {
+          "action": "pluck",
+          "pitch": 55,
+          "levels": [
+            [
+              4.074147,
+              1,
+              15600
+            ],
+            [
+              9.223857,
+              1,
+              15600
+            ],
+            [
+              14.870152,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 80,
+          "levels": [
+            [
+              3.697617,
+              1,
+              15600
+            ],
+            [
+              8.371392,
+              1,
+              15600
+            ],
+            [
+              13.495863,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Arp": {
+      "id": "Arp",
+      "family": "electronic",
+      "role": "motor",
+      "range": [
+        60,
+        81
+      ],
+      "techniques": [
+        "square"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "a804083264b2791f78c811546ff7f859c5804d2aff4499b3a6819d56d7b83baa",
+      "cases": [
+        {
+          "action": "square",
+          "pitch": 60,
+          "levels": [
+            [
+              4.157246,
+              3,
+              15600
+            ],
+            [
+              9.411993,
+              3,
+              15600
+            ],
+            [
+              15.173454,
+              2,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "square",
+          "pitch": 81,
+          "levels": [
+            [
+              4.157248,
+              3,
+              15600
+            ],
+            [
+              9.411997,
+              2,
+              15600
+            ],
+            [
+              15.173464,
+              2,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Shaker": {
+      "id": "Shaker",
+      "family": "electronic",
+      "role": "pulse",
+      "range": [
+        72,
+        72
+      ],
+      "techniques": [
+        "noise"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e51bc3d7904c8f8a4ef3c57de309abd7544e0561fe9f7a86bd0b6493a7cc7b40",
+      "cases": [
+        {
+          "action": "noise",
+          "pitch": 72,
+          "levels": [
+            [
+              0.652278,
+              1,
+              15600
+            ],
+            [
+              1.476756,
+              1,
+              15600
+            ],
+            [
+              2.380738,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Pulse": {
+      "id": "Pulse",
+      "family": "electronic",
+      "role": "motor",
+      "range": [
+        48,
+        65
+      ],
+      "techniques": [
+        "gate"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "0c2cc1d93514cfc364144246c82f1636242c6765569f9a8f28a5cf9f49dd62ec",
+      "cases": [
+        {
+          "action": "gate",
+          "pitch": 48,
+          "levels": [
+            [
+              2.084885,
+              3,
+              15600
+            ],
+            [
+              4.720174,
+              3,
+              15600
+            ],
+            [
+              7.609585,
+              2,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "gate",
+          "pitch": 65,
+          "levels": [
+            [
+              2.08528,
+              3,
+              15600
+            ],
+            [
+              4.721067,
+              2,
+              15600
+            ],
+            [
+              7.611025,
+              2,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "LowPulse": {
+      "id": "LowPulse",
+      "family": "electronic",
+      "role": "anchor",
+      "range": [
+        30,
+        46
+      ],
+      "techniques": [
+        "gate"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "ce13cea8d071fefbc2b256f71a5e221849f21dcfe0c1ffa9bd4a9f3c9e335c47",
+      "cases": [
+        {
+          "action": "gate",
+          "pitch": 30,
+          "levels": [
+            [
+              2.069994,
+              4,
+              15600
+            ],
+            [
+              4.68646,
+              3,
+              15600
+            ],
+            [
+              7.555234,
+              3,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "gate",
+          "pitch": 46,
+          "levels": [
+            [
+              2.084672,
+              3,
+              15600
+            ],
+            [
+              4.71969,
+              3,
+              15600
+            ],
+            [
+              7.608805,
+              2,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Drone": {
+      "id": "Drone",
+      "family": "electronic",
+      "role": "anchor",
+      "range": [
+        43,
+        57
+      ],
+      "techniques": [
+        "drone"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "402d18aeb9e7c20043aa769c58a4aff678819cc778ca5ad508dd032ec4b36de1",
+      "cases": [
+        {
+          "action": "drone",
+          "pitch": 43,
+          "levels": [
+            [
+              2.71824,
+              15,
+              15600
+            ],
+            [
+              6.154086,
+              11,
+              15600
+            ],
+            [
+              9.921251,
+              10,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "drone",
+          "pitch": 57,
+          "levels": [
+            [
+              2.543474,
+              11,
+              15600
+            ],
+            [
+              5.758417,
+              9,
+              15600
+            ],
+            [
+              9.283379,
+              8,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Vowel": {
+      "id": "Vowel",
+      "family": "electronic",
+      "role": "bed",
+      "range": [
+        50,
+        75
+      ],
+      "techniques": [
+        "formant"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "synthetic vowel only, no human choir",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "154e0feefa25725a53bb90c10128f61bad3e5fa5a9877e977e2a2c8c90180006",
+      "cases": [
+        {
+          "action": "formant",
+          "pitch": 50,
+          "levels": [
+            [
+              2.287969,
+              3,
+              15600
+            ],
+            [
+              5.179954,
+              3,
+              15600
+            ],
+            [
+              8.350814,
+              2,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "formant",
+          "pitch": 75,
+          "levels": [
+            [
+              1.436439,
+              4,
+              15600
+            ],
+            [
+              3.252092,
+              3,
+              15600
+            ],
+            [
+              5.242831,
+              3,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "FMKeys": {
+      "id": "FMKeys",
+      "family": "electronic",
+      "role": "bed",
+      "range": [
+        48,
+        72
+      ],
+      "techniques": [
+        "tine"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e424968658ccc5b414e151ed455e1b9eaf4a01d730324cab55a9eb37513f0c3b",
+      "cases": [
+        {
+          "action": "tine",
+          "pitch": 48,
+          "levels": [
+            [
+              4.128073,
+              1,
+              15600
+            ],
+            [
+              9.345942,
+              1,
+              15600
+            ],
+            [
+              15.066975,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "tine",
+          "pitch": 72,
+          "levels": [
+            [
+              3.804942,
+              1,
+              15600
+            ],
+            [
+              8.614378,
+              1,
+              15600
+            ],
+            [
+              13.887588,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Organ": {
+      "id": "Organ",
+      "family": "electronic",
+      "role": "bed",
+      "range": [
+        43,
+        67
+      ],
+      "techniques": [
+        "drawbar"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "290e98008941b2c97b27a9a2e50f3328e6d40a75fc5a1ab302287beb767703e0",
+      "cases": [
+        {
+          "action": "drawbar",
+          "pitch": 43,
+          "levels": [
+            [
+              6.334894,
+              5,
+              15600
+            ],
+            [
+              14.342181,
+              4,
+              15600
+            ],
+            [
+              23.121613,
+              3,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "drawbar",
+          "pitch": 67,
+          "levels": [
+            [
+              6.336004,
+              3,
+              15600
+            ],
+            [
+              14.344692,
+              3,
+              15600
+            ],
+            [
+              23.12566,
+              2,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "BassGuitar": {
+      "id": "BassGuitar",
+      "family": "electronic",
+      "role": "anchor",
+      "range": [
+        28,
+        46
+      ],
+      "techniques": [
+        "pluck"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "3269fe833fb1932d17009f67acf0254dda4a31fe599f7d6b42d0a14d3c73c7a5",
+      "cases": [
+        {
+          "action": "pluck",
+          "pitch": 28,
+          "levels": [
+            [
+              3.09866,
+              1,
+              15600
+            ],
+            [
+              7.015355,
+              1,
+              15600
+            ],
+            [
+              11.309738,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 46,
+          "levels": [
+            [
+              2.698256,
+              1,
+              15600
+            ],
+            [
+              6.108844,
+              1,
+              15600
+            ],
+            [
+              9.848316,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Tanpura": {
+      "id": "Tanpura",
+      "family": "Indian",
+      "role": "anchor",
+      "range": [
+        43,
+        57
+      ],
+      "techniques": [
+        "bridge"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "05a20c6a80194a3d53f438c42d4f0c5c4a63e471e0fe22fe67f1dbbc06c25e33",
+      "cases": [
+        {
+          "action": "bridge",
+          "pitch": 43,
+          "levels": [
+            [
+              6.796045,
+              1,
+              15600
+            ],
+            [
+              15.386223,
+              1,
+              15600
+            ],
+            [
+              24.804754,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "bridge",
+          "pitch": 57,
+          "levels": [
+            [
+              6.522351,
+              1,
+              15600
+            ],
+            [
+              14.766582,
+              1,
+              15600
+            ],
+            [
+              23.805807,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Veena": {
+      "id": "Veena",
+      "family": "Indian",
+      "role": "hook",
+      "range": [
+        48,
+        76
+      ],
+      "techniques": [
+        "pluck",
+        "meend",
+        "gamaka"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing",
+        "bend"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "85d628a48db726438e0ce70f00c276663d3454d088759cd75d48a92f452eb981",
+      "cases": [
+        {
+          "action": "pluck",
+          "pitch": 48,
+          "levels": [
+            [
+              3.902731,
+              1,
+              15600
+            ],
+            [
+              8.835771,
+              1,
+              15600
+            ],
+            [
+              14.244505,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 76,
+          "levels": [
+            [
+              3.46448,
+              1,
+              15600
+            ],
+            [
+              7.843571,
+              1,
+              15600
+            ],
+            [
+              12.64494,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "meend",
+          "pitch": 48,
+          "levels": [
+            [
+              3.908065,
+              1,
+              15600
+            ],
+            [
+              8.847848,
+              1,
+              15600
+            ],
+            [
+              14.263974,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "meend",
+          "pitch": 76,
+          "levels": [
+            [
+              3.459393,
+              1,
+              15600
+            ],
+            [
+              7.832054,
+              1,
+              15600
+            ],
+            [
+              12.626372,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "gamaka",
+          "pitch": 48,
+          "levels": [
+            [
+              3.908065,
+              1,
+              15600
+            ],
+            [
+              8.847848,
+              1,
+              15600
+            ],
+            [
+              14.263974,
+              1,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "gamaka",
+          "pitch": 76,
+          "levels": [
+            [
+              3.459393,
+              1,
+              15600
+            ],
+            [
+              7.832054,
+              1,
+              15600
+            ],
+            [
+              12.626372,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "regional hypothesis"
+    },
+    "Atmos": {
+      "id": "Atmos",
+      "family": "fx",
+      "role": "bed",
+      "range": [
+        45,
+        62
+      ],
+      "techniques": [
+        "haze"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "b73e862c70c38b9dc4a7b6dc6c59b4c14b4ced8c6d80f4989f0e7f7ea0379572",
+      "cases": [
+        {
+          "action": "haze",
+          "pitch": 45,
+          "levels": [
+            [
+              1.389334,
+              23,
+              15600
+            ],
+            [
+              3.145448,
+              18,
+              15600
+            ],
+            [
+              5.070904,
+              12,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "haze",
+          "pitch": 62,
+          "levels": [
+            [
+              1.397092,
+              23,
+              15600
+            ],
+            [
+              3.163012,
+              17,
+              15600
+            ],
+            [
+              5.09922,
+              14,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Grit": {
+      "id": "Grit",
+      "family": "electronic",
+      "role": "motor",
+      "range": [
+        36,
+        59
+      ],
+      "techniques": [
+        "drive"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "a4f9ecbaff1ba467763de162cd79f7140a16f25c32e308addae9a638560229a7",
+      "cases": [
+        {
+          "action": "drive",
+          "pitch": 36,
+          "levels": [
+            [
+              5.759123,
+              3,
+              15600
+            ],
+            [
+              13.038638,
+              3,
+              15600
+            ],
+            [
+              21.020117,
+              2,
+              15600
+            ]
+          ]
+        },
+        {
+          "action": "drive",
+          "pitch": 59,
+          "levels": [
+            [
+              5.768162,
+              2,
+              15600
+            ],
+            [
+              13.059097,
+              2,
+              15600
+            ],
+            [
+              21.053102,
+              2,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Rise": {
+      "id": "Rise",
+      "family": "fx",
+      "role": "lift",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "riser"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "3e5590deeb23762d48bbf9cc1f157bcf602af9a809e89e3b7381759d6d2c2e12",
+      "cases": [
+        {
+          "action": "riser",
+          "pitch": 60,
+          "levels": [
+            [
+              0.642501,
+              294,
+              15600
+            ],
+            [
+              1.454621,
+              230,
+              15600
+            ],
+            [
+              2.345053,
+              187,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Drop": {
+      "id": "Drop",
+      "family": "fx",
+      "role": "lift",
+      "range": [
+        36,
+        36
+      ],
+      "techniques": [
+        "drop"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "bbcec12ed9616e98ca72212e2ae42d3f9a4f6577ad5e9c77a033c33b4a7ad185",
+      "cases": [
+        {
+          "action": "drop",
+          "pitch": 36,
+          "levels": [
+            [
+              3.619359,
+              1,
+              15600
+            ],
+            [
+              8.194219,
+              1,
+              15600
+            ],
+            [
+              13.210231,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Swell": {
+      "id": "Swell",
+      "family": "fx",
+      "role": "lift",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "swell"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "d9c20b3c4c4f301139230abda2aaacea1d1d5f7be845107fef78c3f77e9238e7",
+      "cases": [
+        {
+          "action": "swell",
+          "pitch": 60,
+          "levels": [
+            [
+              1.396227,
+              19,
+              15600
+            ],
+            [
+              3.161054,
+              12,
+              15600
+            ],
+            [
+              5.096063,
+              12,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Whoosh": {
+      "id": "Whoosh",
+      "family": "fx",
+      "role": "lift",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "whoosh"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "57f78fc101635ccdc3023ed1cf29b338158dec0096b4e07d1e7abad75ca56313",
+      "cases": [
+        {
+          "action": "whoosh",
+          "pitch": 60,
+          "levels": [
+            [
+              0.989492,
+              996,
+              15600
+            ],
+            [
+              2.240207,
+              885,
+              15600
+            ],
+            [
+              3.611529,
+              862,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Impact": {
+      "id": "Impact",
+      "family": "fx",
+      "role": "lift",
+      "range": [
+        36,
+        36
+      ],
+      "techniques": [
+        "impact"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "0443d75cab5560ace67c3dd803e8dacae260036ce73024d89fcfd520a0c9bfcc",
+      "cases": [
+        {
+          "action": "impact",
+          "pitch": 36,
+          "levels": [
+            [
+              3.696886,
+              1,
+              15600
+            ],
+            [
+              8.369739,
+              1,
+              15600
+            ],
+            [
+              13.493194,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "CymbalFX": {
+      "id": "CymbalFX",
+      "family": "fx",
+      "role": "lift",
+      "range": [
+        72,
+        72
+      ],
+      "techniques": [
+        "metal"
+      ],
+      "effectors": [
+        "trigger"
+      ],
+      "backend": "synthesis",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "original",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "designed mono voice, no acoustic equivalence",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "9be23c1a8b3ab029bc50ccd0d9e89769ba125943fe90beafc1ac9c001e252b1d",
+      "cases": [
+        {
+          "action": "metal",
+          "pitch": 72,
+          "levels": [
+            [
+              1.6071,
+              1,
+              15600
+            ],
+            [
+              3.638469,
+              1,
+              15600
+            ],
+            [
+              5.865723,
+              1,
+              15600
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "studio design"
+    },
+    "Bass": {
+      "id": "Bass",
+      "family": "strings",
+      "role": "anchor",
+      "range": [
+        28,
+        46
+      ],
+      "techniques": [
+        "long",
+        "pluck",
+        "short",
+        "tremolo"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e3776725870f08234fe7b75cba58e8b84d003c4510bc85277fa1fbf4026f99e5",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 28,
+          "levels": [
+            [
+              2.801898,
+              4,
+              22560
+            ],
+            [
+              5.246995,
+              7,
+              22560
+            ],
+            [
+              7.955513,
+              2,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 46,
+          "levels": [
+            [
+              2.730062,
+              1,
+              22560
+            ],
+            [
+              5.0961,
+              1,
+              22560
+            ],
+            [
+              11.323363,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 28,
+          "levels": [
+            [
+              2.632772,
+              1,
+              22560
+            ],
+            [
+              5.960586,
+              1,
+              22560
+            ],
+            [
+              9.609303,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 46,
+          "levels": [
+            [
+              3.539062,
+              2,
+              22560
+            ],
+            [
+              8.012424,
+              2,
+              22560
+            ],
+            [
+              12.917155,
+              2,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 28,
+          "levels": [
+            [
+              2.834492,
+              7,
+              22560
+            ],
+            [
+              4.307188,
+              1,
+              22560
+            ],
+            [
+              7.86584,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 46,
+          "levels": [
+            [
+              2.603409,
+              3,
+              22560
+            ],
+            [
+              2.326492,
+              3,
+              22560
+            ],
+            [
+              9.314353,
+              4,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tremolo",
+          "pitch": 28,
+          "levels": [
+            [
+              2.083711,
+              8,
+              22560
+            ],
+            [
+              4.414574,
+              1,
+              22560
+            ],
+            [
+              13.039681,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tremolo",
+          "pitch": 46,
+          "levels": [
+            [
+              2.989986,
+              1,
+              22560
+            ],
+            [
+              6.769318,
+              1,
+              22560
+            ],
+            [
+              10.913094,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Bassoon": {
+      "id": "Bassoon",
+      "family": "winds",
+      "role": "counter",
+      "range": [
+        36,
+        60
+      ],
+      "techniques": [
+        "long",
+        "short"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e444a4923435bf2daedecb6a8a8e112001d41fdf291d38563326d9df6e3aef35",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 36,
+          "levels": [
+            [
+              2.589577,
+              1,
+              22560
+            ],
+            [
+              3.818227,
+              1,
+              22560
+            ],
+            [
+              10.45508,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 60,
+          "levels": [
+            [
+              2.246129,
+              2,
+              22560
+            ],
+            [
+              5.126465,
+              1,
+              22560
+            ],
+            [
+              12.883574,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 36,
+          "levels": [
+            [
+              3.229344,
+              1,
+              22560
+            ],
+            [
+              5.825755,
+              1,
+              22560
+            ],
+            [
+              11.379951,
+              6,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 60,
+          "levels": [
+            [
+              2.280114,
+              2,
+              22560
+            ],
+            [
+              3.367768,
+              1,
+              22560
+            ],
+            [
+              11.137353,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Bells": {
+      "id": "Bells",
+      "family": "percussion",
+      "role": "color",
+      "range": [
+        60,
+        77
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "3a49b5831b9c3ce787f4a24324f071c2249d2c99ff6f6a6ea5d1b2a8c2616d8a",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 60,
+          "levels": [
+            [
+              2.167974,
+              5,
+              38400
+            ],
+            [
+              4.908286,
+              3,
+              38400
+            ],
+            [
+              7.912848,
+              2,
+              38400
+            ]
+          ]
+        },
+        {
+          "action": "hit",
+          "pitch": 77,
+          "levels": [
+            [
+              2.320835,
+              4,
+              38400
+            ],
+            [
+              5.254362,
+              3,
+              38400
+            ],
+            [
+              8.470771,
+              2,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "BigDrum": {
+      "id": "BigDrum",
+      "family": "percussion",
+      "role": "pulse",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "bfdd384350a69ce052845d0f6b819847110466f4ed59643d08478ae281b68d8a",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 60,
+          "levels": [
+            [
+              1.845775,
+              3,
+              38400
+            ],
+            [
+              4.178829,
+              2,
+              38400
+            ],
+            [
+              6.220158,
+              5,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Cello": {
+      "id": "Cello",
+      "family": "strings",
+      "role": "bed",
+      "range": [
+        40,
+        62
+      ],
+      "techniques": [
+        "long",
+        "pluck",
+        "short",
+        "tremolo"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "cb1cb3aac6b9a309a1c30dfdc7d165e8568030688c6b18ac9bba5a60ec10839a",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 40,
+          "levels": [
+            [
+              0.874847,
+              1,
+              22560
+            ],
+            [
+              3.117316,
+              1,
+              22560
+            ],
+            [
+              9.667865,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 62,
+          "levels": [
+            [
+              1.740788,
+              1,
+              22560
+            ],
+            [
+              3.800704,
+              1,
+              22560
+            ],
+            [
+              7.775527,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 40,
+          "levels": [
+            [
+              2.31539,
+              1,
+              22560
+            ],
+            [
+              5.242037,
+              1,
+              22560
+            ],
+            [
+              8.450899,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 62,
+          "levels": [
+            [
+              2.498553,
+              1,
+              22560
+            ],
+            [
+              5.656715,
+              1,
+              22560
+            ],
+            [
+              9.119422,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 40,
+          "levels": [
+            [
+              2.963893,
+              2,
+              22560
+            ],
+            [
+              3.867158,
+              1,
+              22560
+            ],
+            [
+              9.654249,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 62,
+          "levels": [
+            [
+              2.17264,
+              1,
+              22560
+            ],
+            [
+              4.346684,
+              1,
+              22560
+            ],
+            [
+              8.305968,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tremolo",
+          "pitch": 40,
+          "levels": [
+            [
+              2.299714,
+              1,
+              22560
+            ],
+            [
+              5.206545,
+              1,
+              22560
+            ],
+            [
+              8.393683,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tremolo",
+          "pitch": 62,
+          "levels": [
+            [
+              2.453073,
+              6,
+              22560
+            ],
+            [
+              5.55375,
+              4,
+              22560
+            ],
+            [
+              8.953425,
+              4,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Clarinet": {
+      "id": "Clarinet",
+      "family": "winds",
+      "role": "hook",
+      "range": [
+        55,
+        76
+      ],
+      "techniques": [
+        "long",
+        "short"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e06f2fb0b439c2fb583139e0ae0df45a532525748b90ab77a4a0f39b7fb5fdb2",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 55,
+          "levels": [
+            [
+              3.529845,
+              6,
+              22560
+            ],
+            [
+              5.255236,
+              1,
+              22560
+            ],
+            [
+              8.699602,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 76,
+          "levels": [
+            [
+              3.85263,
+              1,
+              22560
+            ],
+            [
+              7.132048,
+              1,
+              22560
+            ],
+            [
+              11.278771,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 55,
+          "levels": [
+            [
+              2.380985,
+              1,
+              22560
+            ],
+            [
+              2.741186,
+              1,
+              22560
+            ],
+            [
+              6.43447,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 76,
+          "levels": [
+            [
+              1.582234,
+              2,
+              22560
+            ],
+            [
+              2.886008,
+              1,
+              22560
+            ],
+            [
+              5.037838,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Claves": {
+      "id": "Claves",
+      "family": "percussion",
+      "role": "pulse",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "cff1001f6795384767e08612cf620e1ac98d8b841121c5bb0d788c3452c790a0",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 60,
+          "levels": [
+            [
+              0.683531,
+              6,
+              38400
+            ],
+            [
+              1.547512,
+              5,
+              38400
+            ],
+            [
+              1.375466,
+              3,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Crash": {
+      "id": "Crash",
+      "family": "percussion",
+      "role": "lift",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "4c789ac2e83f9715497862367d693bf47b5fdeddc20c93656e1f81b175069fca",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 60,
+          "levels": [
+            [
+              1.219936,
+              2,
+              38400
+            ],
+            [
+              2.761931,
+              1,
+              38400
+            ],
+            [
+              3.002838,
+              1,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Flute": {
+      "id": "Flute",
+      "family": "winds",
+      "role": "hook",
+      "range": [
+        60,
+        84
+      ],
+      "techniques": [
+        "long",
+        "short"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "2da0a262f2e1a4c251eeaed33586bca8a9e4ee543d45bcc555d81abb2f47d0e9",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 60,
+          "levels": [
+            [
+              2.874835,
+              1,
+              22560
+            ],
+            [
+              3.378887,
+              1,
+              22560
+            ],
+            [
+              6.408409,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 84,
+          "levels": [
+            [
+              4.137973,
+              1,
+              22560
+            ],
+            [
+              7.774084,
+              1,
+              22560
+            ],
+            [
+              13.011037,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 60,
+          "levels": [
+            [
+              2.120574,
+              1,
+              22560
+            ],
+            [
+              4.182136,
+              1,
+              22560
+            ],
+            [
+              9.243958,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 84,
+          "levels": [
+            [
+              1.441046,
+              1,
+              22560
+            ],
+            [
+              3.234939,
+              1,
+              22560
+            ],
+            [
+              7.354857,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Gong": {
+      "id": "Gong",
+      "family": "percussion",
+      "role": "lift",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "b7d7a02d329394d8f5d2791a2733302089f2ad57866cfef9293a6d131e13750b",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 60,
+          "levels": [
+            [
+              3.184744,
+              2,
+              38400
+            ],
+            [
+              7.21025,
+              1,
+              38400
+            ],
+            [
+              11.623936,
+              1,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Harp": {
+      "id": "Harp",
+      "family": "strings",
+      "role": "bed",
+      "range": [
+        43,
+        78
+      ],
+      "techniques": [
+        "pluck"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "dc79fdcf351647aceb7fe114cb434b079c8cf879bbf04a85f73e9e978093c289",
+      "cases": [
+        {
+          "action": "pluck",
+          "pitch": 43,
+          "levels": [
+            [
+              2.766382,
+              2,
+              22560
+            ],
+            [
+              6.26308,
+              1,
+              22560
+            ],
+            [
+              10.096965,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 78,
+          "levels": [
+            [
+              1.526364,
+              4,
+              22560
+            ],
+            [
+              3.455684,
+              3,
+              22560
+            ],
+            [
+              5.571049,
+              2,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Horn": {
+      "id": "Horn",
+      "family": "brass",
+      "role": "hook",
+      "range": [
+        46,
+        65
+      ],
+      "techniques": [
+        "long",
+        "short"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "006a9164d9a208a579bb638ab2a4053e0402be826ec9820089b7320ef4a52195",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 46,
+          "levels": [
+            [
+              2.448981,
+              4,
+              22560
+            ],
+            [
+              4.811421,
+              1,
+              22560
+            ],
+            [
+              11.053907,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 65,
+          "levels": [
+            [
+              3.733662,
+              1,
+              22560
+            ],
+            [
+              5.16307,
+              1,
+              22560
+            ],
+            [
+              13.638325,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 46,
+          "levels": [
+            [
+              2.216127,
+              4,
+              22560
+            ],
+            [
+              4.070881,
+              1,
+              22560
+            ],
+            [
+              9.150985,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 65,
+          "levels": [
+            [
+              2.281497,
+              1,
+              22560
+            ],
+            [
+              4.988141,
+              1,
+              22560
+            ],
+            [
+              9.405908,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Oboe": {
+      "id": "Oboe",
+      "family": "winds",
+      "role": "hook",
+      "range": [
+        60,
+        78
+      ],
+      "techniques": [
+        "long",
+        "short"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "2d18b94194678d4fffc6a224d4c8cca87491f842bd6e4b4117f22cd8b869e578",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 60,
+          "levels": [
+            [
+              2.496525,
+              1,
+              22560
+            ],
+            [
+              4.3884,
+              1,
+              22560
+            ],
+            [
+              10.381823,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 78,
+          "levels": [
+            [
+              1.757811,
+              1,
+              22560
+            ],
+            [
+              3.420659,
+              1,
+              22560
+            ],
+            [
+              10.211326,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 60,
+          "levels": [
+            [
+              3.056018,
+              1,
+              22560
+            ],
+            [
+              4.660232,
+              1,
+              22560
+            ],
+            [
+              10.553938,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 78,
+          "levels": [
+            [
+              1.754493,
+              2,
+              22560
+            ],
+            [
+              3.306682,
+              1,
+              22560
+            ],
+            [
+              10.913964,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Snare": {
+      "id": "Snare",
+      "family": "percussion",
+      "role": "pulse",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "2354247c028ebb249ab321f3d4d316cf172c34e336e2a198756d2f95e3bbf597",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 60,
+          "levels": [
+            [
+              1.172115,
+              2,
+              38400
+            ],
+            [
+              2.653666,
+              1,
+              38400
+            ],
+            [
+              3.825653,
+              2,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Tambourine": {
+      "id": "Tambourine",
+      "family": "percussion",
+      "role": "pulse",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e9f40572ac53c628c633fbde07754430523faa7488d1cbe0a467358f6e9c034a",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 60,
+          "levels": [
+            [
+              1.167269,
+              9,
+              38400
+            ],
+            [
+              2.642695,
+              9,
+              38400
+            ],
+            [
+              4.260395,
+              8,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Timpani": {
+      "id": "Timpani",
+      "family": "percussion",
+      "role": "pulse",
+      "range": [
+        34,
+        52
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "93a6333f96c2ba871820288da4611c0f9bb18e0dc004ca593d576d3fd0156021",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 34,
+          "levels": [
+            [
+              2.191001,
+              17,
+              38400
+            ],
+            [
+              4.96042,
+              13,
+              38400
+            ],
+            [
+              7.996892,
+              13,
+              38400
+            ]
+          ]
+        },
+        {
+          "action": "hit",
+          "pitch": 52,
+          "levels": [
+            [
+              1.42116,
+              5,
+              38400
+            ],
+            [
+              3.217503,
+              4,
+              38400
+            ],
+            [
+              5.187067,
+              3,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Triangle": {
+      "id": "Triangle",
+      "family": "percussion",
+      "role": "pulse",
+      "range": [
+        60,
+        60
+      ],
+      "techniques": [
+        "hit"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 38,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "fixed resonance",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "b78b30da5a509a9ac52ba92e89957e70d1850979317a7a26bf6ee920f6b66f6d",
+      "cases": [
+        {
+          "action": "hit",
+          "pitch": 60,
+          "levels": [
+            [
+              0.625604,
+              5,
+              38400
+            ],
+            [
+              1.416366,
+              3,
+              38400
+            ],
+            [
+              3.114659,
+              2,
+              38400
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Trombone": {
+      "id": "Trombone",
+      "family": "brass",
+      "role": "response",
+      "range": [
+        43,
+        62
+      ],
+      "techniques": [
+        "long",
+        "short"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e4d817e7d661d14651333e59fe14a763471699e6c49ebbc425cbbde9d330b245",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 43,
+          "levels": [
+            [
+              1.302744,
+              1,
+              22560
+            ],
+            [
+              1.945879,
+              3,
+              22560
+            ],
+            [
+              4.814315,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 62,
+          "levels": [
+            [
+              3.174584,
+              1,
+              22560
+            ],
+            [
+              3.44058,
+              1,
+              22560
+            ],
+            [
+              7.397443,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 43,
+          "levels": [
+            [
+              1.325507,
+              1,
+              22560
+            ],
+            [
+              1.779313,
+              1,
+              22560
+            ],
+            [
+              3.10367,
+              3,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 62,
+          "levels": [
+            [
+              1.552815,
+              1,
+              22560
+            ],
+            [
+              1.745964,
+              1,
+              22560
+            ],
+            [
+              3.165003,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Trumpet": {
+      "id": "Trumpet",
+      "family": "brass",
+      "role": "hook",
+      "range": [
+        58,
+        74
+      ],
+      "techniques": [
+        "long",
+        "short"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "7a03f9fbea7737499492ac1b4e71a21777a116101107940d5821b088ddf0d484",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 58,
+          "levels": [
+            [
+              2.135704,
+              1,
+              22560
+            ],
+            [
+              2.927097,
+              1,
+              22560
+            ],
+            [
+              5.541749,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 74,
+          "levels": [
+            [
+              2.171294,
+              1,
+              22560
+            ],
+            [
+              3.623592,
+              1,
+              22560
+            ],
+            [
+              7.152928,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 58,
+          "levels": [
+            [
+              1.317787,
+              1,
+              22560
+            ],
+            [
+              2.372584,
+              1,
+              22560
+            ],
+            [
+              5.711569,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 74,
+          "levels": [
+            [
+              1.573082,
+              1,
+              22560
+            ],
+            [
+              2.352241,
+              1,
+              22560
+            ],
+            [
+              5.17803,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Tuba": {
+      "id": "Tuba",
+      "family": "brass",
+      "role": "anchor",
+      "range": [
+        30,
+        48
+      ],
+      "techniques": [
+        "long",
+        "short"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "ba780eacf736f03c2a4cd477aa5012338da290b30e0de6269508b940c708d463",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 30,
+          "levels": [
+            [
+              2.612993,
+              1,
+              22560
+            ],
+            [
+              2.972794,
+              1,
+              22560
+            ],
+            [
+              5.69667,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 48,
+          "levels": [
+            [
+              3.210961,
+              1,
+              22560
+            ],
+            [
+              3.704637,
+              1,
+              22560
+            ],
+            [
+              8.784036,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 30,
+          "levels": [
+            [
+              2.037301,
+              2,
+              22560
+            ],
+            [
+              3.536714,
+              2,
+              22560
+            ],
+            [
+              5.14325,
+              2,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 48,
+          "levels": [
+            [
+              2.883616,
+              2,
+              22560
+            ],
+            [
+              4.124291,
+              1,
+              22560
+            ],
+            [
+              7.68107,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Upright": {
+      "id": "Upright",
+      "family": "keys",
+      "role": "anchor",
+      "range": [
+        37,
+        66
+      ],
+      "techniques": [
+        "key"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "e890906abd27d0e49a0ddae8c97764f7fd95b8cd99654824edbec8a5c32454c5",
+      "cases": [
+        {
+          "action": "key",
+          "pitch": 37,
+          "levels": [
+            [
+              2.88467,
+              1,
+              22560
+            ],
+            [
+              5.68347,
+              2,
+              22560
+            ],
+            [
+              9.490194,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "key",
+          "pitch": 66,
+          "levels": [
+            [
+              2.99867,
+              4,
+              22560
+            ],
+            [
+              3.753435,
+              1,
+              22560
+            ],
+            [
+              10.136485,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Viola": {
+      "id": "Viola",
+      "family": "strings",
+      "role": "bed",
+      "range": [
+        50,
+        72
+      ],
+      "techniques": [
+        "long",
+        "pluck",
+        "short",
+        "tremolo"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "ab44f7b93bbdc0ab933dc3631b97429d1e4177c331fc1bc254c694cbaecffa18",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 50,
+          "levels": [
+            [
+              0.335993,
+              1,
+              22560
+            ],
+            [
+              1.978962,
+              1,
+              22560
+            ],
+            [
+              5.767915,
+              2,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 72,
+          "levels": [
+            [
+              1.597655,
+              1,
+              22560
+            ],
+            [
+              3.288013,
+              1,
+              22560
+            ],
+            [
+              10.034554,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 50,
+          "levels": [
+            [
+              1.752721,
+              8,
+              22560
+            ],
+            [
+              3.968156,
+              3,
+              22560
+            ],
+            [
+              6.397226,
+              2,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 72,
+          "levels": [
+            [
+              1.381227,
+              14,
+              22560
+            ],
+            [
+              3.127093,
+              9,
+              22560
+            ],
+            [
+              5.041313,
+              4,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 50,
+          "levels": [
+            [
+              2.17544,
+              3,
+              22560
+            ],
+            [
+              3.865852,
+              2,
+              22560
+            ],
+            [
+              8.915405,
+              2,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 72,
+          "levels": [
+            [
+              1.442026,
+              4,
+              22560
+            ],
+            [
+              3.408779,
+              2,
+              22560
+            ],
+            [
+              7.981252,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tremolo",
+          "pitch": 50,
+          "levels": [
+            [
+              2.161291,
+              1,
+              22560
+            ],
+            [
+              4.893156,
+              1,
+              22560
+            ],
+            [
+              7.888456,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tremolo",
+          "pitch": 72,
+          "levels": [
+            [
+              2.002393,
+              1,
+              22560
+            ],
+            [
+              4.533412,
+              1,
+              22560
+            ],
+            [
+              7.308498,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    },
+    "Violin": {
+      "id": "Violin",
+      "family": "strings",
+      "role": "hook",
+      "range": [
+        56,
+        81
+      ],
+      "techniques": [
+        "long",
+        "pluck",
+        "short",
+        "tremolo"
+      ],
+      "effectors": [
+        "player"
+      ],
+      "backend": "sample",
+      "recoveryMs": 18,
+      "polyphony": 1,
+      "maxSeconds": 5,
+      "tuning": "A440",
+      "rights": "VSCO-CC0-440300901dfe9275fd84e0b7763af1f8443ae62e",
+      "controls": [
+        "velocity",
+        "cc11",
+        "timing"
+      ],
+      "limit": "finite sampled gestures, no true legato or independent release set",
+      "fidelity": "candidate, no practitioner or matched reference qualification",
+      "digest": "dbcba99e59623190eec8c3d1fbb89daf05a3f22c1a902efba37fdcf4f7cbd287",
+      "cases": [
+        {
+          "action": "long",
+          "pitch": 56,
+          "levels": [
+            [
+              0.381914,
+              1,
+              22560
+            ],
+            [
+              0.870983,
+              1,
+              22560
+            ],
+            [
+              2.494358,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "long",
+          "pitch": 81,
+          "levels": [
+            [
+              0.342626,
+              1,
+              22560
+            ],
+            [
+              1.6445,
+              1,
+              22560
+            ],
+            [
+              4.958189,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 56,
+          "levels": [
+            [
+              2.372369,
+              1,
+              22560
+            ],
+            [
+              5.371038,
+              1,
+              22560
+            ],
+            [
+              8.658866,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "pluck",
+          "pitch": 81,
+          "levels": [
+            [
+              1.557774,
+              2,
+              22560
+            ],
+            [
+              3.526797,
+              1,
+              22560
+            ],
+            [
+              5.685692,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 56,
+          "levels": [
+            [
+              1.75359,
+              1,
+              22560
+            ],
+            [
+              2.364776,
+              3,
+              22560
+            ],
+            [
+              7.229763,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "short",
+          "pitch": 81,
+          "levels": [
+            [
+              1.650292,
+              2,
+              22560
+            ],
+            [
+              2.712066,
+              1,
+              22560
+            ],
+            [
+              6.682568,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tremolo",
+          "pitch": 56,
+          "levels": [
+            [
+              2.05036,
+              1,
+              22560
+            ],
+            [
+              4.642008,
+              1,
+              22560
+            ],
+            [
+              7.483571,
+              1,
+              22560
+            ]
+          ]
+        },
+        {
+          "action": "tremolo",
+          "pitch": 81,
+          "levels": [
+            [
+              2.600836,
+              1,
+              22560
+            ],
+            [
+              5.888284,
+              1,
+              22560
+            ],
+            [
+              9.492741,
+              1,
+              22560
+            ]
+          ]
+        }
+      ],
+      "level": "L1 study",
+      "tradition": "concert study"
+    }
+  },
+  "bench": [
+    {
+      "workers": 1,
+      "mode": "cold decoded cache",
+      "wall": 0.6864472999986901,
+      "cpu": 0.671875,
+      "hash": "d1714555d231781576a35dba668c4d59e20c8d2a1c6084522400e0c8f72a1feb"
+    },
+    {
+      "workers": 1,
+      "mode": "repeat",
+      "wall": 0.43978320000132953,
+      "cpu": 0.453125,
+      "hash": "d1714555d231781576a35dba668c4d59e20c8d2a1c6084522400e0c8f72a1feb"
+    },
+    {
+      "workers": 2,
+      "mode": "cold decoded cache",
+      "wall": 0.45719110000027285,
+      "cpu": 0.765625,
+      "hash": "d1714555d231781576a35dba668c4d59e20c8d2a1c6084522400e0c8f72a1feb"
+    },
+    {
+      "workers": 2,
+      "mode": "repeat",
+      "wall": 0.2967320000007021,
+      "cpu": 0.5,
+      "hash": "d1714555d231781576a35dba668c4d59e20c8d2a1c6084522400e0c8f72a1feb"
+    },
+    {
+      "workers": 4,
+      "mode": "cold decoded cache",
+      "wall": 0.37854200000037963,
+      "cpu": 0.921875,
+      "hash": "d1714555d231781576a35dba668c4d59e20c8d2a1c6084522400e0c8f72a1feb"
+    },
+    {
+      "workers": 4,
+      "mode": "repeat",
+      "wall": 0.2822163000000728,
+      "cpu": 0.671875,
+      "hash": "d1714555d231781576a35dba668c4d59e20c8d2a1c6084522400e0c8f72a1feb"
+    }
+  ]
+}

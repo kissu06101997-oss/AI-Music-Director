@@ -130,3 +130,43 @@ def grid_cases():
 class Grooves(unittest.TestCase):
     def test_maps(self):
         self.assertEqual(len(set(grid_cases())), 48)
+
+
+class Players(unittest.TestCase):
+    def test_every_binding(self):
+        from studio.cine_voices import registry
+
+        for k, c in registry().items():
+            s = blank()
+            r = seat("S01", k, c["role"], c)
+            line = dict(part("S01"), instrument=k)
+            a, b = c["range"]
+            for tech in c["techniques"]:
+                n = note("test", pitch=a)
+                e = contact(n, r, c, tech, c["effectors"][0], 170)
+                for pitch in [a, b]:
+                    line["notes"] = [dict(n, sounding=pitch)]
+                    for rate in (44100, 48000):
+                        self.assertEqual(
+                            compile_line(s, line, r, c, [e], rate)[0]["end"], rate // 2
+                        )
+                for pitch in [a - 1, b + 1]:
+                    line["notes"] = [dict(n, sounding=pitch)]
+                    self.assertRaisesRegex(
+                        ValueError, "range", compile_line, s, line, r, c, [e]
+                    )
+                line["notes"] = [n, n]
+                self.assertRaisesRegex(
+                    ValueError, "capacity", compile_line, s, line, r, c, [e, e]
+                )
+                line["notes"] = [n]
+                self.assertRaisesRegex(
+                    ValueError,
+                    "technique",
+                    compile_line,
+                    s,
+                    line,
+                    r,
+                    c,
+                    [dict(e, gesture="missing")],
+                )

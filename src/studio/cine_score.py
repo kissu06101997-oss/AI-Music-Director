@@ -143,6 +143,14 @@ def write_line(plan, row, cap):
             notes.append((F(at), F(dur), deg, weight, act))
 
         accents = style["rhythm"]
+        if (
+            genre == "entrance"
+            and 24 <= i < 28
+            and name in ("Snare", "Lead", "Violin", "Kick")
+        ):
+            continue
+        if genre == "entrance" and 28 <= i < 31 and role == "cycle":
+            accents = list(range(15))
         if role == "cycle":
             if name == "Tabla":
                 for j in range(4):
@@ -155,7 +163,8 @@ def write_line(plan, row, cap):
                     )
             else:
                 pattern = [0, 4, 6, 8, 12, 14] if modal else accents + [15]
-                if genre == "panorama" and name == "Chenda":
+                cross = genre == "panorama" and name == "Chenda"
+                if cross:
                     for j, t in enumerate(groove(4, 6)):
                         add(t, F(1, 3), 0, 6 if j % 3 == 0 else -15)
                     pattern = []
@@ -165,7 +174,7 @@ def write_line(plan, row, cap):
                     pattern = sorted(set(pattern + [1, 5, 7, 9, 11, 13, 14]))
                 if i % 4 == 3 and not modal:
                     pattern = sorted(set(pattern + [13, 14, 15]))
-                for j in pattern:
+                for j in [] if cross else sorted(set(pattern)):
                     action = options[
                         0
                         if j in (0, 6, 12)
@@ -213,7 +222,13 @@ def write_line(plan, row, cap):
                 if not last:
                     add(2, F(3, 2), root + (0 if modal else 4), -12)
             else:
-                for j in [0, 6, 10] if i % 2 == 0 else [0, 4, 12]:
+                for j in (
+                    [0, (5 + i % 4), 13]
+                    if genre == "suspense"
+                    else [0, 6, 10]
+                    if i % 2 == 0
+                    else [0, 4, 12]
+                ):
                     add(F(j, 4), F(3, 4), root, -3)
         elif role == "motor":
             grid = groove(4, 8, genre == "dance" and i % 4 == 2)

@@ -19,10 +19,10 @@ Follow the [approved milestones](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.
 - [x] M1 Validated seat, permission, migration and contact primitives. 11 tests passed. Full service wiring follows — seat, policy and provenance contracts
 - [x] M2 Two competing plans per intent, style and source controls tested — evidence and alternative plans
 - [x] M3 48 maps and legacy R03/R07 tested. Full ensemble validation follows — time, grooves and score projection
-- [ ] M4 existing instruments and mapping tests
-- [ ] M5 regional acoustics and electronics
-- [ ] M6 orchestral expansion
-- [ ] M7 catalogue and qualification
+- [x] M4 R08 repeated. Tuning and release holds retained — existing instruments and mapping tests
+- [x] M5 Original percussion and synth studies only. Authentic regional qualification blocked — regional acoustics and electronics
+- [x] M6 23 sampler mappings tested. Legato and acoustic sign-off pending — orchestral expansion
+- [x] M7 107 catalogue entries tracked separately from 62 tested voice mappings. Human vocals blocked — catalogue and qualification
 - [ ] M8 section freeze, review and restoration
 - [ ] M9 T01 then T02–T15
 - [ ] M10 regression and owner handoff
