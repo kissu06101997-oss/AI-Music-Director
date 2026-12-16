@@ -55,3 +55,5 @@ Checklist in execution order: M0 baseline → M1 direction → M2 reference revi
 - [x] M0 main matched 997ebca, [CI](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49770765863) 6/6, 54 tests in 29.329 s including denied export, CLI demo and [16 patch/rate recalls](../validation/R08_PHASE6.json) passed. No new hardware qualification.
 
 - [x] M1 typed proposals, 21 roles, lease isolation and keyed replay. Eight Director and queue tests passed. Next connect research and players.
+
+- [x] M2 local descriptor extraction and R04 screen. Ten transpositions found, zero unrelated flags. Reference-bearing projects require review before printing.
