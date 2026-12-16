@@ -31,6 +31,15 @@ def evidence():
 
 
 class Listening(unittest.TestCase):
+    def test_review_order(self):
+        from tests.review_lab import order
+
+        for seed in range(20):
+            trials = order(random.Random(seed))
+            self.assertEqual(len(trials), 5)
+            self.assertEqual({i for i, swap in trials}, set(range(4)))
+            self.assertTrue(all(swap in (0, 1) for _, swap in trials))
+
     def test_twelve(self):
         self.assertEqual(len(evidence()["results"]), 12)
         self.assertEqual(diagnose([float("nan")], [0])[0]["kind"], "invalid")

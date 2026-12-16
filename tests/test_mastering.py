@@ -3,8 +3,8 @@ import unittest
 from studio.mastering import PROFILE, TOOLS, gate
 
 
-def corruptions():
-    good = {
+def corruptions(good=None, check=gate):
+    good = good or {
         "profile": PROFILE,
         "tools": TOOLS,
         "rights": True,
@@ -40,7 +40,7 @@ def corruptions():
         "truePeakDBTP": -0.9,
     }.items():
         try:
-            gate(dict(good, **{name: value}))
+            check(dict(good, **{name: value}))
         except ValueError:
             rejected.append(name)
         else:

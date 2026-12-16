@@ -1,0 +1,27 @@
+{
+  "scope": "synthetic decisions in copy only",
+  "staleRejected": true,
+  "deniedFiles": 0,
+  "retained": [
+    "rejected",
+    "approved"
+  ],
+  "blockedQCExports": [
+    "profile",
+    "tools",
+    "rights",
+    "provenance",
+    "frames",
+    "container",
+    "dropouts",
+    "origin",
+    "complete",
+    "invalid",
+    "peak",
+    "residualPeakDB",
+    "integratedLUFS",
+    "truePeakDBTP"
+  ],
+  "approvedPositiveControl": true,
+  "source": "fb248f92986344dc912f9dd473646229"
+}

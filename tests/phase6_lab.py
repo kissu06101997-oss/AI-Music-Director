@@ -194,6 +194,25 @@ def approval_fixture(p, old, new):
             },
         )
         test.approve(b, review_scope(test, b))
+        # Inject a damaged QC record after authorization, before publication.
+        from unittest.mock import patch
+
+        ref = test.snapshot(b)["artifacts"]["master.finish"]
+        good = read_json(test, ref)["qc"]
+
+        def probe(broken):
+            def changed(project, digest):
+                data = read_json(project, digest)
+                return dict(data, qc=broken) if digest == ref else data
+
+            with patch("studio.production.read_json", changed):
+                try:
+                    export_candidate(test, b)
+                finally:
+                    assert not (test.path / "exports").exists()
+
+        rejected = corruptions(good, probe)
+        assert len(rejected) == 14
         assert (
             sha(Path(export_candidate(test, b)) / "Master.wav")
             == candidate(test, b)["finish"]["master"]
@@ -206,6 +225,7 @@ def approval_fixture(p, old, new):
             "scope": "synthetic decisions in copy only",
             "staleRejected": True,
             "deniedFiles": 0,
+            "blockedQCExports": rejected,
             "retained": decisions,
         }
 

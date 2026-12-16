@@ -1,0 +1,513 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.4",
+  "scope": "local regression against 19b8865 plus panel and export tests, no physical or human approvals",
+  "seconds": 37.19,
+  "passed": [
+    "test_closed_and_migration (tests.test_audio.ContractTests.test_closed_and_migration)",
+    "test_discovery (tests.test_audio.ContractTests.test_discovery)",
+    "test_replay (tests.test_audio.ContractTests.test_replay)",
+    "test_approval_bound_to_revision_and_patch (tests.test_audio_engine.EngineTests.test_approval_bound_to_revision_and_patch)",
+    "test_bad_audio_no_publication (tests.test_audio_engine.EngineTests.test_bad_audio_no_publication)",
+    "test_blocks (tests.test_audio_engine.EngineTests.test_blocks)",
+    "test_impulses (tests.test_audio_engine.EngineTests.test_impulses)",
+    "test_publish_reopen_and_guards (tests.test_audio_engine.EngineTests.test_publish_reopen_and_guards)",
+    "test_missing_bank (tests.test_audio_piano.PianoTests.test_missing_bank)",
+    "test_external_xml (tests.test_boundaries.Boundaries.test_external_xml)",
+    "test_invariants (tests.test_boundaries.Boundaries.test_invariants)",
+    "test_midi_external (tests.test_boundaries.Boundaries.test_midi_external)",
+    "test_quantization_and_range (tests.test_boundaries.Boundaries.test_quantization_and_range)",
+    "test_tradition_retention (tests.test_boundaries.Boundaries.test_tradition_retention)",
+    "test_cli (tests.test_cli.CLI.test_cli)",
+    "test_demo (tests.test_cli.CLI.test_demo)",
+    "test_secret (tests.test_cli.CLI.test_secret)",
+    "test_native (tests.test_console.BusPrint.test_native)",
+    "test_routing (tests.test_console.Desk.test_routing)",
+    "test_clock (tests.test_contracts.Contracts.test_clock)",
+    "test_matrix (tests.test_contracts.Contracts.test_matrix)",
+    "test_r03 (tests.test_corpus.Corpus.test_r03)",
+    "test_adapter (tests.test_director.Direction.test_adapter)",
+    "test_closed (tests.test_director.Direction.test_closed)",
+    "test_plan (tests.test_director.Direction.test_plan)",
+    "test_recovery (tests.test_director.Direction.test_recovery)",
+    "test_approval (tests.test_jobs.Jobs.test_approval)",
+    "test_cancel (tests.test_jobs.Jobs.test_cancel)",
+    "test_graph (tests.test_jobs.Jobs.test_graph)",
+    "test_retry (tests.test_jobs.Jobs.test_retry)",
+    "test_worker_death (tests.test_jobs.Jobs.test_worker_death)",
+    "test_review_order (tests.test_listening.Listening.test_review_order)",
+    "test_twelve (tests.test_listening.Listening.test_twelve)",
+    "test_hard_stops (tests.test_mastering.Delivery.test_hard_stops)",
+    "test_bad_notes (tests.test_music.Music.test_bad_notes)",
+    "test_maps (tests.test_music.Music.test_maps)",
+    "test_migration (tests.test_music.Music.test_migration)",
+    "test_profiles (tests.test_music.Music.test_profiles)",
+    "test_music_cli (tests.test_musical_cli.Console.test_music_cli)",
+    "test_cleanup (tests.test_performance.Performance.test_cleanup)",
+    "test_dense_serialized_events (tests.test_performance.Performance.test_dense_serialized_events)",
+    "test_exhaustion (tests.test_performance.Performance.test_exhaustion)",
+    "test_smf (tests.test_performance.Performance.test_smf)",
+    "test_swap (tests.test_performance.Performance.test_swap)",
+    "test_disposition (tests.test_players.Ensemble.test_disposition)",
+    "test_ensemble (tests.test_players.Ensemble.test_ensemble)",
+    "test_breath_and_bow (tests.test_players.Technique.test_breath_and_bow)",
+    "test_swara_and_cycle (tests.test_players.Technique.test_swara_and_cycle)",
+    "test_missing_accent_before_dispatch (tests.test_qualification.Qualification.test_missing_accent_before_dispatch)",
+    "test_strokes (tests.test_qualification.Qualification.test_strokes)",
+    "test_studies (tests.test_qualification.Qualification.test_studies)",
+    "test_event_collision (tests.test_recovery.Recovery.test_event_collision)",
+    "test_first_publication (tests.test_recovery.Recovery.test_first_publication)",
+    "test_link (tests.test_recovery.Recovery.test_link)",
+    "test_nested (tests.test_recovery.Recovery.test_nested)",
+    "test_offline (tests.test_recovery.Recovery.test_offline)",
+    "test_scoped_edit_and_replay (tests.test_recovery.Recovery.test_scoped_edit_and_replay)",
+    "test_stale_result (tests.test_recovery.Recovery.test_stale_result)",
+    "test_unauthorized (tests.test_recovery.Recovery.test_unauthorized)",
+    "test_crash (tests.test_store.Store.test_crash)",
+    "test_events (tests.test_store.Store.test_events)",
+    "test_grants (tests.test_store.Store.test_grants)",
+    "test_revisions (tests.test_store.Store.test_revisions)",
+    "test_rights (tests.test_store.Store.test_rights)",
+    "test_r07 (tests.test_stress.Safety.test_r07)",
+    "test_permission (tests.test_style.Research.test_permission)",
+    "test_quotes (tests.test_style.Research.test_quotes)",
+    "test_basic (tests.test_xml.Notation.test_basic)",
+    "test_errors (tests.test_xml.Notation.test_errors)"
+  ],
+  "instruments": [
+    {
+      "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+      "block": 128,
+      "controllerExits": 0,
+      "crash": "worker exit 77",
+      "distinctControls": true,
+      "endPeak": 0.0,
+      "exactRestore": true,
+      "format": "VST3",
+      "hang": "deadline or output budget",
+      "host": "11cc8a52eee9e0786c1b7b718ec0e88e3b1f9bb2baf3e7d1c7db3b46dd46e796",
+      "identity": "2046504473616c6331356b43644d6941",
+      "machine": "AMD64",
+      "monoChord": {
+        "A4": 0.05770370853276048,
+        "E5": 3.023734301663314e-06
+      },
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": {
+        "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+        "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+        "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+        "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+        "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+        "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+      },
+      "peak": 0.1440536379814148,
+      "plugin": "535a83196401724df3d32d42747b00a71d57cba2da3958894ef4d3baef93eab1",
+      "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+      "printChord": {
+        "A4": 0.05770210960866308,
+        "E5": 0.05098513820886973
+      },
+      "rate": 44100,
+      "tailPeak": 0.012262190692126751
+    },
+    {
+      "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+      "block": 256,
+      "controllerExits": 0,
+      "crash": "worker exit 77",
+      "distinctControls": true,
+      "endPeak": 0.0,
+      "exactRestore": true,
+      "format": "VST3",
+      "hang": "deadline or output budget",
+      "host": "11cc8a52eee9e0786c1b7b718ec0e88e3b1f9bb2baf3e7d1c7db3b46dd46e796",
+      "identity": "2046504473616c6331356b43644d6941",
+      "machine": "AMD64",
+      "monoChord": {
+        "A4": 0.05783302260691188,
+        "E5": 4.714971272746632e-06
+      },
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": {
+        "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+        "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+        "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+        "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+        "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+        "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+      },
+      "peak": 0.14265355467796326,
+      "plugin": "535a83196401724df3d32d42747b00a71d57cba2da3958894ef4d3baef93eab1",
+      "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+      "printChord": {
+        "A4": 0.057834780098773325,
+        "E5": 0.05087464665147689
+      },
+      "rate": 44100,
+      "tailPeak": 0.012493331916630268
+    },
+    {
+      "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+      "block": 128,
+      "controllerExits": 0,
+      "crash": "worker exit 77",
+      "distinctControls": true,
+      "endPeak": 0.0,
+      "exactRestore": true,
+      "format": "VST3",
+      "hang": "deadline or output budget",
+      "host": "11cc8a52eee9e0786c1b7b718ec0e88e3b1f9bb2baf3e7d1c7db3b46dd46e796",
+      "identity": "2046504473616c6331356b43644d6941",
+      "machine": "AMD64",
+      "monoChord": {
+        "A4": 0.05769325142168848,
+        "E5": 2.233741625631165e-06
+      },
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": {
+        "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+        "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+        "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+        "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+        "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+        "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+      },
+      "peak": 0.12949350476264954,
+      "plugin": "535a83196401724df3d32d42747b00a71d57cba2da3958894ef4d3baef93eab1",
+      "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+      "printChord": {
+        "A4": 0.05769618501585098,
+        "E5": 0.050904527928251994
+      },
+      "rate": 48000,
+      "tailPeak": 0.01274043694138527
+    },
+    {
+      "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+      "block": 256,
+      "controllerExits": 0,
+      "crash": "worker exit 77",
+      "distinctControls": true,
+      "endPeak": 0.0,
+      "exactRestore": true,
+      "format": "VST3",
+      "hang": "deadline or output budget",
+      "host": "11cc8a52eee9e0786c1b7b718ec0e88e3b1f9bb2baf3e7d1c7db3b46dd46e796",
+      "identity": "2046504473616c6331356b43644d6941",
+      "machine": "AMD64",
+      "monoChord": {
+        "A4": 0.057811827905182724,
+        "E5": 3.628983426416647e-06
+      },
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": {
+        "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+        "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+        "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+        "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+        "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+        "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+      },
+      "peak": 0.1451273262500763,
+      "plugin": "535a83196401724df3d32d42747b00a71d57cba2da3958894ef4d3baef93eab1",
+      "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+      "printChord": {
+        "A4": 0.057813749355319397,
+        "E5": 0.050905740236312405
+      },
+      "rate": 48000,
+      "tailPeak": 0.010810904204845428
+    },
+    {
+      "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+      "block": 128,
+      "controllerExits": 0,
+      "crash": "worker exit 77",
+      "distinctControls": true,
+      "endPeak": 0.0,
+      "exactRestore": true,
+      "format": "CLAP",
+      "hang": "deadline or output budget",
+      "host": "11cc8a52eee9e0786c1b7b718ec0e88e3b1f9bb2baf3e7d1c7db3b46dd46e796",
+      "identity": "studio.courtyard.keys",
+      "machine": "AMD64",
+      "monoChord": {
+        "A4": 0.05770370853276048,
+        "E5": 3.023734301663314e-06
+      },
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": {
+        "full": "51352234ff865144e1d2b009c70aadb79ed93f69bd5953ebd8b15f6ea9a7b768",
+        "mono": "4a70c732993274ed0af0d8c6b9094cc54e3215af4535266a7f9c2ca829012fd1",
+        "print": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+        "restore": "084a2fe957e0e3826760e0637b80df302b001a810eaf4566eb1c6f11f78d5193",
+        "static": "634bb81422983bceab2f36ef7c990d36589c903f2b4f1e4a052cba40acc0a46a",
+        "straight": "7226ace63675e03bf868c90d3b936f37cc3a8aeadc21cfb83a29b308664b5576"
+      },
+      "peak": 0.1440536379814148,
+      "plugin": "a4ee5dd04878c003452498c9dddb5faf28307850c2eb0bc2e36f0c51a9e71398",
+      "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+      "printChord": {
+        "A4": 0.05770210960866308,
+        "E5": 0.05098513820886973
+      },
+      "rate": 44100,
+      "tailPeak": 0.012262190692126751
+    },
+    {
+      "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+      "block": 256,
+      "controllerExits": 0,
+      "crash": "worker exit 77",
+      "distinctControls": true,
+      "endPeak": 0.0,
+      "exactRestore": true,
+      "format": "CLAP",
+      "hang": "deadline or output budget",
+      "host": "11cc8a52eee9e0786c1b7b718ec0e88e3b1f9bb2baf3e7d1c7db3b46dd46e796",
+      "identity": "studio.courtyard.keys",
+      "machine": "AMD64",
+      "monoChord": {
+        "A4": 0.05783302260691188,
+        "E5": 4.714971272746632e-06
+      },
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": {
+        "full": "eac875c3eec0c14c3b2db15691b5be245c631855e3c47d1697eb90234ae767cf",
+        "mono": "63776b5fa3c9bf1d79b2640236825d2dc4c660ff36dfcf2c5abe06728ca33c18",
+        "print": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+        "restore": "dac973cda786185dd19f52c53a42d4895caa657ea13fdfb518b0a82202170e34",
+        "static": "7b02649a4c4fb974a342f724f36e24390c3038f670d2e4fdaaad31aa54ce7c40",
+        "straight": "d1478f8cfaf013f04b6b79bbb7b781c2e4cea51e5180b53e15c476bbdaa62c5b"
+      },
+      "peak": 0.14265355467796326,
+      "plugin": "a4ee5dd04878c003452498c9dddb5faf28307850c2eb0bc2e36f0c51a9e71398",
+      "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+      "printChord": {
+        "A4": 0.057834780098773325,
+        "E5": 0.05087464665147689
+      },
+      "rate": 44100,
+      "tailPeak": 0.012493331916630268
+    },
+    {
+      "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+      "block": 128,
+      "controllerExits": 0,
+      "crash": "worker exit 77",
+      "distinctControls": true,
+      "endPeak": 0.0,
+      "exactRestore": true,
+      "format": "CLAP",
+      "hang": "deadline or output budget",
+      "host": "11cc8a52eee9e0786c1b7b718ec0e88e3b1f9bb2baf3e7d1c7db3b46dd46e796",
+      "identity": "studio.courtyard.keys",
+      "machine": "AMD64",
+      "monoChord": {
+        "A4": 0.05769325142168848,
+        "E5": 2.233741625631165e-06
+      },
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": {
+        "full": "a8df3dbeb00f536791c5e85a4a4ab6a6a1bf8cc06dfa9644757436805864ad67",
+        "mono": "752f1649065f6e7c467479c52fc90ff0d1f44bc2bc0aac1e08fb911eface2ffd",
+        "print": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+        "restore": "2d8c8caa65ca45911125725e5a0cc19b4d6ded008dff4986f8bf2adf2c57e7d1",
+        "static": "1c58644f46f4ccdd319994f65dc13ae7232d1c1fb7f269361df1e7eee8a37b74",
+        "straight": "0d4ca3d1a129d23c8df19faf980b7e7197875436e597ba1f571ded06d90af0df"
+      },
+      "peak": 0.12949350476264954,
+      "plugin": "a4ee5dd04878c003452498c9dddb5faf28307850c2eb0bc2e36f0c51a9e71398",
+      "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+      "printChord": {
+        "A4": 0.05769618501585098,
+        "E5": 0.050904527928251994
+      },
+      "rate": 48000,
+      "tailPeak": 0.01274043694138527
+    },
+    {
+      "DPF": "4238e1c7f0351bbe488d79f0899c540543ac7583",
+      "block": 256,
+      "controllerExits": 0,
+      "crash": "worker exit 77",
+      "distinctControls": true,
+      "endPeak": 0.0,
+      "exactRestore": true,
+      "format": "CLAP",
+      "hang": "deadline or output budget",
+      "host": "11cc8a52eee9e0786c1b7b718ec0e88e3b1f9bb2baf3e7d1c7db3b46dd46e796",
+      "identity": "studio.courtyard.keys",
+      "machine": "AMD64",
+      "monoChord": {
+        "A4": 0.057811827905182724,
+        "E5": 3.628983426416647e-06
+      },
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": {
+        "full": "a138bb4dab40d51207bf443bb5cfd9911445a5733ee295396f661aa5f2bb5f8c",
+        "mono": "91e5870dda39db53139e89716bd2ea3b0d417a2529a25e6923fd370b5d2f8b38",
+        "print": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+        "restore": "844edc64672b469021e1da39580257e4991c941ea4a20e5f4369c11126f770e7",
+        "static": "76a31fa77fabb314713a2a4b3273c9be8511999f557e34293799b06666bf5209",
+        "straight": "fb4999452030b4268bd51cee781dab5f60b6db55fb6804af9011e30c94889d57"
+      },
+      "peak": 0.1451273262500763,
+      "plugin": "a4ee5dd04878c003452498c9dddb5faf28307850c2eb0bc2e36f0c51a9e71398",
+      "preset": "fa9f4d6d89da0d9131d424c53f727c822211f1e8b3714b16d205bc1de75b3c8c",
+      "printChord": {
+        "A4": 0.057813749355319397,
+        "E5": 0.050905740236312405
+      },
+      "rate": 48000,
+      "tailPeak": 0.010810904204845428
+    }
+  ],
+  "effects": [
+    {
+      "arch": "AMD64",
+      "block": 256,
+      "class": "181D014920F54649AB4404233A7512BC",
+      "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+      "controllerExits": 0,
+      "driver": "offline",
+      "fixture": "6143b9f5698ad36bdbee808b77d07b47e5b3eb8afb22f67bb2f3382c2fcaf75d",
+      "format": "VST3",
+      "host": "33176a4fc59ede468cac672de4403b5acdcace5447d30c30b350b1f04b6e0ef8",
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": "be99f64323c4dd7284449feb74ad963421d36710b5f65e82ef032760d37bb719",
+      "rate": 44100,
+      "results": {
+        "crash": "worker exit 77",
+        "hang": "deadline or output budget",
+        "print": 15.551,
+        "restore": 17.501,
+        "scan": 48.048
+      },
+      "scope": "effect fixture, explicit parameter replay",
+      "sdk": "4f547e8e102b47de4a8b8aaf343c73b700786372"
+    },
+    {
+      "arch": "AMD64",
+      "block": 256,
+      "class": "181D014920F54649AB4404233A7512BC",
+      "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+      "controllerExits": 0,
+      "driver": "offline",
+      "fixture": "6143b9f5698ad36bdbee808b77d07b47e5b3eb8afb22f67bb2f3382c2fcaf75d",
+      "format": "VST3",
+      "host": "33176a4fc59ede468cac672de4403b5acdcace5447d30c30b350b1f04b6e0ef8",
+      "os": "Windows-11-10.0.26300-SP0",
+      "pcm": "be99f64323c4dd7284449feb74ad963421d36710b5f65e82ef032760d37bb719",
+      "rate": 48000,
+      "results": {
+        "crash": "worker exit 77",
+        "hang": "deadline or output budget",
+        "print": 16.206,
+        "restore": 16.521,
+        "scan": 16.562
+      },
+      "scope": "effect fixture, explicit parameter replay",
+      "sdk": "4f547e8e102b47de4a8b8aaf343c73b700786372"
+    }
+  ],
+  "mute": {
+    "scope": "EveningCourtyardFinal dry unity graph. Zero PCM replaces each muted path. No sends or live mute switch.",
+    "frames": 4032000,
+    "rate": 48000,
+    "worker": {
+      "binary": "e6b5453667a8bcf4897a7c91be5f3d27ffd7ea7bb15e561c95eaf3cce17333b3",
+      "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+      "options": [
+        "/nologo",
+        "/std:c++20",
+        "/O2",
+        "/EHsc",
+        "/MT",
+        "/utf-8",
+        "/Fe:engine.exe",
+        "psapi.lib"
+      ],
+      "source": "2afbfa2a30edfeddfd0c016516571e496619ba19b7c2db9362821f294757f045",
+      "system": "Windows-11-10.0.26300-SP0"
+    },
+    "checks": {
+      "Bass": {
+        "source": "f5a575bc21d62967d923718a8f7204b26eb7db97d893003771949d5ac6594967",
+        "solo": "f5a575bc21d62967d923718a8f7204b26eb7db97d893003771949d5ac6594967",
+        "muted": "69bc723fc38c16de9ebab86f25670092373450f807e47c9b9cf747b658b3e6eb",
+        "omitted": "69bc723fc38c16de9ebab86f25670092373450f807e47c9b9cf747b658b3e6eb"
+      },
+      "Cello": {
+        "source": "6a798993c7a416e9a0be54c2f7b9b50e5fedf03f74537b3a6bdd45773f5daa0e",
+        "solo": "6a798993c7a416e9a0be54c2f7b9b50e5fedf03f74537b3a6bdd45773f5daa0e",
+        "muted": "b09b72aeac6a1dbeb1684c171831cb9d51c7fcd131be413c880c4ef63cba74da",
+        "omitted": "b09b72aeac6a1dbeb1684c171831cb9d51c7fcd131be413c880c4ef63cba74da"
+      },
+      "Percussion": {
+        "source": "c4c4559f179a8ecb920b6474a7a64e7f38354d7dd5bfa3e21b34e7b3e31193e0",
+        "solo": "c4c4559f179a8ecb920b6474a7a64e7f38354d7dd5bfa3e21b34e7b3e31193e0",
+        "muted": "d53765bf8c0272f7f555027b76ca54acb060bf1ccd8d5b96360a82f348c24606",
+        "omitted": "d53765bf8c0272f7f555027b76ca54acb060bf1ccd8d5b96360a82f348c24606"
+      },
+      "Piano": {
+        "source": "c159043a58c1f70f9919ae3bee82b391eec542b8a820d29e1f6e00e9d324f5dd",
+        "solo": "c159043a58c1f70f9919ae3bee82b391eec542b8a820d29e1f6e00e9d324f5dd",
+        "muted": "1131c1fc88ff678888d7a763e19fcb8949fba0911fe35112b06010990d6ee2e4",
+        "omitted": "1131c1fc88ff678888d7a763e19fcb8949fba0911fe35112b06010990d6ee2e4"
+      },
+      "Synth": {
+        "source": "7bc9776501c23b55357456471e661d470386ee82f5125821fd2c52378e317322",
+        "solo": "7bc9776501c23b55357456471e661d470386ee82f5125821fd2c52378e317322",
+        "muted": "13648ee776b038bdc7f88248900a75cc83108cb94cb32d18c7ccf9758aa1f71a",
+        "omitted": "13648ee776b038bdc7f88248900a75cc83108cb94cb32d18c7ccf9758aa1f71a"
+      },
+      "Tabla": {
+        "source": "18b6230ad7477a48df33ca3fc5e1ce6290f573d358bf640b6fd2060fd4602fd9",
+        "solo": "18b6230ad7477a48df33ca3fc5e1ce6290f573d358bf640b6fd2060fd4602fd9",
+        "muted": "612196a80cc13f7f6bddeb21f59c923276b5a8f05a2004a0dbe61690b6786bf2",
+        "omitted": "612196a80cc13f7f6bddeb21f59c923276b5a8f05a2004a0dbe61690b6786bf2"
+      },
+      "Veena": {
+        "source": "0d40d104263727d0d9e91c54ddb25585b8c802e5cb2ab3c5a19c57cbea5379db",
+        "solo": "0d40d104263727d0d9e91c54ddb25585b8c802e5cb2ab3c5a19c57cbea5379db",
+        "muted": "10e25ab2926d87f26fa9ca59fd5cf5b43d22699920ee28d89c357b5d78445711",
+        "omitted": "10e25ab2926d87f26fa9ca59fd5cf5b43d22699920ee28d89c357b5d78445711"
+      },
+      "Violin": {
+        "source": "05d2253bb2f02daed631b23ad1960c07579524794d3e17310b30d2e416a18294",
+        "solo": "05d2253bb2f02daed631b23ad1960c07579524794d3e17310b30d2e416a18294",
+        "muted": "b081dc21797c3f77995a4fe6a14d354c0b73a088d0c53c54d03e8d7987dedd8a",
+        "omitted": "b081dc21797c3f77995a4fe6a14d354c0b73a088d0c53c54d03e8d7987dedd8a"
+      }
+    }
+  },
+  "interrupt": {
+    "scope": "native worker cancellation after partial PCM, reopen and fresh retry",
+    "score": "e7f9959e41114e3ed9a3ad36724ddad929990ab5a33ac5c653ea45e8598bf459",
+    "observedBytes": 65536,
+    "completeBytes": 7680000,
+    "cancelled": true,
+    "reopenedUnchangedSnapshot": "c4af1953ab763aa1479dd2b5a5f01e91c094db74202289544bfe53b970e82522",
+    "publishedPartial": false,
+    "referencePCM": "ee9765583fdcbe7c3d78064b15f9225db67e60bfbcd2c57c197b8bd3a65e1200",
+    "retryPCM": "ee9765583fdcbe7c3d78064b15f9225db67e60bfbcd2c57c197b8bd3a65e1200",
+    "worker": {
+      "binary": "e6b5453667a8bcf4897a7c91be5f3d27ffd7ea7bb15e561c95eaf3cce17333b3",
+      "compiler": "4304307e1f0d0528ac13c513183e5cbfa20a7f8de6f0c8e5bc4293661e6d23a4",
+      "options": [
+        "/nologo",
+        "/std:c++20",
+        "/O2",
+        "/EHsc",
+        "/MT",
+        "/utf-8",
+        "/Fe:engine.exe",
+        "psapi.lib"
+      ],
+      "source": "2afbfa2a30edfeddfd0c016516571e496619ba19b7c2db9362821f294757f045",
+      "system": "Windows-11-10.0.26300-SP0"
+    }
+  }
+}

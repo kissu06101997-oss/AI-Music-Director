@@ -1,0 +1,24 @@
+{
+  "reviewed": false,
+  "rate": 48000,
+  "source": "6d06c9ee8f36c046a8c81161bef9f312d2e8b013a26ddc72c888d434cdf62519",
+  "playerExcerpts": {
+    "GlassKites": 10,
+    "RainSteps": 10,
+    "MorningBird": 10
+  },
+  "engineers": [
+    {
+      "pairs": 5,
+      "repeats": 1,
+      "maxDeltaLU": 0.0
+    },
+    {
+      "pairs": 5,
+      "repeats": 1,
+      "maxDeltaLU": 0.0
+    }
+  ],
+  "engineerClipFrames": 240000,
+  "inventory": "cc0d94dcdfe74a871e44902365e46deda31f4945dfd9bdbbb9abc66b10c6b186"
+}
