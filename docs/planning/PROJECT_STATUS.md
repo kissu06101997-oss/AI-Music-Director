@@ -16,7 +16,7 @@
 Follow the [approved milestones](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.md) and [test gates](../validation/PHASE_6B_ACCEPTANCE_CRITERIA.md). Retain Q1–Q8, R06/R12 and stop before Phase 7.
 
 - [x] M0 main and origin matched 262a73c, six CI jobs passed. Baseline Windows 69 tests in 37.546 s, doctor, demo, 119 private files and 50 review clips verified.
-- [ ] M1 seat, policy and provenance contracts
+- [x] M1 Validated seat, permission, migration and contact primitives. 11 tests passed. Full service wiring follows — seat, policy and provenance contracts
 - [ ] M2 evidence and alternative plans
 - [ ] M3 time, grooves and score projection
 - [ ] M4 existing instruments and mapping tests
