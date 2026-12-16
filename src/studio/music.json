@@ -1,0 +1,516 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "score": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "scoreIR/1.0"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+        },
+        "movement": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+        },
+        "section": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+        },
+        "cues": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+          },
+          "minItems": 0
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "^[^\\x00-\\x1f]+$"
+        },
+        "fifths": {
+          "type": "integer",
+          "minimum": -7,
+          "maximum": 7
+        },
+        "sa": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "drone": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "tuning": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,11})/[1-9][0-9]{0,7}$"
+        },
+        "tala": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "cycle": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 180,
+              "pattern": "^[^\\x00-\\x1f]+$"
+            }
+          },
+          "required": [
+            "cycle",
+            "name"
+          ]
+        },
+        "tempo": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "beat": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]{0,11})/[1-9][0-9]{0,7}$"
+              },
+              "bpm": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]{0,11})/[1-9][0-9]{0,7}$"
+              }
+            },
+            "required": [
+              "beat",
+              "bpm"
+            ]
+          },
+          "minItems": 1
+        },
+        "meters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "beat": {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]{0,11})/[1-9][0-9]{0,7}$"
+              },
+              "numerator": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 255
+              },
+              "denominator": {
+                "enum": [
+                  1,
+                  2,
+                  4,
+                  8,
+                  16,
+                  32,
+                  64
+                ]
+              }
+            },
+            "required": [
+              "beat",
+              "numerator",
+              "denominator"
+            ]
+          },
+          "minItems": 1
+        },
+        "pickup": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,11})/[1-9][0-9]{0,7}$"
+        },
+        "bars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20000
+        },
+        "parts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 180,
+                "pattern": "^[^\\x00-\\x1f]+$"
+              },
+              "instrument": {
+                "type": "string",
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+              },
+              "profile": {
+                "type": "string",
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+              },
+              "clef": {
+                "enum": [
+                  "G",
+                  "F",
+                  "C"
+                ]
+              },
+              "transpose": {
+                "type": "integer",
+                "minimum": -48,
+                "maximum": 48
+              },
+              "notes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+                    },
+                    "voice": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 180,
+                      "pattern": "^[^\\x00-\\x1f]+$"
+                    },
+                    "measure": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+                    },
+                    "onset": {
+                      "type": "string",
+                      "pattern": "^(0|[1-9][0-9]{0,11})/[1-9][0-9]{0,7}$"
+                    },
+                    "duration": {
+                      "type": "string",
+                      "pattern": "^(0|[1-9][0-9]{0,11})/[1-9][0-9]{0,7}$"
+                    },
+                    "written": {
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "step": {
+                              "enum": [
+                                "C",
+                                "D",
+                                "E",
+                                "F",
+                                "G",
+                                "A",
+                                "B"
+                              ]
+                            },
+                            "alter": {
+                              "type": "integer",
+                              "minimum": -2,
+                              "maximum": 2
+                            },
+                            "octave": {
+                              "type": "integer",
+                              "minimum": -1,
+                              "maximum": 9
+                            }
+                          },
+                          "required": [
+                            "step",
+                            "alter",
+                            "octave"
+                          ]
+                        }
+                      ]
+                    },
+                    "sounding": {
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 127
+                        }
+                      ]
+                    },
+                    "cents": {
+                      "type": "integer",
+                      "minimum": -200,
+                      "maximum": 199
+                    },
+                    "velocity": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 127
+                    },
+                    "dynamic": {
+                      "enum": [
+                        "",
+                        "pp",
+                        "p",
+                        "mp",
+                        "mf",
+                        "f",
+                        "ff"
+                      ]
+                    },
+                    "tie": {
+                      "enum": [
+                        "",
+                        "start",
+                        "stop",
+                        "continue"
+                      ]
+                    },
+                    "technique": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+                    },
+                    "phrase": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+                    },
+                    "chord": {
+                      "type": "string"
+                    },
+                    "triplet": {
+                      "type": "boolean"
+                    },
+                    "swara": {
+                      "type": "string"
+                    },
+                    "bol": {
+                      "type": "string"
+                    },
+                    "gesture": {
+                      "enum": [
+                        "",
+                        "meend",
+                        "gamaka"
+                      ]
+                    },
+                    "points": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "at": {
+                            "type": "string",
+                            "pattern": "^(0|[1-9][0-9]{0,11})/[1-9][0-9]{0,7}$"
+                          },
+                          "control": {
+                            "enum": [
+                              "bend",
+                              "cc1",
+                              "cc11",
+                              "cc64"
+                            ]
+                          },
+                          "value": {
+                            "type": "integer",
+                            "minimum": -8192,
+                            "maximum": 8191
+                          }
+                        },
+                        "required": [
+                          "at",
+                          "control",
+                          "value"
+                        ]
+                      },
+                      "minItems": 0
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "voice",
+                    "measure",
+                    "onset",
+                    "duration",
+                    "written",
+                    "sounding",
+                    "cents",
+                    "velocity",
+                    "dynamic",
+                    "tie",
+                    "technique",
+                    "phrase",
+                    "chord",
+                    "triplet",
+                    "swara",
+                    "bol",
+                    "gesture",
+                    "points"
+                  ]
+                },
+                "minItems": 0
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "instrument",
+              "profile",
+              "clef",
+              "transpose",
+              "notes"
+            ]
+          },
+          "minItems": 1
+        },
+        "locks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "part": {
+                "type": "string",
+                "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+              },
+              "first": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 20000
+              },
+              "last": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 20000
+              }
+            },
+            "required": [
+              "part",
+              "first",
+              "last"
+            ]
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schema",
+        "id",
+        "movement",
+        "section",
+        "cues",
+        "title",
+        "fifths",
+        "sa",
+        "drone",
+        "tuning",
+        "tala",
+        "tempo",
+        "meters",
+        "pickup",
+        "bars",
+        "parts",
+        "locks"
+      ]
+    },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "tradition/1.0"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+        },
+        "tradition": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "^[^\\x00-\\x1f]+$"
+        },
+        "subtradition": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "^[^\\x00-\\x1f]+$"
+        },
+        "reviewOwner": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "^[^\\x00-\\x1f]+$"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Za-z_][A-Za-z0-9_.-]{0,80}$"
+          },
+          "minItems": 1
+        },
+        "bols": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180,
+            "pattern": "^[^\\x00-\\x1f]+$"
+          },
+          "minItems": 0
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180,
+            "pattern": "^[^\\x00-\\x1f]+$"
+          },
+          "minItems": 0
+        },
+        "low": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "high": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        }
+      },
+      "required": [
+        "schema",
+        "id",
+        "tradition",
+        "subtradition",
+        "reviewOwner",
+        "techniques",
+        "bols",
+        "roles",
+        "low",
+        "high"
+      ]
+    }
+  }
+}

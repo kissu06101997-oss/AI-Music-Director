@@ -14,3 +14,4 @@ Contracts and timing c112e94 → transactional projects f460ec9 → queue 3d1dab
 For review run uv sync --locked and uv run studio demo review-01 with a fresh project name. Keep the repository licence pending. No commercial bank or external host is needed. The next development action after Phase 4 authorization is to define supported musical round-trip fixtures for R03/07.
 
 Phase 4 authorized. Readiness review archived. See ../implementation/PHASE_4_IMPLEMENTATION_PLAN.md. Next implement the score and time model.
+R03 score/time and tradition invariants pass focused tests. Next notation projection.
