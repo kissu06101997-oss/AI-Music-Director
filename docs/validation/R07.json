@@ -1,0 +1,620 @@
+{
+  "bendLeaks": 0,
+  "cases": [
+    {
+      "case": 0,
+      "notes": 4,
+      "pointsPerPass": 24,
+      "sha256": "4532b737a3745a33b038605399f262339b0a1e7a860f6d54d13934dcca56319d"
+    },
+    {
+      "case": 1,
+      "notes": 6,
+      "pointsPerPass": 36,
+      "sha256": "c4e0a6058eb25be83fc75dc032f123d905abf77854ba520bdea2f4fc8e7ece89"
+    },
+    {
+      "case": 2,
+      "notes": 8,
+      "pointsPerPass": 48,
+      "sha256": "62db5441e1ed1d2f8db646024776f715d1312599f803a62ef2e1c4796c30d452"
+    },
+    {
+      "case": 3,
+      "notes": 10,
+      "pointsPerPass": 60,
+      "sha256": "cd4dbe8fe6b249e98a1f0d35e12209ff8b4180f525d09e5f4cc0b03ff115403b"
+    },
+    {
+      "case": 4,
+      "notes": 12,
+      "pointsPerPass": 72,
+      "sha256": "305a5f9add6496ea0ebd3b307518665af47066a27c03b195190e7395e8f6437e"
+    },
+    {
+      "case": 5,
+      "notes": 14,
+      "pointsPerPass": 84,
+      "sha256": "9bbd097303b7178332fc5b4b268c672ed617b9cf1d063cf4149b86e5cb937f89"
+    },
+    {
+      "case": 6,
+      "notes": 16,
+      "pointsPerPass": 96,
+      "sha256": "bf446127910dab91894f4a469bd96fdba09e5ac31ef2849e319c4de78b370579"
+    },
+    {
+      "case": 7,
+      "notes": 18,
+      "pointsPerPass": 108,
+      "sha256": "165d5ddc102e1f23a28facb3682e7239aefbec7c478a5a1d07e540d4b0979d41"
+    },
+    {
+      "case": 8,
+      "notes": 20,
+      "pointsPerPass": 120,
+      "sha256": "0ad6de20738c1d93dd787124d354ab0d2f2ec885ee51c94f7a4ee3bd5a3525de"
+    },
+    {
+      "case": 9,
+      "notes": 22,
+      "pointsPerPass": 132,
+      "sha256": "029cdb9f5b2efb5af3792a72e066df82dcd221e3e18364caf914933ed45de026"
+    },
+    {
+      "case": 10,
+      "notes": 24,
+      "pointsPerPass": 144,
+      "sha256": "010387741cd65cbbe6f480e7e79052a3a93c42da0f32e3b754e953b3289b544f"
+    },
+    {
+      "case": 11,
+      "notes": 26,
+      "pointsPerPass": 156,
+      "sha256": "f9e226ca587729060db633a9c2b3a18306217fecd76ec63d6fe85bd5017471d1"
+    },
+    {
+      "case": 12,
+      "notes": 28,
+      "pointsPerPass": 168,
+      "sha256": "03b39bd0467a1a36ac4f4bf933bac7435288af51099b3a59a0f495e9df3d906c"
+    },
+    {
+      "case": 13,
+      "notes": 30,
+      "pointsPerPass": 180,
+      "sha256": "9024c3fb774c4cd487f05d4a69140945f345e102936d525294f018e15d28bf4a"
+    },
+    {
+      "case": 14,
+      "notes": 4,
+      "pointsPerPass": 24,
+      "sha256": "c214f61ad3b610866ae61b2ca1656314cca509411f4679889fc3d49ae099b955"
+    },
+    {
+      "case": 15,
+      "notes": 6,
+      "pointsPerPass": 36,
+      "sha256": "811d58db42beae62ed159c550bc6a13b309ff135db0961e9054289bf2ad6ea4c"
+    },
+    {
+      "case": 16,
+      "notes": 8,
+      "pointsPerPass": 48,
+      "sha256": "49920b206eb88ab9d3991f5f4bc01ac177892ecd9b68c1d6379377197143fdf0"
+    },
+    {
+      "case": 17,
+      "notes": 10,
+      "pointsPerPass": 60,
+      "sha256": "382af26ce991e897546d5ee8d6c8ba1be86823f7bfeaa7f46c50b21fa3271d0d"
+    },
+    {
+      "case": 18,
+      "notes": 12,
+      "pointsPerPass": 72,
+      "sha256": "4f88cf4b3efc273008e03b752b5315ee1e208e7f55b29f8f8731f707787a981a"
+    },
+    {
+      "case": 19,
+      "notes": 14,
+      "pointsPerPass": 84,
+      "sha256": "b64bae386c9dce030e2017ea2ed5a6e15662da1d4d15107a4d8d74fc9a71a7a0"
+    },
+    {
+      "case": 20,
+      "notes": 16,
+      "pointsPerPass": 96,
+      "sha256": "a47561201038406f68eae9742aa362c2c2a3d41067835dd4742719c1a90aac5d"
+    },
+    {
+      "case": 21,
+      "notes": 18,
+      "pointsPerPass": 108,
+      "sha256": "f6f2d0fd784bfce1be6983f8276eab781927b27472ff8c5d875eeae4f4b57a5c"
+    },
+    {
+      "case": 22,
+      "notes": 20,
+      "pointsPerPass": 120,
+      "sha256": "04dbe86189dc00e852b5dec602025b96a630b74a41e6e1b322268731b19869c8"
+    },
+    {
+      "case": 23,
+      "notes": 22,
+      "pointsPerPass": 132,
+      "sha256": "f0130590672d449b9635e30d3329eefe184501e50b1f011c0897795cb7db7bdf"
+    },
+    {
+      "case": 24,
+      "notes": 24,
+      "pointsPerPass": 144,
+      "sha256": "f13718b8002d59b300ec5f19b7c3c4839e874fc02b9d79a99e7033e14c78054d"
+    },
+    {
+      "case": 25,
+      "notes": 26,
+      "pointsPerPass": 156,
+      "sha256": "9e69f9e56eeb7a2b7ea9e228628c90d3d686a064ea3532ccd37358618a94cf78"
+    },
+    {
+      "case": 26,
+      "notes": 28,
+      "pointsPerPass": 168,
+      "sha256": "97d1bbfb08843585583a7ee3aaa2d43f7f378f0d277c545add87cff625be261c"
+    },
+    {
+      "case": 27,
+      "notes": 30,
+      "pointsPerPass": 180,
+      "sha256": "c0481d2f1e5ee185db57c249b011280feedca147a79670e92e20e75070c68e46"
+    },
+    {
+      "case": 28,
+      "notes": 4,
+      "pointsPerPass": 24,
+      "sha256": "018ef298c9fbe4d1fd7ba0d9a8846bcb4687eec8c8d78a9262db4c80166e24e1"
+    },
+    {
+      "case": 29,
+      "notes": 6,
+      "pointsPerPass": 36,
+      "sha256": "9a16f1ea03423cb7cb22dea4c77e3e2d70b440a924a76718aca84953b24184f9"
+    },
+    {
+      "case": 30,
+      "notes": 8,
+      "pointsPerPass": 48,
+      "sha256": "5c7f751af434d95083c8dc498de08a2066eee40a9a046c85c383edb9b79f9900"
+    },
+    {
+      "case": 31,
+      "notes": 10,
+      "pointsPerPass": 60,
+      "sha256": "5ee555b73db8d5a9f6082f1b31d12547a88dbabb23f2e1b64d1eabc20cfd1483"
+    },
+    {
+      "case": 32,
+      "notes": 12,
+      "pointsPerPass": 72,
+      "sha256": "4d7e3426512f1b9ad728d19c9f7ed7a2e92c381226ba47a88eb838509e3fbeab"
+    },
+    {
+      "case": 33,
+      "notes": 14,
+      "pointsPerPass": 84,
+      "sha256": "f11be465e54159ce49d01664ee61cd9dbcce0054fdc145d009e407ef9f1c2895"
+    },
+    {
+      "case": 34,
+      "notes": 16,
+      "pointsPerPass": 96,
+      "sha256": "e7d1fb5ffe17f10a40781adff9fe37df210fd112e33b6c45d500ed7615830741"
+    },
+    {
+      "case": 35,
+      "notes": 18,
+      "pointsPerPass": 108,
+      "sha256": "6a48bc418f0310a0ba1dfa29b3f5a67fa4f5e38f54364f53d7c877fd992e1285"
+    },
+    {
+      "case": 36,
+      "notes": 20,
+      "pointsPerPass": 120,
+      "sha256": "ee575199f9bc317367bd36259d02078de17b87122573e770457f2e4acd2b1cb6"
+    },
+    {
+      "case": 37,
+      "notes": 22,
+      "pointsPerPass": 132,
+      "sha256": "9b60aec2695fb98c7a42618dce474b86f274c298e1180cbaa9150a0e4b66012d"
+    },
+    {
+      "case": 38,
+      "notes": 24,
+      "pointsPerPass": 144,
+      "sha256": "963ba3fcd995f7509b565f23f08d65524388a8369b224673d4a9c22a2264a0f5"
+    },
+    {
+      "case": 39,
+      "notes": 26,
+      "pointsPerPass": 156,
+      "sha256": "e89a155e62f2985c0d4bf9d22b0ac9fc3db175e2f1cac8e019a1640c61f074dc"
+    },
+    {
+      "case": 40,
+      "notes": 28,
+      "pointsPerPass": 168,
+      "sha256": "bf0d78a1e6c9863d1c208ff926466edbeec71fc8354bff351ced03150aced5ad"
+    },
+    {
+      "case": 41,
+      "notes": 30,
+      "pointsPerPass": 180,
+      "sha256": "28c12506b370555e8184ce76d07b7a1febdfc1bad6f8f16874364268158d584b"
+    },
+    {
+      "case": 42,
+      "notes": 4,
+      "pointsPerPass": 24,
+      "sha256": "ba1d4d9dcedb9495efca2f7b8f7d4ad0f2fca04eebf41eda9979c2a58173bd45"
+    },
+    {
+      "case": 43,
+      "notes": 6,
+      "pointsPerPass": 36,
+      "sha256": "9653e68a5d44a8c465f49571daa72745bd7f1cbfc7327c9fd20220201611be9c"
+    },
+    {
+      "case": 44,
+      "notes": 8,
+      "pointsPerPass": 48,
+      "sha256": "9bc5f977b6c4a4f57340c4cfa497673004faefbafb9a8de0393059901793614f"
+    },
+    {
+      "case": 45,
+      "notes": 10,
+      "pointsPerPass": 60,
+      "sha256": "10e3142392adf89d214953c762a0557b9b3bcfcd80bb8f35a194034f1c1e30f8"
+    },
+    {
+      "case": 46,
+      "notes": 12,
+      "pointsPerPass": 72,
+      "sha256": "a3bab1a2d56d2dd171e5212aca313981feac7909ae5d0f95258329dfd39944b2"
+    },
+    {
+      "case": 47,
+      "notes": 14,
+      "pointsPerPass": 84,
+      "sha256": "196a98b88347f2a8df9d893eac499d5aaf1fa8dea19e1cb83b447a190c549ec2"
+    },
+    {
+      "case": 48,
+      "notes": 16,
+      "pointsPerPass": 96,
+      "sha256": "df9f28185c0ed775697a0562f310637cf4f1e2244e664f68f679cb274721c562"
+    },
+    {
+      "case": 49,
+      "notes": 18,
+      "pointsPerPass": 108,
+      "sha256": "26ada7367a7dd9b736a253bd1f572215467eece0c69e15b118ad48df86d02602"
+    },
+    {
+      "case": 50,
+      "notes": 20,
+      "pointsPerPass": 120,
+      "sha256": "e0e9612b36b7a67b4972c4f1c5b22dd1c6be64c530e61a5a9acd03e1bb49142f"
+    },
+    {
+      "case": 51,
+      "notes": 22,
+      "pointsPerPass": 132,
+      "sha256": "0553bf47df419064de288a9ae9e17535a75aa4b0cecb65bbd75d1887f4e7c1f9"
+    },
+    {
+      "case": 52,
+      "notes": 24,
+      "pointsPerPass": 144,
+      "sha256": "97660b12039684103d22ddd55e7fd12a924ca4ba09a0ad2d8d8f979928c128a4"
+    },
+    {
+      "case": 53,
+      "notes": 26,
+      "pointsPerPass": 156,
+      "sha256": "11e6036f15e63e3d855d82e26b012c090c1e25cb77ca5faeabf6e1e71ce8f240"
+    },
+    {
+      "case": 54,
+      "notes": 28,
+      "pointsPerPass": 168,
+      "sha256": "82ade3a380b26c59679edf919db09bdbccc33e388cbe7484176664bf7bdd2a14"
+    },
+    {
+      "case": 55,
+      "notes": 30,
+      "pointsPerPass": 180,
+      "sha256": "24bf58ec09e9488cb94402324143c4bd1f2df7dd513fb6d4aa2601d58bf49b15"
+    },
+    {
+      "case": 56,
+      "notes": 4,
+      "pointsPerPass": 24,
+      "sha256": "7273139fccd42c0af9639e8e32360e96763b54ceaa639537aae7059f3f5e84f7"
+    },
+    {
+      "case": 57,
+      "notes": 6,
+      "pointsPerPass": 36,
+      "sha256": "e7c7e1436492ea68b2ccf0d95763c3c6bee9c2dbc13cee531c8d7a0538308f95"
+    },
+    {
+      "case": 58,
+      "notes": 8,
+      "pointsPerPass": 48,
+      "sha256": "8f5b78f002d2448f9efe047cf43b2332ac9f459b1a01e0b8b0846395544c3158"
+    },
+    {
+      "case": 59,
+      "notes": 10,
+      "pointsPerPass": 60,
+      "sha256": "30a3aa83d825a746f62bea47f3022edbb7c467c3c27070ed43d7b9b8fbe77631"
+    },
+    {
+      "case": 60,
+      "notes": 12,
+      "pointsPerPass": 72,
+      "sha256": "d8aafbac9ebba1eb1acb48742eefb75bc6e6c7358c5a56e34beb9ba5bf47afbb"
+    },
+    {
+      "case": 61,
+      "notes": 14,
+      "pointsPerPass": 84,
+      "sha256": "fb39bedbcb8f84afcf10d82890995f40e879a69b7519a18098403b9a7c94de98"
+    },
+    {
+      "case": 62,
+      "notes": 16,
+      "pointsPerPass": 96,
+      "sha256": "034f8a4adee314fd6ed09395320bdd6597fcc9c1186491165df9fc291667ee09"
+    },
+    {
+      "case": 63,
+      "notes": 18,
+      "pointsPerPass": 108,
+      "sha256": "9cb6d2b42534c4ed2704f189bc68b30abb282ecd7263f632009a5566066b91d0"
+    },
+    {
+      "case": 64,
+      "notes": 20,
+      "pointsPerPass": 120,
+      "sha256": "ad4763170bc4d0cbc25340c2db0df70b6345ffad53081c25567a081813be405b"
+    },
+    {
+      "case": 65,
+      "notes": 22,
+      "pointsPerPass": 132,
+      "sha256": "da8c7bba7c68c297a1495159f82f24ae0d0395702b7608854a5e2f8418faf613"
+    },
+    {
+      "case": 66,
+      "notes": 24,
+      "pointsPerPass": 144,
+      "sha256": "41f581a9f54ab0a0c972b350f73062eb49eef42fd3c390486adad51499d9f572"
+    },
+    {
+      "case": 67,
+      "notes": 26,
+      "pointsPerPass": 156,
+      "sha256": "761bb433feab858a323d5f41d010184f078881fa2da701be9558a9b0ce5815b3"
+    },
+    {
+      "case": 68,
+      "notes": 28,
+      "pointsPerPass": 168,
+      "sha256": "cb889c5144897c894b6ec11647459f03943e5c28cbf7d74b95b10827840f4dfb"
+    },
+    {
+      "case": 69,
+      "notes": 30,
+      "pointsPerPass": 180,
+      "sha256": "71762b2d4b8edd2d50d2a87720f3d8c0a396cfec522913ca3f8f119c179e5ed0"
+    },
+    {
+      "case": 70,
+      "notes": 4,
+      "pointsPerPass": 24,
+      "sha256": "fc8f4a5b6bf8f7d49b84e87ce64970ba0449d3ae5103db5f169fec8dc6625ba4"
+    },
+    {
+      "case": 71,
+      "notes": 6,
+      "pointsPerPass": 36,
+      "sha256": "41a14fb0e84f1c3113478d2a73728f0b7e59e714192c9399e75095e164d979cd"
+    },
+    {
+      "case": 72,
+      "notes": 8,
+      "pointsPerPass": 48,
+      "sha256": "47c0ffb37196a91818951e192c26d22ffe0802bd613dba6d7a1dc5bf26700204"
+    },
+    {
+      "case": 73,
+      "notes": 10,
+      "pointsPerPass": 60,
+      "sha256": "be137d2399b62c391ba33afb7b0b8f8b58cde5f9c3d2afcd9b9f1e9b2f47d223"
+    },
+    {
+      "case": 74,
+      "notes": 12,
+      "pointsPerPass": 72,
+      "sha256": "22ce2f2dc86f32361d40f3a86b619866e3b7de395cdcb98af31b54734e55e94e"
+    },
+    {
+      "case": 75,
+      "notes": 14,
+      "pointsPerPass": 84,
+      "sha256": "1ea3d8920e28aa7b87b6172c30e611385bd8abfe1e2fe89bc6162ecfe9d03f15"
+    },
+    {
+      "case": 76,
+      "notes": 16,
+      "pointsPerPass": 96,
+      "sha256": "2be9497e4fdf6893c76da28532d2a4a028bb43a2118c5b2fbf3836ff02036909"
+    },
+    {
+      "case": 77,
+      "notes": 18,
+      "pointsPerPass": 108,
+      "sha256": "9a4ea31b59695bf4fa842ee3db851ca6e1f85376941ba8ac5ef009ec80de56a7"
+    },
+    {
+      "case": 78,
+      "notes": 20,
+      "pointsPerPass": 120,
+      "sha256": "7b3cc7395421d12b5925f225be51fb76defb99908707d513a36c9adcc407663d"
+    },
+    {
+      "case": 79,
+      "notes": 22,
+      "pointsPerPass": 132,
+      "sha256": "10c6ecf31612bbaf5ac96d0a57e6cff16a05c5293c1f3c1520baae1ed4fb21db"
+    },
+    {
+      "case": 80,
+      "notes": 24,
+      "pointsPerPass": 144,
+      "sha256": "ef53e83652c283cf8673057e2d022c209f036c48d0bbfbc7a3d5118cffa11444"
+    },
+    {
+      "case": 81,
+      "notes": 26,
+      "pointsPerPass": 156,
+      "sha256": "7f4afc2f2b2232a100c74845808f0610e433dc9b610168e56ac0730466496238"
+    },
+    {
+      "case": 82,
+      "notes": 28,
+      "pointsPerPass": 168,
+      "sha256": "502f54deddf666b8f8a8d8a90a64402a5ae47d3a7e8534dccfd31991720d7d5a"
+    },
+    {
+      "case": 83,
+      "notes": 30,
+      "pointsPerPass": 180,
+      "sha256": "da5f62781270824ca7f7382986a039e63991d31186036e2fd8e4a7d2dd1729cd"
+    },
+    {
+      "case": 84,
+      "notes": 4,
+      "pointsPerPass": 24,
+      "sha256": "db305947d88a1a970d5e63cfdb9725873368d0d2de7de3a19d8d5ec488327cf1"
+    },
+    {
+      "case": 85,
+      "notes": 6,
+      "pointsPerPass": 36,
+      "sha256": "baf32e2247a6b4e64f4c114516ac0ad5db28bebda94ace541a3b93057b558f5f"
+    },
+    {
+      "case": 86,
+      "notes": 8,
+      "pointsPerPass": 48,
+      "sha256": "6b557193270aac1f7712d94b7533c8a25e27820ccab9b1358145e48104af9649"
+    },
+    {
+      "case": 87,
+      "notes": 10,
+      "pointsPerPass": 60,
+      "sha256": "d2c6bb8920348b22503a2cabb048ca9ec5e2d1ef78392d629d0077d20e0c3aad"
+    },
+    {
+      "case": 88,
+      "notes": 12,
+      "pointsPerPass": 72,
+      "sha256": "27889eea155b745c7d609c45877e06964f980bcd981cf53c996f5c824c7cec0c"
+    },
+    {
+      "case": 89,
+      "notes": 14,
+      "pointsPerPass": 84,
+      "sha256": "eb485657c46826dbdf4fd41e087ecf6a6ed491e5175415c38eba7ad261ead6cd"
+    },
+    {
+      "case": 90,
+      "notes": 16,
+      "pointsPerPass": 96,
+      "sha256": "1583cd302c68cd56cecc2b3b6f484891798211008ddbd18c60c9e8def50bf1b6"
+    },
+    {
+      "case": 91,
+      "notes": 18,
+      "pointsPerPass": 108,
+      "sha256": "e9e39951aaff909b7b0594745ca7cffb3a456270b98819de98dca47ba072397e"
+    },
+    {
+      "case": 92,
+      "notes": 20,
+      "pointsPerPass": 120,
+      "sha256": "180a469c65fc8c0f028572c44cf3618ee0cee9db2c63a173fd85701fbab73373"
+    },
+    {
+      "case": 93,
+      "notes": 22,
+      "pointsPerPass": 132,
+      "sha256": "74f43f44bf8faa8019d1c0611ad6844a6f73c6948ddf460e7ec4dbe82443bbdb"
+    },
+    {
+      "case": 94,
+      "notes": 24,
+      "pointsPerPass": 144,
+      "sha256": "1aacd8f9412d7103c5aa92082d92678849910534899302c52bfa0469a7326fdc"
+    },
+    {
+      "case": 95,
+      "notes": 26,
+      "pointsPerPass": 156,
+      "sha256": "b8ce2488df196e40038f53d387bdb315a8b05fab3552f62717601848d5d0a606"
+    },
+    {
+      "case": 96,
+      "notes": 28,
+      "pointsPerPass": 168,
+      "sha256": "6f5d52105b50b52b585b61c29a3c5ac88b45b3dd41f361e33b91df5514d59dbb"
+    },
+    {
+      "case": 97,
+      "notes": 30,
+      "pointsPerPass": 180,
+      "sha256": "c56e7e0cc05e1e539df5e7763e3e7d16bb96cddc8220fec384d79b607d670274"
+    },
+    {
+      "case": 98,
+      "notes": 4,
+      "pointsPerPass": 24,
+      "sha256": "d68d50bd339d9f812b0ce519b2bbf18eb786c172180c07be0f069fa354f8ea95"
+    },
+    {
+      "case": 99,
+      "notes": 6,
+      "pointsPerPass": 36,
+      "sha256": "4ec4c0593846e1aea0a424cf1c64eb9b22187b3a651873f719b9aa6e41ad5eec"
+    }
+  ],
+  "exhaustion": {
+    "errors": [
+      "channel exhaustion: 15 independent melodic channels"
+    ],
+    "intentionallyLossy": [],
+    "normalised": [],
+    "preserved": [],
+    "unsupported": [
+      "channel exhaustion: 15 independent melodic channels"
+    ],
+    "warnings": []
+  },
+  "lostEndpoints": 0,
+  "passes": 2,
+  "stuck": 0
+}
