@@ -1,0 +1,16 @@
+Windows AMD64 3.14.4 3.50.4
+PASS source integrity
+PASS 24000/1001 fps absolute positions
+drift if frame length rounded first (samples) 0
+PASS 30000/1001 fps absolute positions
+drift if frame length rounded first (samples) 86400
+PASS 25 fps absolute positions
+drift if frame length rounded first (samples) 0
+PASS rollback and reopen
+PASS duplicate request and scoped hash diff
+ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+PASS 4s stereo PCM16 48k
+PASS 4s stereo PCM16 48k
+PASS identical tone PCM on repeat
+input LUFS -21.11 input dBTP -21.07
+PASS meter smoke range

@@ -1,0 +1,16 @@
+# Architecture decision records
+
+Proposed for owner review on 2026-12-16. Each record states the pressure, selected option, rejected alternative and consequence. Supersede by a linked new record when the listed evidence changes. [Requirements](../planning/REQUIREMENTS.md) map decisions to gates.
+
+| ID | Context and recommendation | Alternative and trade-off | Revisit trigger |
+|---|---|---|---|
+| D1 | Scoped edits need one authoritative local writer, immutable blobs and transactional outbox | Flat project files simplify inspection but risk partial multi-file commits. Snapshot export adds work | R20/26 fail or simultaneous editors need independent writers |
+| D2 | Use typed job DAG and creative role contracts for bounded autonomy | Free-form agent chat obscures retries and authority. Schemas need migrations | R01/02 expose missing collaboration semantics |
+| D3 | Preserve symbolic score and tradition-aware gestures independently of patches | MIDI-only loses intent. Two projections need loss reports | R03/06/07/35 show an unrepresentable technique |
+| D4 | External open renderer first, isolated native C++ graph later | DAW-only ties execution to sessions. Direct JUCE adoption adds licensing decisions. Native adapters cost more QA | R08–11 or R33 miss latency or compatibility |
+| D5 | Editable graph and named mastering profiles with measured and human review | Single waveform normalization cannot preserve mix intent. Requires reference meters and listeners | R12/15/19 fail against delivery spec |
+| D6 | Source timestamps, rational mapping and per-reel checkpoints | Rounded frame increments drift. Absolute mapping needs conform and proxy indexes | R05/13/14 fail on real footage |
+| D7 | Neutral scene with open exports and isolated licensed bridge | Vendor-only master blocks open users. Translation may lose metadata | R16–18 reveal unsupported mappings |
+| D8 | Two projections of one native transport | Independent browser engine duplicates state. Requires latency correction and event recovery | R21–24 show persistent skew |
+| D9 | Shared command policy behind MCP, CLI and HTTP | Per-host scripts fragment behaviour. Version negotiation and adapter tests required | R27–29 expose capability gaps |
+| D10 | Monorepo, per-platform manifests, optional proprietary installs and deferred project licence | Bundled turnkey stack simplifies setup but complicates redistribution. Offline installation needs verified packs | R30–34 or owner licence decision changes boundaries |

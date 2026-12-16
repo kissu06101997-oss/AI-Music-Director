@@ -1,0 +1,80 @@
+"""Check Phase 2 document inventory, local links and coverage references."""
+import hashlib
+import json
+from pathlib import Path
+import re
+
+root = Path(__file__).resolve().parents[2]
+required = """
+README.md
+AGENTS.md
+CONTRIBUTING.md
+.gitignore
+docs/architecture/AGENT_ARCHITECTURE.md
+docs/architecture/COMPOSITION_ENGINE.md
+docs/architecture/FILM_ENGINE.md
+docs/architecture/INSTRUMENT_ENGINE.md
+docs/architecture/AUDIO_ENGINE.md
+docs/architecture/MIXING_AND_MASTERING.md
+docs/architecture/FOLEY_AND_SFX.md
+docs/architecture/DOLBY_ATMOS.md
+docs/architecture/SYSTEM_ARCHITECTURE.md
+docs/architecture/WEBSITE_ARCHITECTURE.md
+docs/architecture/THREE_D_STUDIO.md
+docs/architecture/STUDIO_ARCHITECTURE.md
+docs/architecture/MCP_ARCHITECTURE.md
+docs/architecture/SECURITY_ARCHITECTURE.md
+docs/architecture/MASTER_BLUEPRINT.md
+docs/planning/REQUIREMENTS.md
+docs/planning/TECH_STACK.md
+docs/planning/IMPLEMENTATION_ROADMAP.md
+docs/planning/TESTING_STRATEGY.md
+docs/planning/ACCEPTANCE_CRITERIA.md
+docs/planning/RISK_REGISTER.md
+docs/planning/PROJECT_STATUS.md
+docs/decisions/README.md
+docs/licensing/LICENSING.md
+docs/licensing/THIRD_PARTY_DEPENDENCIES.md
+docs/validation/FEASIBILITY_REPORT.md
+docs/validation/PHASE_2_COMPLETION_REPORT.md
+""".split()
+source = root / "docs/research/PHASE_1_MASTER_RESEARCH.md"
+if hashlib.sha256(source.read_bytes()).hexdigest() != (
+    "505217a7e5a68d08c3e69b33c66af6e6be13c39730ef25b282a47e238170d0ac"
+):
+    raise ValueError("Research archive changed")
+lines = source.read_text(encoding="utf8").splitlines()
+for name in required:
+    path = root / name
+    body = path.read_text(encoding="utf8")
+    if not body.strip():
+        raise ValueError(name)
+    for link in re.findall(r"\]\(([^)]+)\)", body):
+        if link.startswith("https://"):
+            continue
+        target, _, anchor = link.partition("#")
+        dest = (path.parent / target).resolve()
+        if not dest.is_relative_to(root) or not dest.is_file():
+            raise ValueError((name, link))
+        if anchor and (dest != source or not 1 <= int(anchor[1:]) <= len(lines)):
+            raise ValueError(link)
+    for example in re.findall(r"\x60{3}json\n(.*?)\n\x60{3}", body, re.S):
+        json.loads(example)
+
+planning = root / "docs/planning"
+rows, tests = [
+    [s.split(" | ") for s in (planning / f"{name}.md").read_text(encoding="utf8").splitlines()
+     if s.startswith("| R") and re.match(r"\| R\d\d ", s)]
+    for name in ("REQUIREMENTS", "ACCEPTANCE_CRITERIA")
+]
+decisions = (root / "docs/decisions/README.md").read_text(encoding="utf8")
+expected = [f"| R{i:02}" for i in range(1, 36)]
+for table in (rows, tests):
+    if [r[0] for r in table] != expected:
+        raise ValueError("Missing or duplicate ID")
+for row, test in zip(rows, tests):
+    design = re.search(r"\((.*?)\)", row[3])[1]
+    if (row[5].split()[0] != test[1] or f"| {row[4]} |" not in decisions or
+            row[0][2:] not in (planning / design).read_text(encoding="utf8")):
+        raise ValueError(row)
+print("PASS archive, inventory, local links, JSON examples, 35 design/decision/phase/test mappings")
