@@ -214,6 +214,13 @@ struct Print {
 #ifdef _WIN32
     PROCESS_MEMORY_COUNTERS m{};
     IO_COUNTERS io{};
+    // MSVC clock() measures wall time. Account for both CPU modes in 100 ns ticks.
+    FILETIME creation{}, exitTime{}, kernel{}, user{};
+    require(GetProcessTimes(GetCurrentProcess(), &creation, &exitTime, &kernel, &user));
+    auto ticks = [](FILETIME t) {
+      return (static_cast<unsigned long long>(t.dwHighDateTime) << 32) | t.dwLowDateTime;
+    };
+    double cpuMs = (ticks(kernel) + ticks(user)) / 10000.;
     if (GetProcessMemoryInfo(GetCurrentProcess(), &m, sizeof(m)))
       ram = m.PeakWorkingSetSize / 1024;
     if (GetProcessIoCounters(GetCurrentProcess(), &io))
@@ -226,12 +233,13 @@ struct Print {
     ram /= 1024;
 #endif
     read = r.ru_inblock * 512;
+    double cpuMs = 1000. * clock() / CLOCKS_PER_SEC;
 #endif
     ofstream report("stats");
     report << setprecision(12) << peak << " " << sqrt(squares / (2. * frames))
            << " " << lastPeak << " " << times[times.size() * 99 / 100] << " "
            << times.back() << " " << ram << " " << read << " "
-           << 1000. * clock() / CLOCKS_PER_SEC;
+           << cpuMs;
     report.close();
     require(bool(report));
   }
