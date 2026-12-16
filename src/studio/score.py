@@ -329,7 +329,7 @@ def migrate(old):
     return validate(s)
 
 
-def edit(s, pid, first, last, technique):
+def edit(s, pid, first, last, technique, velocity=None):
     validate(s)
     ensure(1 <= first <= last <= s["bars"], "scope")
     for lock in s["locks"]:
@@ -348,6 +348,8 @@ def edit(s, pid, first, last, technique):
     ensure(targets, "empty scope")
     for n in targets:
         n["technique"] = technique
+        if velocity is not None:
+            n["velocity"] = velocity
     return validate(out)
 
 

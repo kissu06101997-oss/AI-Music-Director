@@ -1,5 +1,6 @@
 """MusicXML partwise interchange with explicit, conservative boundaries."""
 
+import re
 import xml.etree.ElementTree as ET
 from fractions import Fraction as F
 from math import lcm
@@ -225,6 +226,18 @@ ATTRS = {
 def inspect_tree(root, r):
     for parent in root.iter():
         tag = parent.tag
+        if (
+            tag in CHILDREN
+            and (parent.text or "").strip()
+            or (parent.tail or "").strip()
+        ):
+            r["unsupported"].append("mixed text in " + tag)
+        if tag in ("sound", "offset", "per-minute"):
+            token = parent.get("tempo") if tag == "sound" else parent.text
+            ensure(
+                token and re.fullmatch(r"-?[0-9]{1,14}(?:\.[0-9]{1,12})?", token),
+                "numeric XML value",
+            )
         for k in parent.attrib:
             if k not in ATTRS.get(tag, "").split():
                 r["unsupported"].append(tag + "@" + k)

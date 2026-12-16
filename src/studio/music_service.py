@@ -71,8 +71,10 @@ def save_music(p, base, s, origin=None, change=None):
         return rev
 
 
-def revise(p, base, pid, first, last, technique):
+def revise(p, base, pid, first, last, technique, velocity=None):
     change = {"pid": pid, "first": first, "last": last, "technique": technique}
+    if velocity is not None:
+        change["velocity"] = velocity
     return save_music(p, base, edit(load(p, base), **change), change=change)
 
 
@@ -165,6 +167,7 @@ def add_music(groups):
                 c.add_argument("first", type=int)
                 c.add_argument("last", type=int)
                 c.add_argument("technique")
+                c.add_argument("--velocity", type=int)
             if v == "dry-run":
                 c.add_argument(
                     "--patch", choices=["basic", "extended"], default="basic"
@@ -217,7 +220,7 @@ def music_command(root, a):
                 "report": r,
             }
         if v == "revise":
-            return revise(p, base, a.part, a.first, a.last, a.technique)
+            return revise(p, base, a.part, a.first, a.last, a.technique, a.velocity)
         if v == "roundtrip":
             return roundtrip(p, base)
         s = load(p, base)

@@ -1,0 +1,3197 @@
+{
+  "cases": [
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "92e26dfb6ef7c7991c653a48a0dc392b154ed6241747def6dd1ed7e9cb319158",
+      "name": "melody",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "6f2e47528512f2592c6df87eee74543aed3c8438f89160d8c4cd99fdbdf963d8"
+    },
+    {
+      "changedPart": "piano",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "f85ba08ed7ceaef98d8cb852b4aa2e1901e4dc94c7f4aace955a826878c170a6",
+      "name": "piano",
+      "notes": 6,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "cb2b8f9a144607084899e426802856298d3c075a02742c5343f90efffcb6aae3"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "tradition.profile.applied",
+        "tradition.profile.applied",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "80549215bb5bb2979a260899ff3f39eb3008c68a9983b2933e8fcf4a45142713",
+      "name": "orchestra",
+      "notes": 6,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "043d44cb8f431845db5a70f0f40235f2c80ac0728043e5793b5d3d419d3c270d"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "fa6749b5b919d4385d4ade5f277bb1e8c5db2d338978ca52d6c674203634d04c",
+      "name": "voices",
+      "notes": 6,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "f315f363041e8ff88272968720480b16338f000f7f0d44b9b9ade5024109ff28"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "b2ffc29198a192f48aae8186002e46f412570fbbaf80228a670a0e3818122fc7",
+      "name": "tempo",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "c84b7c9240df1a6a3ba2ec1ad79ec449d86e1a2dc96c7176959f9fbd40018ecc"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "75d62183d27c14fd7f20a8bb077879968787f1804824eaab8abc9dd69de1d4cb",
+      "name": "meter",
+      "notes": 4,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "b1af5b0b6a899ce33bad55a7f2dcac4afefd328e16f7aea24073738eea5a9cc1"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "7aee61ac9bde46fba03572c4c253af2349ce75d4039e1a3f9ba71b1ca5514fc4",
+      "name": "pickup",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "a7d21e02dc25565586b95dc2530488bb594cc8d8bbb7770779eb9bd217a60a16"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "1a3c31b82393fc1c239cca3ad1095715885821296d7e530677c3a027ddd3f3db",
+      "name": "ties",
+      "notes": 1,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "783b3dcb01a7ec2f1a864daccfbe11a67e3d931b3f150caf22ccea93245fe1d2"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "59e46a6be209bd347dbc7252fbed004f2189d5ac712aba1e1e9af8ee586c3778",
+      "name": "chords",
+      "notes": 5,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "8cbd49e521237f39bbf53e909350a59f2a3af2e5be046b4d3fa404b030af8c50"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "9edf3ec462d34cb57f39f2ead8a21e06bd06220c258c36d4466945f5ec31edb1",
+      "name": "triplet",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "9324d28f18da801c0e0e01d74e8310703791c672840153ca1766fea9a9ec1075"
+    },
+    {
+      "changedPart": "clarinet",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "c198e194e325845811b66b0f63187a3bcc9c9696fffe30e4ddd7e348fc005b73",
+      "name": "clarinet",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "5d6cd3bc73bb7c7ce08b44007decd5fd4bc7f158ea1b8a60344262bffba09fdd"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "c3cfd7bf4a50da15955dcf35106dcba4ca0281e00126dee44cf6df5e108cf320",
+      "name": "dynamics",
+      "notes": 4,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "3a0a7fd68df79dd36ed47a2e55a3055087f23c4c4279b84c20550732d3abfcea"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "df9b52cc0da170e7d51b134105e2a06684893f1b84d1838cdf659b9384593afe",
+      "name": "sustain",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "4b911b7e1033690100d6c2049fb3a605c990c6dfd3d5602ff6aff0dd12455c74"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "49cfee99fca0b9bc5e2a46465a26a403d9ca15efa5600d866ad013b7f6230711",
+      "name": "bend",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "9bf3959299a8b3508210ba185296f8859d520d220bed08be762b00992b459792"
+    },
+    {
+      "changedPart": "flute",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "e8e081f43e2e70c86d9cd43fd83db6881a4cb600d2e556beeda1ea6b7711352b",
+      "name": "curve",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "f65a5106e37984c432f4255b62368ab129c850ed4c1fe96e4636f905f401da88"
+    },
+    {
+      "changedPart": "violin",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "b564b9707b3c32c9e98e6fbf8ede51a192f13c0ba3ad04c929ef266621dd7084",
+      "name": "string",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [
+            "A:legato"
+          ],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "f20f06157e96b45bf964c2adaf6df694427fd341439679a9401003270597abd7"
+    },
+    {
+      "changedPart": "bansuri",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "5cb2bbf7623b1297331790317f54245b70a8e546449173dd9cb05646ed3f7417",
+      "name": "bansuri",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "92cbf304b2e83e6c8d4a6e897c98700867f5d37c4df2fe3c38215a2d4ff9a260"
+    },
+    {
+      "changedPart": "sitar",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "05f8176af4d6de030fe191af6d0a7db39c938a222f440b5e3edd3a36d4c10024",
+      "name": "meend",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [
+            "A:meend"
+          ],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "184b9fa7cf73697e6ffcf1df46c1b48e7ea02060a9666fef276d9f481d037956"
+    },
+    {
+      "changedPart": "tabla",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "revision.restored"
+      ],
+      "maxTickError": "0",
+      "midi": "fc9695b735cd3687ea0df0ac397079c34054bef7dd9111633f7bffdf02bde3bd",
+      "name": "tabla",
+      "notes": 3,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [
+            "A:stroke",
+            "B:stroke",
+            "C:stroke"
+          ],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "xml": "7e655dff9acab9da298c524015b743deb7d197d98e8e233a52e118c981890404"
+    },
+    {
+      "after": {
+        "cello": "5c619d9917c4cf1268c2b8b32fd81ade6fce522d23ea197a8d28471bbc7a062b",
+        "piano": "3874eb79b7c064c244819bdd4ef36d97df9779446c69bcf40f083c794af55066",
+        "tabla": "faa535bdb8ad79a58846e0ce96aa1a9900012a8ff66cbed4cd6f161f713c34ce",
+        "veena": "9388d088adc17bb72021813b724a780b858bc74212e0b1edc7812637c33f0cb9",
+        "violin": "9e104f3dd804d922c092f064808393f397db02bafde7a6d5953730ea18bef5f4"
+      },
+      "before": {
+        "cello": "b11d069043548ba4bd1b7e52b7479285190f339e92b02e29be1a02a3192b3740",
+        "piano": "3874eb79b7c064c244819bdd4ef36d97df9779446c69bcf40f083c794af55066",
+        "tabla": "faa535bdb8ad79a58846e0ce96aa1a9900012a8ff66cbed4cd6f161f713c34ce",
+        "veena": "9388d088adc17bb72021813b724a780b858bc74212e0b1edc7812637c33f0cb9",
+        "violin": "9e104f3dd804d922c092f064808393f397db02bafde7a6d5953730ea18bef5f4"
+      },
+      "changedNotes": [
+        "cello17",
+        "cello18",
+        "cello19",
+        "cello20",
+        "cello21",
+        "cello22",
+        "cello23",
+        "cello24"
+      ],
+      "changedPart": "cello",
+      "deterministic": true,
+      "events": [
+        "project.created",
+        "revision.saved",
+        "score.created",
+        "tempo.changed",
+        "meter.changed",
+        "tradition.profile.applied",
+        "tradition.profile.applied",
+        "tradition.profile.applied",
+        "tradition.profile.applied",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "revision.saved",
+        "score.part.changed",
+        "score.note.changed",
+        "tradition.profile.applied",
+        "notation.exported",
+        "notation.imported",
+        "articulation.compiled",
+        "midi.compiled",
+        "midi.exported",
+        "midi.imported",
+        "articulation.compiled",
+        "patch.binding.validated",
+        "articulation.compiled",
+        "patch.binding.validated",
+        "revision.restored"
+      ],
+      "maxTickError": "2/7",
+      "midi": "05744ffbc8fdae3e5b330e880c0117b8389ddbbfe49b941c38d39ab02e7e8726",
+      "name": "ensemble",
+      "notes": 104,
+      "reports": [
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [
+            "tabla1:stroke",
+            "tabla2:stroke",
+            "tabla3:stroke",
+            "tabla4:stroke",
+            "tabla5:stroke",
+            "tabla6:stroke",
+            "tabla7:stroke",
+            "tabla8:stroke",
+            "tabla9:stroke",
+            "tabla10:stroke",
+            "tabla11:stroke",
+            "tabla12:stroke",
+            "tabla13:stroke",
+            "tabla14:stroke",
+            "tabla15:stroke",
+            "tabla16:stroke",
+            "tabla17:stroke",
+            "tabla18:stroke",
+            "tabla19:stroke",
+            "tabla20:stroke",
+            "tabla21:stroke",
+            "tabla22:stroke",
+            "tabla23:stroke",
+            "tabla24:stroke",
+            "tabla25:stroke"
+          ],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "movement, section, cue and phrase IDs",
+            "locks",
+            "instrument and tradition profiles",
+            "sa, tuning, tala and drone",
+            "velocity, cents, swara, bol, gesture and control curves",
+            "techniques outside four notation marks"
+          ],
+          "normalised": [
+            "order",
+            "divisions",
+            "measure and chord labels",
+            "tempo decimal",
+            "regular barlines"
+          ],
+          "preserved": [
+            "work and part IDs",
+            "title and names",
+            "pitch spelling",
+            "chromatic transpose",
+            "voices",
+            "durations",
+            "ties",
+            "meter",
+            "key fifths",
+            "clefs",
+            "tempo",
+            "basic dynamics and articulations",
+            "3:2 time modification"
+          ],
+          "unsupported": [],
+          "warnings": [
+            "Absent identities, tuning, profiles, meter, velocity and tempo use documented defaults"
+          ]
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        },
+        {
+          "errors": [],
+          "intentionallyLossy": [
+            "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+            "section, locks, pickup, phrase, chord and cue labels",
+            "tuning reference, technique and symbolic dynamics beyond explicit curves",
+            "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+            "trailing unplayed silence"
+          ],
+          "normalised": [
+            "absolute endpoints to PPQ",
+            "tempo to microseconds",
+            "ties merged",
+            "bend to 14-bit with two-semitone RPN"
+          ],
+          "preserved": [
+            "part track index and name",
+            "sounding MIDI number",
+            "velocity",
+            "tempo and meter changes",
+            "CC including sustain",
+            "pitch bend"
+          ],
+          "unsupported": [],
+          "warnings": []
+        }
+      ],
+      "restored": true,
+      "revisedMidi": "cf1b0e7280d2fa7ae8f51529ed64046ebccb90f18c6291e013c51e0c0173afaf",
+      "revisedXml": "c37ebe63f3ab7acc8ce5158b46342881ae51e320aeb1d76c1fe48bcc68ee808c",
+      "swaps": [
+        [
+          "basic",
+          "e4331bcabf51b6b4a65477d2b6643eb45c383cdc739352b0f4ed87cf128a7a85",
+          [
+            "accent"
+          ]
+        ],
+        [
+          "extended",
+          "e4331bcabf51b6b4a65477d2b6643eb45c383cdc739352b0f4ed87cf128a7a85",
+          []
+        ]
+      ],
+      "xml": "3acbcb5d675a5e899c2f22b118cbf72f6f9ee3b89642075f242c42c9e70fdb8e"
+    }
+  ],
+  "metadataExtensions": false,
+  "repeatExports": 2
+}

@@ -18,3 +18,4 @@ R03 score/time and tradition invariants pass focused tests. Next notation projec
 MusicXML writer and bounded subset importer pass basic round trip, malformed input and local XSD check. Next MIDI and channel safety.
 R07 compiled 100 overlapping fixtures twice with checked controller points, pedal and bend isolation. Next integrate operations and R03.
 Music service, explicit loss review, projection CLI and real events pass CLI integration alongside Phase 3 tests. Next build R03 corpus.
+41 local tests pass including full Phase 3 regressions and both fixture gates. XSD checked locally. Next verify six CI configurations and finalize documentation.
