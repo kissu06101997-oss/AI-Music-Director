@@ -1,0 +1,340 @@
+{
+  "settings": {
+    "rate": 48000,
+    "ppq": 960,
+    "schema": "settings/1.0"
+  },
+  "note": {
+    "id": "n",
+    "pitch": 60,
+    "onset": "0/1",
+    "duration": "1/1",
+    "velocity": 80,
+    "cents": 0,
+    "articulation": "legato",
+    "schema": "note/1.0"
+  },
+  "meter": {
+    "beat": "0/1",
+    "numerator": 4,
+    "denominator": 4,
+    "schema": "meter/1.0"
+  },
+  "tempo": {
+    "beat": "0/1",
+    "bpm": "120/1",
+    "schema": "tempo/1.0"
+  },
+  "timecode": {
+    "frame": 0,
+    "fps": "30000/1001",
+    "drop": false,
+    "schema": "timecode/1.0"
+  },
+  "cue": {
+    "id": "intro",
+    "start": 0,
+    "end": 48000,
+    "theme": "A",
+    "schema": "cue/1.0"
+  },
+  "instrument": {
+    "id": "cello",
+    "tradition": "Western",
+    "techniques": [
+      "legato"
+    ],
+    "polyphony": 1,
+    "schema": "instrument/1.0"
+  },
+  "plugin": {
+    "id": "patch",
+    "format": "VST3",
+    "version": "1",
+    "offline": true,
+    "latency": 0,
+    "rates": [
+      48000
+    ],
+    "schema": "plugin/1.0"
+  },
+  "performance": {
+    "part": "cello",
+    "firstBar": 17,
+    "lastBar": 24,
+    "direction": "soft",
+    "schema": "performance/1.0"
+  },
+  "midi": {
+    "part": "cello",
+    "channel": 1,
+    "ppq": 960,
+    "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "schema": "midi/1.0"
+  },
+  "automation": {
+    "parameter": "gain",
+    "sample": 0,
+    "value": 0.5,
+    "schema": "automation/1.0"
+  },
+  "agent": {
+    "id": "worker",
+    "role": "digest",
+    "schema": "agent/1.0"
+  },
+  "message": {
+    "sender": "worker",
+    "recipient": "director",
+    "body": "ready",
+    "schema": "message/1.0"
+  },
+  "resource": {
+    "cpu": 1,
+    "memoryMB": 64,
+    "schema": "resource/1.0"
+  },
+  "jobInput": {
+    "text": "cue",
+    "schema": "jobInput/1.0"
+  },
+  "jobOutput": {
+    "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "schema": "jobOutput/1.0"
+  },
+  "render": {
+    "id": "mix",
+    "revision": "r",
+    "rate": 48000,
+    "channels": 2,
+    "stems": [
+      "cello"
+    ],
+    "schema": "render/1.0"
+  },
+  "route": {
+    "source": "cello",
+    "target": "master",
+    "gain": 1,
+    "schema": "route/1.0"
+  },
+  "object": {
+    "id": "cello",
+    "x": 0,
+    "y": 1,
+    "z": 0,
+    "schema": "object/1.0"
+  },
+  "approval": {
+    "actor": "owner",
+    "revision": "r",
+    "scope": "edit",
+    "decision": "approved",
+    "schema": "approval/1.0"
+  },
+  "rights": {
+    "source": "local",
+    "commercial": "unknown",
+    "redistribution": "unknown",
+    "projectUse": true,
+    "schema": "rights/1.0"
+  },
+  "provenance": {
+    "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "actor": "owner",
+    "parents": [
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "operation": "import",
+    "schema": "provenance/1.0"
+  },
+  "event": {
+    "id": "e",
+    "project": "p",
+    "revision": "r",
+    "seq": "1",
+    "type": "job.started",
+    "correlation": "j",
+    "cause": "request",
+    "actor": "owner",
+    "payload": {
+      "job": "j"
+    },
+    "schema": "event/1.0"
+  },
+  "revision": {
+    "id": "r",
+    "parents": [
+      "prev"
+    ],
+    "root": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "scope": "edit",
+    "actor": "owner",
+    "schema": "revision/1.0"
+  },
+  "project": {
+    "id": "p",
+    "title": "demo",
+    "artifacts": {},
+    "assets": {},
+    "settings": {
+      "rate": 48000,
+      "ppq": 960,
+      "schema": "settings/1.0"
+    },
+    "schema": "project/1.0"
+  },
+  "part": {
+    "id": "cello",
+    "notes": [
+      {
+        "id": "n",
+        "pitch": 60,
+        "onset": "0/1",
+        "duration": "1/1",
+        "velocity": 80,
+        "cents": 0,
+        "articulation": "legato",
+        "schema": "note/1.0"
+      }
+    ],
+    "schema": "part/1.0"
+  },
+  "tempoMap": {
+    "changes": [
+      {
+        "beat": "0/1",
+        "bpm": "120/1",
+        "schema": "tempo/1.0"
+      }
+    ],
+    "schema": "tempoMap/1.0"
+  },
+  "timeline": {
+    "origin": {
+      "frame": 0,
+      "fps": "30000/1001",
+      "drop": false,
+      "schema": "timecode/1.0"
+    },
+    "frames": 1,
+    "schema": "timeline/1.0"
+  },
+  "cueSheet": {
+    "cues": [
+      {
+        "id": "intro",
+        "start": 0,
+        "end": 48000,
+        "theme": "A",
+        "schema": "cue/1.0"
+      }
+    ],
+    "schema": "cueSheet/1.0"
+  },
+  "job": {
+    "id": "j",
+    "worker": "digest",
+    "dependencies": [
+      "a"
+    ],
+    "input": {
+      "text": "cue",
+      "schema": "jobInput/1.0"
+    },
+    "resources": {
+      "cpu": 1,
+      "memoryMB": 64,
+      "schema": "resource/1.0"
+    },
+    "timeout": 10,
+    "retries": 2,
+    "approval": false,
+    "schema": "job/1.0"
+  },
+  "asset": {
+    "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "name": "tone.wav",
+    "size": 10,
+    "rights": {
+      "source": "local",
+      "commercial": "unknown",
+      "redistribution": "unknown",
+      "projectUse": true,
+      "schema": "rights/1.0"
+    },
+    "provenance": {
+      "digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "actor": "owner",
+      "parents": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "operation": "import",
+      "schema": "provenance/1.0"
+    },
+    "schema": "asset/1.0"
+  },
+  "mixer": {
+    "routes": [
+      {
+        "source": "cello",
+        "target": "master",
+        "gain": 1,
+        "schema": "route/1.0"
+      }
+    ],
+    "schema": "mixer/1.0"
+  },
+  "spatial": {
+    "objects": [
+      {
+        "id": "cello",
+        "x": 0,
+        "y": 1,
+        "z": 0,
+        "schema": "object/1.0"
+      }
+    ],
+    "layout": "stereo",
+    "schema": "spatial/1.0"
+  },
+  "score": {
+    "parts": [
+      {
+        "id": "cello",
+        "notes": [
+          {
+            "id": "n",
+            "pitch": 60,
+            "onset": "0/1",
+            "duration": "1/1",
+            "velocity": 80,
+            "cents": 0,
+            "articulation": "legato",
+            "schema": "note/1.0"
+          }
+        ],
+        "schema": "part/1.0"
+      }
+    ],
+    "tempo": {
+      "changes": [
+        {
+          "beat": "0/1",
+          "bpm": "120/1",
+          "schema": "tempo/1.0"
+        }
+      ],
+      "schema": "tempoMap/1.0"
+    },
+    "meters": [
+      {
+        "beat": "0/1",
+        "numerator": 4,
+        "denominator": 4,
+        "schema": "meter/1.0"
+      }
+    ],
+    "schema": "score/1.0"
+  }
+}

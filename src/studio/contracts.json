@@ -1,0 +1,1069 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "settings": {
+      "type": "object",
+      "properties": {
+        "rate": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "ppq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "schema": {
+          "const": "settings/1.0"
+        }
+      },
+      "required": [
+        "rate",
+        "ppq",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "note": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "pitch": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "onset": {
+          "type": "string",
+          "pattern": "^[0-9]+/[1-9][0-9]*$"
+        },
+        "duration": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*/[1-9][0-9]*$"
+        },
+        "velocity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "cents": {
+          "type": "number"
+        },
+        "articulation": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "note/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "pitch",
+        "onset",
+        "duration",
+        "velocity",
+        "cents",
+        "articulation",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "meter": {
+      "type": "object",
+      "properties": {
+        "beat": {
+          "type": "string",
+          "pattern": "^[0-9]+/[1-9][0-9]*$"
+        },
+        "numerator": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "denominator": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "schema": {
+          "const": "meter/1.0"
+        }
+      },
+      "required": [
+        "beat",
+        "numerator",
+        "denominator",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "tempo": {
+      "type": "object",
+      "properties": {
+        "beat": {
+          "type": "string",
+          "pattern": "^[0-9]+/[1-9][0-9]*$"
+        },
+        "bpm": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*/[1-9][0-9]*$"
+        },
+        "schema": {
+          "const": "tempo/1.0"
+        }
+      },
+      "required": [
+        "beat",
+        "bpm",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "timecode": {
+      "type": "object",
+      "properties": {
+        "frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fps": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*/[1-9][0-9]*$"
+        },
+        "drop": {
+          "type": "boolean"
+        },
+        "schema": {
+          "const": "timecode/1.0"
+        }
+      },
+      "required": [
+        "frame",
+        "fps",
+        "drop",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "cue": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "theme": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "cue/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "start",
+        "end",
+        "theme",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "instrument": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "tradition": {
+          "type": "string",
+          "pattern": "."
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "."
+          }
+        },
+        "polyphony": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "schema": {
+          "const": "instrument/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "tradition",
+        "techniques",
+        "polyphony",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "plugin": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "format": {
+          "type": "string",
+          "pattern": "."
+        },
+        "version": {
+          "type": "string",
+          "pattern": "."
+        },
+        "offline": {
+          "type": "boolean"
+        },
+        "latency": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rates": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "schema": {
+          "const": "plugin/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "format",
+        "version",
+        "offline",
+        "latency",
+        "rates",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "performance": {
+      "type": "object",
+      "properties": {
+        "part": {
+          "type": "string",
+          "pattern": "."
+        },
+        "firstBar": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lastBar": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "direction": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "performance/1.0"
+        }
+      },
+      "required": [
+        "part",
+        "firstBar",
+        "lastBar",
+        "direction",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "midi": {
+      "type": "object",
+      "properties": {
+        "part": {
+          "type": "string",
+          "pattern": "."
+        },
+        "channel": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16
+        },
+        "ppq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "schema": {
+          "const": "midi/1.0"
+        }
+      },
+      "required": [
+        "part",
+        "channel",
+        "ppq",
+        "digest",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "automation": {
+      "type": "object",
+      "properties": {
+        "parameter": {
+          "type": "string",
+          "pattern": "."
+        },
+        "sample": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "value": {
+          "type": "number"
+        },
+        "schema": {
+          "const": "automation/1.0"
+        }
+      },
+      "required": [
+        "parameter",
+        "sample",
+        "value",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "agent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "role": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "agent/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "role",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "message": {
+      "type": "object",
+      "properties": {
+        "sender": {
+          "type": "string",
+          "pattern": "."
+        },
+        "recipient": {
+          "type": "string",
+          "pattern": "."
+        },
+        "body": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "message/1.0"
+        }
+      },
+      "required": [
+        "sender",
+        "recipient",
+        "body",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "resource": {
+      "type": "object",
+      "properties": {
+        "cpu": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "memoryMB": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "schema": {
+          "const": "resource/1.0"
+        }
+      },
+      "required": [
+        "cpu",
+        "memoryMB",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "jobInput": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "jobInput/1.0"
+        }
+      },
+      "required": [
+        "text",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "jobOutput": {
+      "type": "object",
+      "properties": {
+        "digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "schema": {
+          "const": "jobOutput/1.0"
+        }
+      },
+      "required": [
+        "digest",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "render": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "."
+        },
+        "rate": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "channels": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "stems": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "."
+          }
+        },
+        "schema": {
+          "const": "render/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "revision",
+        "rate",
+        "channels",
+        "stems",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "route": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "pattern": "."
+        },
+        "target": {
+          "type": "string",
+          "pattern": "."
+        },
+        "gain": {
+          "type": "number"
+        },
+        "schema": {
+          "const": "route/1.0"
+        }
+      },
+      "required": [
+        "source",
+        "target",
+        "gain",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "object": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "x": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "y": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "z": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "schema": {
+          "const": "object/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "x",
+        "y",
+        "z",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "approval": {
+      "type": "object",
+      "properties": {
+        "actor": {
+          "type": "string",
+          "pattern": "."
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "."
+        },
+        "scope": {
+          "type": "string",
+          "pattern": "."
+        },
+        "decision": {
+          "enum": [
+            "approved",
+            "rejected"
+          ]
+        },
+        "schema": {
+          "const": "approval/1.0"
+        }
+      },
+      "required": [
+        "actor",
+        "revision",
+        "scope",
+        "decision",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "rights": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "pattern": "."
+        },
+        "commercial": {
+          "enum": [
+            "unknown",
+            "allowed",
+            "denied"
+          ]
+        },
+        "redistribution": {
+          "enum": [
+            "unknown",
+            "allowed",
+            "denied"
+          ]
+        },
+        "projectUse": {
+          "type": "boolean"
+        },
+        "schema": {
+          "const": "rights/1.0"
+        }
+      },
+      "required": [
+        "source",
+        "commercial",
+        "redistribution",
+        "projectUse",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "."
+        },
+        "parents": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "operation": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "provenance/1.0"
+        }
+      },
+      "required": [
+        "digest",
+        "actor",
+        "parents",
+        "operation",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "project": {
+          "type": "string",
+          "pattern": "."
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "."
+        },
+        "seq": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*$"
+        },
+        "type": {
+          "enum": [
+            "agent.started",
+            "agent.stopped",
+            "job.created",
+            "job.started",
+            "job.retry",
+            "job.failed",
+            "job.done",
+            "job.cancelled",
+            "job.progress",
+            "revision.saved",
+            "revision.restored",
+            "asset.registered",
+            "approval.recorded",
+            "error",
+            "project.created"
+          ]
+        },
+        "correlation": {
+          "type": "string",
+          "pattern": "."
+        },
+        "cause": {
+          "type": "string",
+          "pattern": "."
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "."
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "integer",
+              "boolean"
+            ]
+          }
+        },
+        "schema": {
+          "const": "event/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "project",
+        "revision",
+        "seq",
+        "type",
+        "correlation",
+        "cause",
+        "actor",
+        "payload",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "revision": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "parents": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "."
+          }
+        },
+        "root": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "scope": {
+          "type": "string",
+          "pattern": "."
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "revision/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "parents",
+        "root",
+        "scope",
+        "actor",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "project": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "title": {
+          "type": "string",
+          "pattern": "."
+        },
+        "artifacts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "assets": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/asset"
+          }
+        },
+        "settings": {
+          "$ref": "#/$defs/settings"
+        },
+        "schema": {
+          "const": "project/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "artifacts",
+        "assets",
+        "settings",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "part": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/note"
+          }
+        },
+        "schema": {
+          "const": "part/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "notes",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "tempoMap": {
+      "type": "object",
+      "properties": {
+        "changes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/tempo"
+          }
+        },
+        "schema": {
+          "const": "tempoMap/1.0"
+        }
+      },
+      "required": [
+        "changes",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "timeline": {
+      "type": "object",
+      "properties": {
+        "origin": {
+          "$ref": "#/$defs/timecode"
+        },
+        "frames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "schema": {
+          "const": "timeline/1.0"
+        }
+      },
+      "required": [
+        "origin",
+        "frames",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "cueSheet": {
+      "type": "object",
+      "properties": {
+        "cues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cue"
+          }
+        },
+        "schema": {
+          "const": "cueSheet/1.0"
+        }
+      },
+      "required": [
+        "cues",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "job": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "."
+        },
+        "worker": {
+          "enum": [
+            "digest",
+            "join"
+          ]
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "."
+          }
+        },
+        "input": {
+          "$ref": "#/$defs/jobInput"
+        },
+        "resources": {
+          "$ref": "#/$defs/resource"
+        },
+        "timeout": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "retries": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "approval": {
+          "type": "boolean"
+        },
+        "schema": {
+          "const": "job/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "worker",
+        "dependencies",
+        "input",
+        "resources",
+        "timeout",
+        "retries",
+        "approval",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "asset": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "name": {
+          "type": "string",
+          "pattern": "."
+        },
+        "size": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rights": {
+          "$ref": "#/$defs/rights"
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        },
+        "schema": {
+          "const": "asset/1.0"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "size",
+        "rights",
+        "provenance",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "mixer": {
+      "type": "object",
+      "properties": {
+        "routes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/route"
+          }
+        },
+        "schema": {
+          "const": "mixer/1.0"
+        }
+      },
+      "required": [
+        "routes",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "spatial": {
+      "type": "object",
+      "properties": {
+        "objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/object"
+          }
+        },
+        "layout": {
+          "type": "string",
+          "pattern": "."
+        },
+        "schema": {
+          "const": "spatial/1.0"
+        }
+      },
+      "required": [
+        "objects",
+        "layout",
+        "schema"
+      ],
+      "additionalProperties": false
+    },
+    "score": {
+      "type": "object",
+      "properties": {
+        "parts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/part"
+          }
+        },
+        "tempo": {
+          "$ref": "#/$defs/tempoMap"
+        },
+        "meters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/meter"
+          }
+        },
+        "schema": {
+          "const": "score/1.0"
+        }
+      },
+      "required": [
+        "parts",
+        "tempo",
+        "meters",
+        "schema"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

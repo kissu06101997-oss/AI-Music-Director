@@ -22,3 +22,7 @@ renders/
 *.component
 *.so
 *.dylib
+
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
