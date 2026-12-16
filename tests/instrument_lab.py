@@ -90,6 +90,26 @@ def compile_lab(root, formats):
         print(fmt, sha(root / target), flush=True)
 
 
+def chord_levels(data, rate):
+    """Measure both fundamentals after the second attack and before pitch bend."""
+    import cmath
+    import math
+
+    window = data[rate * 15 // 100 : rate * 23 // 100]
+    weights = [math.sin(math.pi * i / len(window)) ** 2 for i in range(len(window))]
+    return {
+        note: 2
+        * abs(
+            sum(
+                x * weights[i] * cmath.exp(-2j * math.pi * freq * i / rate)
+                for i, x in enumerate(window)
+            )
+        )
+        / sum(weights)
+        for note, freq in (("A4", 440), ("E5", 440 * 2 ** (7 / 12)))
+    }
+
+
 def probe():
     import array
     import math
@@ -207,6 +227,8 @@ def probe():
                                 math.isfinite(x) and abs(x) < 1 for x in data
                             )
                             hashes[mode] = sha(audio)
+                            if mode in ("print", "mono"):
+                                evidence[mode + "Chord"] = chord_levels(data, rate)
                             if mode == "print":
                                 evidence["peak"] = max(map(abs, data))
                                 evidence["tailPeak"] = max(
@@ -229,12 +251,12 @@ def probe():
                             distinctControls=len(set(hashes.values())) == 5,
                         )
                         print("KEYS_RESULT " + encode(evidence), flush=True)
-                        if fmt != "AU":
-                            assert (
-                                evidence["exactRestore"]
-                                and evidence["distinctControls"]
-                            )
-                            assert evidence["tailPeak"] > 0 and evidence["endPeak"] == 0
+                        assert evidence["exactRestore"] and evidence["distinctControls"]
+                        assert evidence["tailPeak"] > 0
+                        assert evidence["endPeak"] <= (1e-4 if fmt == "AU" else 0)
+                        chord = evidence["printChord"]
+                        assert min(chord.values()) > 1e-5
+                        assert chord["E5"] > 2 * evidence["monoChord"]["E5"]
 
 
 if __name__ == "__main__":
