@@ -24,7 +24,7 @@ Owner authorized 5A–H only. Baseline main b501d6617a7657df5f42e76a3c784476aa36
 - [x] 5A Contracts and replay
 - [x] 5B Discovery and asset closure
 - [x] 5C Supervised piano. Windows offline, pedal A/B and three repeat prints per rate. See R08_PIANO.json.
-- [ ] 5D Native graph and print
+- [x] 5D Native dry path. Both rates and compensated impulses tested. Publication, host and lab gates follow.
 - [ ] 5E Host laboratory
 - [ ] 5F Device tests
 - [ ] 5G Ensemble and revision
