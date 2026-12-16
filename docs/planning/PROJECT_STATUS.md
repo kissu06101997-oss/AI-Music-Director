@@ -8,10 +8,26 @@
 | 4 | Approved | [Completion](../validation/PHASE_4_COMPLETION_REPORT.md) |
 | 5 | IMPLEMENTED — FINAL QUALIFICATION PENDING | [Qualification](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) |
 | 6 | Offline M0–M7 implemented. Acceptance pending R06, R12 and predecessor gates | [Handoff](../validation/PHASE_6_COMPLETION_REPORT.md) |
-| 6B | Readiness delivered. Production awaits explicit owner approval | [Report](../validation/PHASE_6B_READINESS_REPORT.md) |
+| 6B | Owner authorized offline production from 262a73c. Implementation underway | [Report](../validation/PHASE_6B_READINESS_REPORT.md) |
 | 7 | NO-GO. No authorization or implementation | [Readiness](../validation/PHASE_7_READINESS.md) |
 
-## Current handoff | Phase 6B research
+## Phase 6B execution
+
+Follow the [approved milestones](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.md) and [test gates](../validation/PHASE_6B_ACCEPTANCE_CRITERIA.md). Retain Q1–Q8, R06/R12 and stop before Phase 7.
+
+- [x] M0 main and origin matched 262a73c, six CI jobs passed. Baseline Windows 69 tests in 37.546 s, doctor, demo, 119 private files and 50 review clips verified.
+- [ ] M1 seat, policy and provenance contracts
+- [ ] M2 evidence and alternative plans
+- [ ] M3 time, grooves and score projection
+- [ ] M4 existing instruments and mapping tests
+- [ ] M5 regional acoustics and electronics
+- [ ] M6 orchestral expansion
+- [ ] M7 catalogue and qualification
+- [ ] M8 section freeze, review and restoration
+- [ ] M9 T01 then T02–T15
+- [ ] M10 regression and owner handoff
+
+## Earlier handoff | Phase 6B research
 
 Research only from 71e88b7. [Isolated study](../validation/PHASE_6B_FEASIBILITY_REPORT.md), design, catalogue, rights matrix, 15 benchmarks and [M0–M10 plan](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.md) prepared. 69 local tests passed. Listen to renders/Phase6B/Signal.wav. Post-push receipt in renders/Phase6B/HANDOFF.json. Stop here. Remaining blockers include owner implementation approval, qualified regional sources, R06/R12 and Q1–Q8. Next action after authorization is M0 verification against the approved revision. No production, Phase 7, purchasing or licence decision.
 

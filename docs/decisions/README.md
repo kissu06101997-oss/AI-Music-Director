@@ -49,6 +49,8 @@ Under D16, bind host-selected choices to immutable proposals, deterministic depe
 
 R01/02/04/06/07/08/12/15/19/25/29/34 use the [operator guide](../implementation/PHASE_6_MUSIC_DIRECTOR.md), [measured evidence](../validation/PHASE_6_TEST_RESULTS.md) and [carried-forward terms](../licensing/PHASE_6_DEPENDENCIES.md). Recheck affected metrics after any binding or calibration change. No change to project licence or Phase 5 prerequisites.
 
-## D18 | Phase 6B readiness authorized, design proposed
+## D18 | Owner approved offline Phase 6B implementation
+
+Authorization from 262a73c activates M0–M10 under D16 and D17. Retain every predecessor gate. History follows.
 
 The owner authorized an extension of Phase 6 for research, architecture, planning and small isolated probes from 71e88b7. No production authorization. Propose preserving Score IR and the existing job, review and event boundaries, using separately versioned style, seat and contact records, and grouped offline renders. This avoids per-tradition score forks and generic patch substitution, at the cost of more dependency tracking, source clearance and validation. Compare grouped versus direct prints before scaling. Reject uncertain rights, unavailable contacts and unauthorized execution. Keep D16/D17, R01–35 and Q1–Q8. See [architecture](../architecture/PHASE_6B_ARCHITECTURE.md), [terms](../licensing/PHASE_6B_DEPENDENCIES_AND_ASSETS.md) and [decision](../validation/PHASE_6B_READINESS_REPORT.md). Owner approval is required before adopting the proposed implementation and gates.
