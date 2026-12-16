@@ -53,3 +53,80 @@ class Records(unittest.TestCase):
             dict(c, position=1200),
         ]:
             self.assertRaises(ValueError, compile_line, s, line, r, cap, [bad])
+
+
+class Planning(unittest.TestCase):
+    def test_pair(self):
+        from studio.cine_plan import PROFILES, alternatives, brief
+
+        for k in PROFILES:
+            q = {"schema": "cinema/1.0", "text": k, "style": k, "seed": 71}
+            a, b = alternatives(brief(q))
+            self.assertNotEqual(a["style"]["melody"], b["style"]["melody"])
+            self.assertNotEqual(a["style"]["rhythm"], b["style"]["rhythm"])
+            self.assertEqual(a, alternatives(brief(q))[0])
+        self.assertEqual(
+            brief(
+                {
+                    "schema": "cinema/1.0",
+                    "text": "Telugu mass hero at 145 bpm",
+                    "seed": 7,
+                }
+            )["bpm"],
+            145,
+        )
+        for data in (
+            dict(q, text="clone melody"),
+            dict(q, text="  "),
+            dict(q, shell="ls"),
+            dict(q, style="unverified"),
+        ):
+            self.assertRaises(ValueError, brief, data)
+
+
+def grid_cases():
+    from fractions import Fraction as F
+
+    from studio.cine_score import groove
+    from studio.performance import compile_score
+    from studio.score import measures, ratio, validate
+    from studio.timing import musical
+
+    rows = []
+    for case in range(48):
+        s = blank()
+        m = 3 + case % 3
+        s.update(
+            bars=2,
+            meters=[
+                {"beat": "0/1", "numerator": m, "denominator": 4},
+                {"beat": ratio(m), "numerator": 4, "denominator": 4},
+            ],
+            tempo=[
+                {"beat": "0/1", "bpm": ratio(82 + case)},
+                {"beat": ratio(m), "bpm": ratio(133 - case)},
+            ],
+        )
+        for step in (2, 3):
+            line = part("Player" + str(step))
+            for j, (_, at, end, _) in enumerate(measures(s)):
+                for k, x in enumerate(groove(end - at, step * 2, case % 2)):
+                    t = at + x
+                    exact = (
+                        min(t, m) * 60 / (82 + case)
+                        + max(t - m, F(0)) * 60 / (133 - case)
+                    ) * 48000
+                    assert abs(musical(t, s["tempo"]) - exact) <= F(1, 2)
+                    line["notes"].append(
+                        note(f"N{step}_{j}_{k}", t, F(1, 4), 60 + case % 7, j + 1)
+                    )
+            s["parts"].append(line)
+        a = compile_score(validate(s))
+        assert a == compile_score(validate(s))
+        rows.append(fingerprint([s, a]))
+    return rows
+
+
+class Grooves(unittest.TestCase):
+    def test_maps(self):
+        self.assertEqual(len(set(grid_cases())), 48)

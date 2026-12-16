@@ -17,8 +17,8 @@ Follow the [approved milestones](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.
 
 - [x] M0 main and origin matched 262a73c, six CI jobs passed. Baseline Windows 69 tests in 37.546 s, doctor, demo, 119 private files and 50 review clips verified.
 - [x] M1 Validated seat, permission, migration and contact primitives. 11 tests passed. Full service wiring follows — seat, policy and provenance contracts
-- [ ] M2 evidence and alternative plans
-- [ ] M3 time, grooves and score projection
+- [x] M2 Two competing plans per intent, style and source controls tested — evidence and alternative plans
+- [x] M3 48 maps and legacy R03/R07 tested. Full ensemble validation follows — time, grooves and score projection
 - [ ] M4 existing instruments and mapping tests
 - [ ] M5 regional acoustics and electronics
 - [ ] M6 orchestral expansion
