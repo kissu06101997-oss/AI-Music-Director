@@ -1,0 +1,163 @@
+{
+  "seed": 612,
+  "windowFrames": 4800,
+  "rate": 48000,
+  "results": [
+    {
+      "expected": "clip",
+      "plantedFrame": 4957,
+      "first": {
+        "kind": "clip",
+        "startFrame": 4800,
+        "endFrame": 9600,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": 1.0,
+        "unit": "full scale"
+      }
+    },
+    {
+      "expected": "clip",
+      "plantedFrame": 9757,
+      "first": {
+        "kind": "clip",
+        "startFrame": 9600,
+        "endFrame": 14400,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": 1.0,
+        "unit": "full scale"
+      }
+    },
+    {
+      "expected": "clip",
+      "plantedFrame": 14557,
+      "first": {
+        "kind": "clip",
+        "startFrame": 14400,
+        "endFrame": 19200,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": 1.0,
+        "unit": "full scale"
+      }
+    },
+    {
+      "expected": "silence",
+      "plantedFrame": 4957,
+      "first": {
+        "kind": "silence",
+        "startFrame": 9600,
+        "endFrame": 14400,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": 0.0,
+        "unit": "full scale"
+      }
+    },
+    {
+      "expected": "silence",
+      "plantedFrame": 9757,
+      "first": {
+        "kind": "silence",
+        "startFrame": 14400,
+        "endFrame": 19200,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": 0.0,
+        "unit": "full scale"
+      }
+    },
+    {
+      "expected": "silence",
+      "plantedFrame": 14557,
+      "first": {
+        "kind": "silence",
+        "startFrame": 19200,
+        "endFrame": 24000,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": 0.0,
+        "unit": "full scale"
+      }
+    },
+    {
+      "expected": "polarity",
+      "plantedFrame": 4957,
+      "first": {
+        "kind": "polarity",
+        "startFrame": 9600,
+        "endFrame": 14400,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": -1.0,
+        "unit": "correlation"
+      }
+    },
+    {
+      "expected": "polarity",
+      "plantedFrame": 9757,
+      "first": {
+        "kind": "polarity",
+        "startFrame": 14400,
+        "endFrame": 19200,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": -1.0,
+        "unit": "correlation"
+      }
+    },
+    {
+      "expected": "polarity",
+      "plantedFrame": 14557,
+      "first": {
+        "kind": "polarity",
+        "startFrame": 19200,
+        "endFrame": 24000,
+        "channel": "L",
+        "lagFrames": 0,
+        "value": -1.0,
+        "unit": "correlation"
+      }
+    },
+    {
+      "expected": "offset",
+      "plantedFrame": 4957,
+      "first": {
+        "kind": "offset",
+        "startFrame": 9600,
+        "endFrame": 14400,
+        "channel": "L",
+        "lagFrames": -31,
+        "value": 1.0,
+        "unit": "correlation"
+      }
+    },
+    {
+      "expected": "offset",
+      "plantedFrame": 9757,
+      "first": {
+        "kind": "offset",
+        "startFrame": 9600,
+        "endFrame": 14400,
+        "channel": "L",
+        "lagFrames": 11,
+        "value": 0.9830758816200188,
+        "unit": "correlation"
+      }
+    },
+    {
+      "expected": "offset",
+      "plantedFrame": 14557,
+      "first": {
+        "kind": "offset",
+        "startFrame": 14400,
+        "endFrame": 19200,
+        "channel": "L",
+        "lagFrames": 47,
+        "value": 0.9851727622665213,
+        "unit": "correlation"
+      }
+    }
+  ]
+}
