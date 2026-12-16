@@ -336,5 +336,209 @@
       }
     ],
     "schema": "score/1.0"
+  },
+  "instrumentBinding": {
+    "id": "a",
+    "instrument": "a",
+    "family": "a",
+    "profile": "a",
+    "part": "a",
+    "score": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "backend": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "patch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "rig": "none",
+    "rights": {
+      "samples": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "instrument": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "state": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "preset": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "visuals": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "grant": "a",
+    "fallback": "block",
+    "schema": "instrumentBinding/1.0"
+  },
+  "backendProbe": {
+    "id": "a",
+    "kind": "external",
+    "binary": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "classID": "a",
+    "plugin": "a",
+    "os": "a",
+    "arch": "a",
+    "build": "a",
+    "driver": "a",
+    "rate": 44100,
+    "layout": [
+      "L",
+      "R"
+    ],
+    "offline": false,
+    "realtimeOnly": false,
+    "block": 1,
+    "latency": 0,
+    "tail": 0,
+    "coldMs": 0,
+    "peakKB": 0,
+    "streamBytes": 0,
+    "cpuMs": 0,
+    "evidence": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "date": "a",
+    "schema": "backendProbe/1.0"
+  },
+  "patchMap": {
+    "id": "a",
+    "dependencies": {
+      "a": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "preset": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "state": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "bank": 0,
+    "program": 0,
+    "low": 0,
+    "high": 0,
+    "voices": 1,
+    "actions": {
+      "a": {
+        "trigger": "a",
+        "lead": 0,
+        "exclusive": "a",
+        "release": "a",
+        "reset": "a"
+      }
+    },
+    "layers": [
+      {
+        "low": 1,
+        "high": 127,
+        "sequence": "a"
+      }
+    ],
+    "cc": {
+      "a": "a"
+    },
+    "bend": 0,
+    "precision": 0,
+    "scope": "note",
+    "tuning": "a",
+    "parameters": {
+      "a": {
+        "units": "a",
+        "minimum": 0,
+        "maximum": 0,
+        "default": 0,
+        "granularity": "a"
+      }
+    },
+    "schema": "patchMap/1.0"
+  },
+  "rigMap": {
+    "id": "a",
+    "model": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "texture": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "units": "a",
+    "axes": "a",
+    "targets": [
+      "a"
+    ],
+    "controls": {
+      "a": {
+        "target": "a",
+        "curve": [
+          {
+            "input": 0,
+            "output": 0
+          },
+          {
+            "input": 1,
+            "output": 20
+          }
+        ],
+        "contact": "a",
+        "release": "a"
+      }
+    },
+    "schema": "rigMap/1.0"
+  },
+  "instrumentState": {
+    "instance": "a",
+    "binding": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "revision": "a",
+    "epoch": 0,
+    "frame": "0",
+    "voices": {
+      "a": {
+        "voice": 0,
+        "down": false,
+        "technique": "a",
+        "value": 0
+      }
+    },
+    "controllers": {
+      "a": 0
+    },
+    "bends": {
+      "a": 0
+    },
+    "parameters": {
+      "a": 0
+    },
+    "preset": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "counters": {
+      "a": 0
+    },
+    "sequence": 0,
+    "fidelity": [],
+    "schema": "instrumentState/1.0"
+  },
+  "performanceBatch": {
+    "score": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "performance": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "instance": "a",
+    "rate": 44100,
+    "epoch": 0,
+    "frame": "0",
+    "job": "a",
+    "event": "a",
+    "actions": [
+      {
+        "offset": 0,
+        "ordinal": 0,
+        "note": "a",
+        "voice": 0,
+        "kind": "on",
+        "value": 0,
+        "technique": "a",
+        "intended": "0",
+        "outcome": "applied"
+      }
+    ],
+    "schema": "performanceBatch/1.0"
+  },
+  "renderReceipt": {
+    "render": "a",
+    "job": "a",
+    "revision": "a",
+    "backend": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "graph": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "timing": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "rate": 44100,
+    "layout": [
+      "L",
+      "R"
+    ],
+    "start": "0",
+    "end": "1",
+    "tail": "0",
+    "dropouts": 0,
+    "stems": {
+      "a": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "qc": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "provenance": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "rights": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "reproducibility": "a",
+    "invalidation": [],
+    "schema": "renderReceipt/1.0"
   }
 }
