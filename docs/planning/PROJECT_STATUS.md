@@ -57,3 +57,5 @@ Checklist in execution order: M0 baseline → M1 direction → M2 reference revi
 - [x] M1 typed proposals, 21 roles, lease isolation and keyed replay. Eight Director and queue tests passed. Next connect research and players.
 
 - [x] M2 local descriptor extraction and R04 screen. Ten transpositions found, zero unrelated flags. Reference-bearing projects require review before printing.
+
+- [x] M3 score arrangement and eight performer roles. Four local CLI drafts rendered in LanternRiver, GlassKites, RainSteps and MorningBird. R06 review pending. Next M4–6 analysis, mix and candidate QC.

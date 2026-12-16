@@ -147,6 +147,9 @@ def inventory(p, build=BUILD, lab=LAB, rate=48000):
 def plans(p, base, rate, bright=(), build=BUILD, lab=LAB):
     p.need("CONTROL_PLUGINS")
     s = load(p, base)
+    from .commission import check_render
+
+    check_render(p, base, s)
     ensure(s["parts"] and len(s["parts"]) <= 32, "expected one to 32 parts")
     ensure(set(bright) <= {x["id"] for x in s["parts"]}, "unknown part")
     info = inventory(p, build, lab, rate)

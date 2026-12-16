@@ -326,7 +326,7 @@ class Project:
                 state["title"] = title
             for key, value in changes.items():
                 child(self.path, key)
-                if key == "music":
+                if key == "music" or key.startswith(("direction.", "master.")):
                     raise PermissionError("reserved musical score")
                 kind = value["schema"].split("/")[0]
                 if kind not in {

@@ -82,3 +82,33 @@ class Direction(unittest.TestCase):
         )
         self.assertEqual(next(iter(Queue(p).jobs().values()))["state"], "cancelled")
         self.assertNotIn("oops", str(list(p.events())))
+
+    def test_adapter(self):
+        from studio.contracts import encode
+        from studio.direction_cli import host, local_proposal
+
+        class Fixture:
+            model_digest = "a" * 64
+
+            def generate(self, prompt, **kw):
+                return encode(REQUEST).encode()
+
+        p = self.p
+        self.assertRaises(PermissionError, local_proposal, p, p.head, "m", "test")
+        self.assertRaises(
+            PermissionError,
+            host,
+            p,
+            p.head,
+            "x",
+            {"schema": "direction/1.0", "operation": "approve", "data": {}},
+        )
+        r = local_proposal(
+            p,
+            p.head,
+            "fixture",
+            "unit test",
+            provider=Fixture(),
+            approved_digest="a" * 64,
+        )
+        self.assertEqual(document(p, r, "brief")["modelDigest"], "a" * 64)

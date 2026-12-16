@@ -30,6 +30,9 @@ def parser():
     groups = p.add_subparsers(dest="group", required=True)
     add_music(groups)
     add_audio(groups)
+    from .direction_cli import add_direction
+
+    add_direction(groups)
     groups.add_parser("doctor", help="runtime diagnostics")
     groups.add_parser(
         "demo", help="create and verify a new fixture project"
@@ -92,6 +95,10 @@ def dispatch(a):
     g = a.group
     if g in {"score", "performance", "tradition", "patch"}:
         return music_command(root, a)
+    if g == "director":
+        from .direction_cli import direction_command
+
+        return direction_command(root, a)
     if g == "audio":
         return audio_command(root, a)
     if g == "doctor":

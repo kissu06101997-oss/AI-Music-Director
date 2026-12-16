@@ -291,12 +291,19 @@ def approved(p, base, scope):
         raise PermissionError("review required")
 
 
-def propose(p, base, key, request, origin="rules"):
+def propose(p, base, key, request, origin="rules", *, model_digest=None):
     ensure(origin in ("rules", "host", "local-model"), "origin")
-    token = fingerprint(["propose", base, request, origin])
+    ensure((origin == "local-model") == bool(model_digest), "model identity")
+    token = fingerprint(["propose", base, request, origin, model_digest])
     if prior := existing(p, key, token):
         return prior
+    ensure(
+        "direction.choice" not in p._base(base)["artifacts"],
+        "start a new brief project",
+    )
     brief = interpret(request)
+    if model_digest:
+        brief["modelDigest"] = model_digest
     tasks = {
         "assign": Task(0, (), lambda: roles()),
         "brief": Task(1, ("assign",), lambda assign: dict(brief, origin=origin)),
