@@ -1,0 +1,530 @@
+[
+  {
+    "rate": 44100,
+    "pedal": true,
+    "files": {
+      "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+      "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+      "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+      "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f"
+    },
+    "preset": [
+      0,
+      0
+    ],
+    "build": "FluidSynth 2.6.4",
+    "ms": 163.033,
+    "frames": 269824,
+    "args": [
+      "-ni",
+      "-f",
+      "empty.cfg",
+      "-R",
+      "0",
+      "-C",
+      "0",
+      "-r",
+      "44100",
+      "-F",
+      "upright.wav",
+      "-T",
+      "wav",
+      "-O",
+      "s16",
+      "UprightPianoKW-small-20190703.sf2",
+      "input.mid"
+    ],
+    "report": {
+      "preserved": [
+        "part track index and name",
+        "sounding MIDI number",
+        "velocity",
+        "tempo and meter changes",
+        "CC including sustain",
+        "pitch bend"
+      ],
+      "normalised": [
+        "absolute endpoints to PPQ",
+        "tempo to microseconds",
+        "ties merged",
+        "bend to 14-bit with two-semitone RPN"
+      ],
+      "intentionallyLossy": [
+        "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+        "section, locks, pickup, phrase, chord and cue labels",
+        "tuning reference, technique and symbolic dynamics beyond explicit curves",
+        "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+        "trailing unplayed silence"
+      ],
+      "unsupported": [],
+      "warnings": [],
+      "errors": []
+    },
+    "midi": "ea2ab66fd7f47b5b3cb0d13507f96286f922de3ba6c1c6a6d70f6bfec3e56ef9",
+    "pcm": "c12a77bf8c44f866f38199e5dab5239492d291dd67c78be79c4ce3f67909fdff",
+    "state": "95317d391cb4d9643468ea4da0762e73766ada1b4bd3722e8324922898fe3762"
+  },
+  {
+    "rate": 44100,
+    "pedal": true,
+    "files": {
+      "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+      "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+      "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+      "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f"
+    },
+    "preset": [
+      0,
+      0
+    ],
+    "build": "FluidSynth 2.6.4",
+    "ms": 147.983,
+    "frames": 269824,
+    "args": [
+      "-ni",
+      "-f",
+      "empty.cfg",
+      "-R",
+      "0",
+      "-C",
+      "0",
+      "-r",
+      "44100",
+      "-F",
+      "upright.wav",
+      "-T",
+      "wav",
+      "-O",
+      "s16",
+      "UprightPianoKW-small-20190703.sf2",
+      "input.mid"
+    ],
+    "report": {
+      "preserved": [
+        "part track index and name",
+        "sounding MIDI number",
+        "velocity",
+        "tempo and meter changes",
+        "CC including sustain",
+        "pitch bend"
+      ],
+      "normalised": [
+        "absolute endpoints to PPQ",
+        "tempo to microseconds",
+        "ties merged",
+        "bend to 14-bit with two-semitone RPN"
+      ],
+      "intentionallyLossy": [
+        "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+        "section, locks, pickup, phrase, chord and cue labels",
+        "tuning reference, technique and symbolic dynamics beyond explicit curves",
+        "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+        "trailing unplayed silence"
+      ],
+      "unsupported": [],
+      "warnings": [],
+      "errors": []
+    },
+    "midi": "ea2ab66fd7f47b5b3cb0d13507f96286f922de3ba6c1c6a6d70f6bfec3e56ef9",
+    "pcm": "c12a77bf8c44f866f38199e5dab5239492d291dd67c78be79c4ce3f67909fdff",
+    "state": "95317d391cb4d9643468ea4da0762e73766ada1b4bd3722e8324922898fe3762"
+  },
+  {
+    "rate": 44100,
+    "pedal": true,
+    "files": {
+      "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+      "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+      "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+      "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f"
+    },
+    "preset": [
+      0,
+      0
+    ],
+    "build": "FluidSynth 2.6.4",
+    "ms": 139.764,
+    "frames": 269824,
+    "args": [
+      "-ni",
+      "-f",
+      "empty.cfg",
+      "-R",
+      "0",
+      "-C",
+      "0",
+      "-r",
+      "44100",
+      "-F",
+      "upright.wav",
+      "-T",
+      "wav",
+      "-O",
+      "s16",
+      "UprightPianoKW-small-20190703.sf2",
+      "input.mid"
+    ],
+    "report": {
+      "preserved": [
+        "part track index and name",
+        "sounding MIDI number",
+        "velocity",
+        "tempo and meter changes",
+        "CC including sustain",
+        "pitch bend"
+      ],
+      "normalised": [
+        "absolute endpoints to PPQ",
+        "tempo to microseconds",
+        "ties merged",
+        "bend to 14-bit with two-semitone RPN"
+      ],
+      "intentionallyLossy": [
+        "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+        "section, locks, pickup, phrase, chord and cue labels",
+        "tuning reference, technique and symbolic dynamics beyond explicit curves",
+        "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+        "trailing unplayed silence"
+      ],
+      "unsupported": [],
+      "warnings": [],
+      "errors": []
+    },
+    "midi": "ea2ab66fd7f47b5b3cb0d13507f96286f922de3ba6c1c6a6d70f6bfec3e56ef9",
+    "pcm": "c12a77bf8c44f866f38199e5dab5239492d291dd67c78be79c4ce3f67909fdff",
+    "state": "95317d391cb4d9643468ea4da0762e73766ada1b4bd3722e8324922898fe3762"
+  },
+  {
+    "rate": 44100,
+    "pedal": false,
+    "files": {
+      "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+      "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+      "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+      "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f"
+    },
+    "preset": [
+      0,
+      0
+    ],
+    "build": "FluidSynth 2.6.4",
+    "ms": 176.107,
+    "frames": 247808,
+    "args": [
+      "-ni",
+      "-f",
+      "empty.cfg",
+      "-R",
+      "0",
+      "-C",
+      "0",
+      "-r",
+      "44100",
+      "-F",
+      "upright.wav",
+      "-T",
+      "wav",
+      "-O",
+      "s16",
+      "UprightPianoKW-small-20190703.sf2",
+      "input.mid"
+    ],
+    "report": {
+      "preserved": [
+        "part track index and name",
+        "sounding MIDI number",
+        "velocity",
+        "tempo and meter changes",
+        "CC including sustain",
+        "pitch bend"
+      ],
+      "normalised": [
+        "absolute endpoints to PPQ",
+        "tempo to microseconds",
+        "ties merged",
+        "bend to 14-bit with two-semitone RPN"
+      ],
+      "intentionallyLossy": [
+        "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+        "section, locks, pickup, phrase, chord and cue labels",
+        "tuning reference, technique and symbolic dynamics beyond explicit curves",
+        "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+        "trailing unplayed silence"
+      ],
+      "unsupported": [],
+      "warnings": [],
+      "errors": []
+    },
+    "midi": "8c67bb6e5e4675fbd85af448be642efb423ef60a70a8306890a40a3687f9c4f2",
+    "pcm": "eb544f8eca8e537347fb07c36fe5eda831bf790e41aa1f2a1fdb52301e4d2935",
+    "state": "95317d391cb4d9643468ea4da0762e73766ada1b4bd3722e8324922898fe3762"
+  },
+  {
+    "rate": 48000,
+    "pedal": true,
+    "files": {
+      "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+      "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+      "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+      "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f"
+    },
+    "preset": [
+      0,
+      0
+    ],
+    "build": "FluidSynth 2.6.4",
+    "ms": 150.693,
+    "frames": 293376,
+    "args": [
+      "-ni",
+      "-f",
+      "empty.cfg",
+      "-R",
+      "0",
+      "-C",
+      "0",
+      "-r",
+      "48000",
+      "-F",
+      "upright.wav",
+      "-T",
+      "wav",
+      "-O",
+      "s16",
+      "UprightPianoKW-small-20190703.sf2",
+      "input.mid"
+    ],
+    "report": {
+      "preserved": [
+        "part track index and name",
+        "sounding MIDI number",
+        "velocity",
+        "tempo and meter changes",
+        "CC including sustain",
+        "pitch bend"
+      ],
+      "normalised": [
+        "absolute endpoints to PPQ",
+        "tempo to microseconds",
+        "ties merged",
+        "bend to 14-bit with two-semitone RPN"
+      ],
+      "intentionallyLossy": [
+        "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+        "section, locks, pickup, phrase, chord and cue labels",
+        "tuning reference, technique and symbolic dynamics beyond explicit curves",
+        "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+        "trailing unplayed silence"
+      ],
+      "unsupported": [],
+      "warnings": [],
+      "errors": []
+    },
+    "midi": "ea2ab66fd7f47b5b3cb0d13507f96286f922de3ba6c1c6a6d70f6bfec3e56ef9",
+    "pcm": "61e226c3303bfce50aa191cda2f9d4014189e2c84b403b1f98d0da927090e923",
+    "state": "a4cbfd4009a6922c4e100b9e7ed3a9a61b61e3d7e88c49f55917eb3beeee37bf"
+  },
+  {
+    "rate": 48000,
+    "pedal": true,
+    "files": {
+      "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+      "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+      "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+      "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f"
+    },
+    "preset": [
+      0,
+      0
+    ],
+    "build": "FluidSynth 2.6.4",
+    "ms": 149.612,
+    "frames": 293376,
+    "args": [
+      "-ni",
+      "-f",
+      "empty.cfg",
+      "-R",
+      "0",
+      "-C",
+      "0",
+      "-r",
+      "48000",
+      "-F",
+      "upright.wav",
+      "-T",
+      "wav",
+      "-O",
+      "s16",
+      "UprightPianoKW-small-20190703.sf2",
+      "input.mid"
+    ],
+    "report": {
+      "preserved": [
+        "part track index and name",
+        "sounding MIDI number",
+        "velocity",
+        "tempo and meter changes",
+        "CC including sustain",
+        "pitch bend"
+      ],
+      "normalised": [
+        "absolute endpoints to PPQ",
+        "tempo to microseconds",
+        "ties merged",
+        "bend to 14-bit with two-semitone RPN"
+      ],
+      "intentionallyLossy": [
+        "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+        "section, locks, pickup, phrase, chord and cue labels",
+        "tuning reference, technique and symbolic dynamics beyond explicit curves",
+        "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+        "trailing unplayed silence"
+      ],
+      "unsupported": [],
+      "warnings": [],
+      "errors": []
+    },
+    "midi": "ea2ab66fd7f47b5b3cb0d13507f96286f922de3ba6c1c6a6d70f6bfec3e56ef9",
+    "pcm": "61e226c3303bfce50aa191cda2f9d4014189e2c84b403b1f98d0da927090e923",
+    "state": "a4cbfd4009a6922c4e100b9e7ed3a9a61b61e3d7e88c49f55917eb3beeee37bf"
+  },
+  {
+    "rate": 48000,
+    "pedal": true,
+    "files": {
+      "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+      "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+      "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+      "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f"
+    },
+    "preset": [
+      0,
+      0
+    ],
+    "build": "FluidSynth 2.6.4",
+    "ms": 150.005,
+    "frames": 293376,
+    "args": [
+      "-ni",
+      "-f",
+      "empty.cfg",
+      "-R",
+      "0",
+      "-C",
+      "0",
+      "-r",
+      "48000",
+      "-F",
+      "upright.wav",
+      "-T",
+      "wav",
+      "-O",
+      "s16",
+      "UprightPianoKW-small-20190703.sf2",
+      "input.mid"
+    ],
+    "report": {
+      "preserved": [
+        "part track index and name",
+        "sounding MIDI number",
+        "velocity",
+        "tempo and meter changes",
+        "CC including sustain",
+        "pitch bend"
+      ],
+      "normalised": [
+        "absolute endpoints to PPQ",
+        "tempo to microseconds",
+        "ties merged",
+        "bend to 14-bit with two-semitone RPN"
+      ],
+      "intentionallyLossy": [
+        "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+        "section, locks, pickup, phrase, chord and cue labels",
+        "tuning reference, technique and symbolic dynamics beyond explicit curves",
+        "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+        "trailing unplayed silence"
+      ],
+      "unsupported": [],
+      "warnings": [],
+      "errors": []
+    },
+    "midi": "ea2ab66fd7f47b5b3cb0d13507f96286f922de3ba6c1c6a6d70f6bfec3e56ef9",
+    "pcm": "61e226c3303bfce50aa191cda2f9d4014189e2c84b403b1f98d0da927090e923",
+    "state": "a4cbfd4009a6922c4e100b9e7ed3a9a61b61e3d7e88c49f55917eb3beeee37bf"
+  },
+  {
+    "rate": 48000,
+    "pedal": false,
+    "files": {
+      "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+      "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+      "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+      "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "UprightPianoKW-small-20190703.sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f"
+    },
+    "preset": [
+      0,
+      0
+    ],
+    "build": "FluidSynth 2.6.4",
+    "ms": 155.7,
+    "frames": 269312,
+    "args": [
+      "-ni",
+      "-f",
+      "empty.cfg",
+      "-R",
+      "0",
+      "-C",
+      "0",
+      "-r",
+      "48000",
+      "-F",
+      "upright.wav",
+      "-T",
+      "wav",
+      "-O",
+      "s16",
+      "UprightPianoKW-small-20190703.sf2",
+      "input.mid"
+    ],
+    "report": {
+      "preserved": [
+        "part track index and name",
+        "sounding MIDI number",
+        "velocity",
+        "tempo and meter changes",
+        "CC including sustain",
+        "pitch bend"
+      ],
+      "normalised": [
+        "absolute endpoints to PPQ",
+        "tempo to microseconds",
+        "ties merged",
+        "bend to 14-bit with two-semitone RPN"
+      ],
+      "intentionallyLossy": [
+        "stable IDs, voice, rests, spelling, clef, ties, key and transposition",
+        "section, locks, pickup, phrase, chord and cue labels",
+        "tuning reference, technique and symbolic dynamics beyond explicit curves",
+        "tradition, instrument, tonic, swara, tala, bol and gesture labels",
+        "trailing unplayed silence"
+      ],
+      "unsupported": [],
+      "warnings": [],
+      "errors": []
+    },
+    "midi": "8c67bb6e5e4675fbd85af448be642efb423ef60a70a8306890a40a3687f9c4f2",
+    "pcm": "efe17dcb066005304fcecc41bb20f6f7266f6fa36405478693e73a902e55276b",
+    "state": "a4cbfd4009a6922c4e100b9e7ed3a9a61b61e3d7e88c49f55917eb3beeee37bf"
+  }
+]

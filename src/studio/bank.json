@@ -1,0 +1,86 @@
+{
+  "sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f",
+  "fluid": {
+    "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+    "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+    "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+    "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e"
+  },
+  "vsco": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "zones": {
+    "Percussion": [
+      {
+        "root": 72,
+        "accent": false,
+        "source": "Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+        "sha256": "4af539d47a452d7fad26e171b1c8adcca272cee97191f040d192680462c880b8"
+      },
+      {
+        "root": 79,
+        "accent": false,
+        "source": "Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+        "sha256": "36f39f9f24789001add2b4c440defb7641178b0e8449c5cb7f1960bccaf0aaaf"
+      }
+    ],
+    "Cello": [
+      {
+        "root": 57,
+        "accent": false,
+        "source": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+        "sha256": "c97a003184fdcb153d6b6c0bae8d82a90592a1b04b06bd7caaeda8b9776d5284"
+      },
+      {
+        "root": 57,
+        "accent": true,
+        "source": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+        "sha256": "b7f226f19b9616abe5fa4a27ef50116667e19eb0127f30eacfa6d1a83e9149f0"
+      },
+      {
+        "root": 50,
+        "accent": false,
+        "source": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+        "sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8"
+      },
+      {
+        "root": 50,
+        "accent": true,
+        "source": "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+        "sha256": "fc946615cd6550570c8f05d61c0d59b9079bf9daba8bf25be7943487fea5a7ae"
+      }
+    ],
+    "Bass": [
+      {
+        "root": 36,
+        "accent": false,
+        "source": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
+        "sha256": "706d82ca773408bb6cd6f22466d5d017c1d36a9055f3a6b6af864407b26c5a0d"
+      },
+      {
+        "root": 40,
+        "accent": false,
+        "source": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav",
+        "sha256": "7628daebe4a9f8524d46e6d58eee811f437e73c77eb6c21396152af58a062506"
+      },
+      {
+        "root": 31,
+        "accent": false,
+        "source": "Strings/Solo Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav",
+        "sha256": "9dc3c010e20999e524a7694abf27c12fb55296f2d9946d70917fa82b1d076136"
+      }
+    ],
+    "Violin": [
+      {
+        "root": 57,
+        "accent": false,
+        "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav",
+        "sha256": "8daa4ca0eba8a834814435047e36b47826e730a7796c325966323f53debc9e46"
+      },
+      {
+        "root": 64,
+        "accent": false,
+        "source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_p.wav",
+        "sha256": "57c5aec0678a5d582d87ab33cd2f8954fea26ffd04c932eb6753d6a78e08736b"
+      }
+    ]
+  }
+}
