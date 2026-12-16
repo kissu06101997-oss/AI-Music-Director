@@ -33,6 +33,21 @@ def parser():
     from .direction_cli import add_direction
 
     add_direction(groups)
+    cine = groups.add_parser("cinema").add_subparsers(dest="verb", required=True)
+    for verb in ("compose", "revise", "render", "inspect"):
+        op = cine.add_parser(verb)
+        op.add_argument("project")
+        op.add_argument("--base", required=True)
+        if verb != "inspect":
+            op.add_argument("--request-id", required=True)
+        if verb == "compose":
+            op.add_argument("request", help="cinema/1.0 JSON (local private draft)")
+            op.add_argument("--choice", type=int, choices=[0, 1], required=True)
+        if verb == "revise":
+            op.add_argument("seat")
+            for flag in ["first", "last", "delta"]:
+                op.add_argument(flag, type=int)
+            op.add_argument("reason")
     groups.add_parser("doctor", help="runtime diagnostics")
     groups.add_parser(
         "demo", help="create and verify a new fixture project"
@@ -95,6 +110,29 @@ def dispatch(a):
     g = a.group
     if g in {"score", "performance", "tradition", "patch"}:
         return music_command(root, a)
+    if g == "cinema":
+        import json
+
+        from .cinema import commission, reopen, revise
+
+        with Project(root, a.project, owner(a.project)) as p:
+            if a.verb == "inspect":
+                return reopen(p, a.base)[0]
+            if a.verb == "compose":
+                rev = commission(
+                    p, a.base, a.request_id, json.loads(a.request), a.choice
+                )
+            elif a.verb == "revise":
+                rev = revise(
+                    p, a.base, a.request_id, a.seat, a.first, a.last, a.delta, a.reason
+                )
+            else:
+                try:
+                    from .cine_mix import render
+                except ImportError as e:
+                    raise RuntimeError("missing optional render runtime") from e
+                rev = render(p, a.base, a.request_id)
+            return {"revision": rev, "artifacts": p.snapshot(rev)["artifacts"]}
     if g == "director":
         from .direction_cli import direction_command
 

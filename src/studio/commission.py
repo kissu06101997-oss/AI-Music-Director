@@ -152,6 +152,7 @@ def evaluate(score, theme):
 
 def check_render(p, base, score):
     artifacts = p._base(base)["artifacts"]
+    ensure("direction.cinema" not in artifacts, "use dedicated cinema renderer")
     if "direction.choice" not in artifacts:
         return
     result = screen(score, document(p, base, "research"))

@@ -159,6 +159,7 @@ class Players(unittest.TestCase):
                 self.assertRaisesRegex(
                     ValueError, "capacity", compile_line, s, line, r, c, [e, e]
                 )
+
                 line["notes"] = [n]
                 self.assertRaisesRegex(
                     ValueError,
@@ -170,3 +171,53 @@ class Players(unittest.TestCase):
                     c,
                     [dict(e, gesture="missing")],
                 )
+
+
+class Draft(unittest.TestCase):
+    def test_draft_and_edit(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+
+        from studio.cinema import commission, reopen, revise
+        from studio.commission import check_render
+        from studio.store import Project, owner
+
+        with (
+            TemporaryDirectory() as tmp,
+            Project(Path(tmp), "Sample", owner("Sample"), True) as p,
+        ):
+            start = p.head
+            req = {
+                "schema": "cinema/1.0",
+                "text": "mass",
+                "bars": 8,
+                "seed": 5,
+                "instruments": ["Kick", "Sub"],
+            }
+            self.assertRaises(
+                PermissionError,
+                commission,
+                p,
+                start,
+                "blocked",
+                req,
+                0,
+                revoked={"Sub"},
+            )
+            self.assertRaises(
+                PermissionError, commission, p, start, "sources", req, 0, [{}]
+            )
+            base = commission(p, start, "author", req, 0)
+            for i in range(100):
+                self.assertEqual(commission(p, start, "author", req, 0), base)
+            old = reopen(p, base)[1]
+            self.assertRaises(ValueError, check_render, p, base, old)
+            self.assertRaises(
+                ValueError, revise, p, base, "wrong", "S90", 2, 2, -6, "reduce"
+            )
+            new = revise(p, base, "edit", "S02", 2, 2, -6, "reduce")
+            after = reopen(p, new)[1]
+            self.assertEqual(old["parts"][0], after["parts"][0])
+            self.assertNotEqual(old["parts"][1], after["parts"][1])
+            self.assertRaises(PermissionError, reopen, p, new, {"Sub"})
+            self.assertEqual(reopen(p, p.restore(new, base))[1], old)

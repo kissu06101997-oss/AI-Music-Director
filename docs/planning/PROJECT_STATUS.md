@@ -23,7 +23,7 @@ Follow the [approved milestones](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.
 - [x] M5 Original percussion and synth studies only. Authentic regional qualification blocked — regional acoustics and electronics
 - [x] M6 23 sampler mappings tested. Legato and acoustic sign-off pending — orchestral expansion
 - [x] M7 107 catalogue entries tracked separately from 62 tested voice mappings. Human vocals blocked — catalogue and qualification
-- [ ] M8 section freeze, review and restoration
+- [x] M8 Private render, interruption and draft rollback tested. Hero master pause −138.47 dBFS. Larger freeze trials follow — section freeze, review and restoration
 - [ ] M9 T01 then T02–T15
 - [ ] M10 regression and owner handoff
 
