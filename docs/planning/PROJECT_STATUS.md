@@ -61,3 +61,5 @@ Checklist in execution order: M0 baseline → M1 direction → M2 reference revi
 - [x] M3 score arrangement and eight performer roles. Four local CLI drafts rendered in LanternRiver, GlassKites, RainSteps and MorningBird. R06 review pending. Next M4–6 analysis, mix and candidate QC.
 
 - [x] M4 technical analysis. All 12 planted faults localized within 4,800 frames. LanternRiver dry integrated −29.3 LUFS, −12.1 dBTP. Two engineer reviews remain pending.
+
+- [x] M5 native dry buses, editable gain curves, sidechain and shared room. LanternRiver first premaster null −156.81 dBFS peak. Repeat and sidechain bypass tests passed. Next validate R19 meters and final projection.
