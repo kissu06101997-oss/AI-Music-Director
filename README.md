@@ -1,6 +1,8 @@
 # AI-Music-Director
 Complete AI Music Director Studio
 
+**Phase 6B research is ready for review.** See the [readiness decision](docs/validation/PHASE_6B_READINESS_REPORT.md), [instrument catalogue](docs/architecture/EXPANDED_INSTRUMENT_CATALOGUE.md) and [isolated audio experiment](docs/validation/PHASE_6B_FEASIBILITY_REPORT.md). The proposed expansion needs separate owner approval.
+
 **Phase 6 is ready for offline review.** The [Music Director guide](docs/implementation/PHASE_6_MUSIC_DIRECTOR.md) walks through a brief, two arrangements, eight instrument roles, score and stem production, a stereo mix and a scoped revision. See the [completion report](docs/validation/PHASE_6_COMPLETION_REPORT.md) and [measured results](docs/validation/PHASE_6_TEST_RESULTS.md). Performer and engineer reviews and [Phase 5 qualification](docs/validation/PHASE_5_OUTSTANDING_QUALIFICATION.md) remain open.
 
 On the production workstation, open `renders/Director/Listen` and compare LanternRiver.wav with LanternRiver-Revised.wav at 00:40–01:00. The [listening guide](docs/validation/PHASE_6_MUSICAL_REVIEW.md) covers the other three cues and the review forms. Media stays local. From any checkout use `python docs/validation/check_phase6.py` to validate the evidence, or add `--private` on the workstation to verify the audio and project files as well.

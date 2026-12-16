@@ -63,3 +63,5 @@ D15 adds [instrument and software return evidence](../validation/PHASE_5_PLUGIN_
 D16 approved for development. The [milestones](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md) add fixture details only. All seven Phase 6 gates, the two-minute open cue and outstanding predecessor conditions remain in force.
 
 Under D17 the [Phase 6 results](../validation/PHASE_6_TEST_RESULTS.md) cover R01, R04 synthetic controls, R15 and R19 on the pinned station, R25 and the two-minute integration exercise. The [panel packet](../validation/PHASE_6_MUSICAL_REVIEW.md) does not close R06 or R12. Revalidate Q1–Q8 independently. Keep every original threshold.
+
+D18 adds [proposed B01–B10](../validation/PHASE_6B_ACCEPTANCE_CRITERIA.md) and [T01–T15](../validation/PHASE_6B_BENCHMARK_SPECIFICATION.md) for owner review. The feasibility study qualifies no production gate. Existing rows and thresholds stand.

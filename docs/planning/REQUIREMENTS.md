@@ -76,3 +76,5 @@ R08 and R35 retain editable, score-preserving mappings for all eight patches. R0
 D16 approved for offline development. Trace R01/04/06/12/15/19/25 through the [Phase 6 assessment](../validation/PHASE_6_DEPENDENCY_ASSESSMENT.md) to [M0–M7](../implementation/PHASE_6_IMPLEMENTATION_PLAN.md). R08/09/11 remain governed by the [open register](../validation/PHASE_5_OUTSTANDING_QUALIFICATION.md). Preserve R20/26–29/34 and D1–15.
 
 D17 implements R01/02/04 with host proposals, role receipts and source dispositions. R06/07/08 use [registered players](../implementation/PHASE_6_MUSIC_DIRECTOR.md) and qualified private bindings. R12/15/19/25 require measured review, editable stems, candidate QC and rollback. R20/26/29/34 retain replay, grants and provenance. R06/R12 human requirements and Q1–Q8 remain mandatory.
+
+D18 research extension maps R01–04 and R06–08 to evidence, planning, player and performance contracts, R12/15/19/25 to listening and selective revisions, R20/22–24 to genuine applied state and R26–35 to operational controls. [Design](../architecture/PHASE_6B_ARCHITECTURE.md). All existing IDs and later-phase responsibilities remain in force.

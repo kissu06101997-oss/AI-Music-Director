@@ -10,6 +10,7 @@ Phase numbers after 2 are planning proposals. Approval is required before Phase 
 | 4 Musical core | 3 | tempo and meter maps, notation, MIDI, tradition profiles, articulation compiler. R03/07 plus score-preserving patch dry run |
 | 5 Audio laboratory | 4 + cleared bank | scan, isolate, capture and print independent stems. Start open renderer then qualify native formats. R08/09/11 |
 | 6 Director and mix | 5 | typed creative delegation, originality review, player QA, monitoring, mix and mastering. R01/04/06/12/15/19/25 and two-minute open cue with scoped edit |
+| 6B Advanced musical intelligence | 6 extension, D18 | Owner authorized [readiness research](../validation/PHASE_6B_READINESS_REPORT.md) and isolated probes. Separate approval required for [production milestones](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.md) before dependent later work. All predecessor gates remain |
 | 7 Film and sound post | 6 | clip spotting, conform, Foley, dialogue, effects, long-reel recovery. R05/13/14 plus feature exercise |
 | 8 Immersive | 7 | scene model, layout conversion, monitoring and independent ADM readback. R16/18 |
 | 9 Professional adapters | 6 | Carla rack evaluation, Ardour and REAPER sessions, commercial relink. R10/35 on authorised machines |
