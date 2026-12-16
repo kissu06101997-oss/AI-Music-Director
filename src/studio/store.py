@@ -95,12 +95,16 @@ class Project:
         self.need("READ_PROJECT")
         self.path = child(root, name)
         self.blobs = child(self.path, "blobs")
-        db = child(self.path, "index.sqlite")
+        final = child(self.path, "index.sqlite")
+        db = final
         if create:
             self.need("WRITE_SCORE")
+            if final.exists():
+                raise FileExistsError("project exists")
             self.path.mkdir(parents=True, exist_ok=True)
             self.blobs.mkdir(exist_ok=True)
             child(self.path, "inbox").mkdir(exist_ok=True)
+            db = child(self.path, uid() + ".partial")
             db.touch(exist_ok=False)
         for ext in ["-journal", "-wal", "-shm"]:
             child(self.path, db.name + ext)
@@ -125,6 +129,14 @@ class Project:
                         "initial",
                         "project.created",
                     )
+                # Atomically expose a complete index without replacing a concurrent creator.
+                self.close()
+                os.link(db, final)
+                db.unlink()
+                self.db = sqlite3.connect(
+                    final.as_uri() + "?mode=rw", uri=True, isolation_level=None
+                )
+                self.db.execute("PRAGMA trusted_schema=OFF")
             if self.snapshot()["id"] != name:
                 raise ValueError("wrong project")
         except BaseException:
@@ -145,6 +157,10 @@ class Project:
 
     @contextmanager
     def tx(self):
+        self.need("READ_PROJECT")
+        if self.path.is_symlink() or self.path.is_junction():
+            raise PermissionError("project moved")
+        child(self.path, "blobs")
         self.db.execute("BEGIN IMMEDIATE")
         try:
             yield
@@ -208,11 +224,13 @@ class Project:
 
     def events(self, after=0, kind=None, correlation=None):
         self.need("READ_PROJECT")
-        for (body,) in self.db.execute(
-            "SELECT body FROM events WHERE seq>? ORDER BY seq", (after,)
+        for seq, eid, body in self.db.execute(
+            "SELECT seq,id,body FROM events WHERE seq>? ORDER BY seq", (after,)
         ):
             self.need("READ_PROJECT")
             e = decode("event", body)
+            if e["seq"] != str(seq) or e["id"] != eid:
+                raise ValueError("event identity mismatch")
             if (not kind or e["type"] == kind) and (
                 not correlation or e["correlation"] == correlation
             ):
@@ -319,6 +337,8 @@ class Project:
         with self.tx():
             state = self._base(base)
             with source.open("rb") as stream:
+                if os.fstat(stream.fileno()).st_nlink != 1:
+                    raise PermissionError("linked input")
                 key = self._blob(stream)
             assets = state["assets"]
             if key in assets:
@@ -402,6 +422,18 @@ class Project:
                     raise ValueError("bad event")
             if count != self.one("SELECT COALESCE(MAX(seq),0) FROM events"):
                 raise ValueError("log mismatch")
+            for rev, scope, body in self.db.execute("SELECT * FROM approvals"):
+                a = decode("approval", body)
+                if rev not in seen or (rev, scope) != (a["revision"], a["scope"]):
+                    raise ValueError("invalid approval")
+            import json
+
+            for key, body in self.db.execute("SELECT * FROM jobs"):
+                job = json.loads(body)
+                if check("job", job["spec"])["id"] != key or job["base"] not in seen:
+                    raise ValueError("invalid job")
+                if job["state"] == "done":
+                    check("jobOutput", job["output"])
             return {"revisions": len(seen), "events": count, "head": self.head}
 
     def archive(self, base):

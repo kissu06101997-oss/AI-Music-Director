@@ -13,3 +13,4 @@ Phase 3 authorised. Contract matrix and timing passed. Next implement project tr
 R20/26 project and event tests passed with permission and integrity checks. Next R02 queue.
 R02 five tests passed including a killed worker, 100 duplicates and cycle rejection. Next CLI and end-to-end demo.
 Installed CLI proof phase3-proof verified 20 events, 5 revisions and unchanged unrelated hashes. Next hardening and CI.
+22 local tests pass. Publishing CI and checking remote. Next finalize docs and licensing verification.

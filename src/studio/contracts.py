@@ -27,6 +27,20 @@ def check(kind, obj):
         raise ValueError("empty cue")
     if kind == "performance" and obj["lastBar"] < obj["firstBar"]:
         raise ValueError("bar order")
+    if kind == "cueSheet":
+        for cue in obj["cues"]:
+            check("cue", cue)
+    if kind == "score":
+        check("tempoMap", obj["tempo"])
+        ids = [part["id"] for part in obj["parts"]]
+        if len(ids) != len(set(ids)):
+            raise ValueError("duplicate part")
+    if kind == "tempoMap":
+        from fractions import Fraction
+
+        beats = [Fraction(c["beat"]) for c in obj["changes"]]
+        if not beats or beats[0] != 0 or sorted(set(beats)) != beats:
+            raise ValueError("tempo order")
     return obj
 
 

@@ -108,7 +108,12 @@ class Queue:
                     if j["deadline"] > time.time():
                         return None
                     self._fail(j, "timeout")
-            for j in jobs.values():
+            # Propagate terminal failures even when children were submitted first.
+            order = TopologicalSorter(
+                {k: j["spec"]["dependencies"] for k, j in jobs.items()}
+            )
+            for key in order.static_order():
+                j = jobs[key]
                 if j["state"] != "queued":
                     continue
                 s = j["spec"]
