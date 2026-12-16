@@ -65,3 +65,5 @@ D16 approved for development. The [milestones](../implementation/PHASE_6_IMPLEME
 Under D17 the [Phase 6 results](../validation/PHASE_6_TEST_RESULTS.md) cover R01, R04 synthetic controls, R15 and R19 on the pinned station, R25 and the two-minute integration exercise. The [panel packet](../validation/PHASE_6_MUSICAL_REVIEW.md) does not close R06 or R12. Revalidate Q1–Q8 independently. Keep every original threshold.
 
 D18 adds [proposed B01–B10](../validation/PHASE_6B_ACCEPTANCE_CRITERIA.md) and [T01–T15](../validation/PHASE_6B_BENCHMARK_SPECIFICATION.md) for owner review. The feasibility study qualifies no production gate. Existing rows and thresholds stand.
+
+D19 records [B01–B10 decisions](../validation/PHASE_6B_COMPLETION_REPORT.md) and [T01–T15 evidence](../validation/PHASE_6B_TEST_RESULTS.md) under D18. No inherited threshold is relaxed. Technical print success does not resolve B05, B06, B10, Q1–Q8 or owner release.

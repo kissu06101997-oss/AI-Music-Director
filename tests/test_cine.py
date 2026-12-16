@@ -211,6 +211,8 @@ class Draft(unittest.TestCase):
             for i in range(100):
                 self.assertEqual(commission(p, start, "author", req, 0), base)
             old = reopen(p, base)[1]
+            self.assertRaises(PermissionError, p.archive, base)
+            self.assertFalse(list(p.path.glob("*.zip")))
             self.assertRaises(ValueError, check_render, p, base, old)
             self.assertRaises(
                 ValueError, revise, p, base, "wrong", "S90", 2, 2, -6, "reduce"
@@ -220,6 +222,19 @@ class Draft(unittest.TestCase):
             self.assertEqual(old["parts"][0], after["parts"][0])
             self.assertNotEqual(old["parts"][1], after["parts"][1])
             self.assertRaises(PermissionError, reopen, p, new, {"Sub"})
+            self.assertRaises(
+                PermissionError,
+                revise,
+                p,
+                base,
+                "edit",
+                "S02",
+                2,
+                2,
+                -6,
+                "reduce",
+                revoked={"Sub"},
+            )
             self.assertEqual(reopen(p, p.restore(new, base))[1], old)
 
 

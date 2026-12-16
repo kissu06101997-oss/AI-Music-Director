@@ -39,6 +39,8 @@ def commission(p, base, key, request, choice, sources=(), *, revoked=()):
     ensure(type(sources) in (list, tuple) and len(sources) <= 8, "reference budget")
     token = fingerprint(["cinema", base, request, choice, sources])
     if previous := existing(p, key, token):
+        if sources or revoked:
+            reopen(p, previous, revoked)
         return previous
     ensure(not p._base(base)["artifacts"], "fresh project required")
     if sources:
@@ -164,6 +166,7 @@ def revise(p, base, key, seat, first, last, delta, reason, *, revoked=()):
     }
     token = fingerprint(["cinema-edit", base, change])
     if prev := existing(p, key, token):
+        reopen(p, prev, revoked)
         return prev
     artifacts = p._base(base)["artifacts"]
     rec, s, plan, rows, _ = reopen(p, base, revoked)

@@ -486,6 +486,12 @@ class Project:
             blobs = set()
             for m in self.history():
                 s = self.snapshot(m["id"])
+                # The generic zip walks only top-level artifacts. A cinema project
+                # contains private source evidence and nested, versioned stems.
+                if "direction.cinema" in s["artifacts"]:
+                    raise PermissionError(
+                        "cinema archive requires nested rights review"
+                    )
                 if any(
                     a["rights"]["redistribution"] != "allowed"
                     for a in s["assets"].values()

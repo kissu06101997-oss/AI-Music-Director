@@ -8,7 +8,7 @@
 | 4 | Approved | [Completion](../validation/PHASE_4_COMPLETION_REPORT.md) |
 | 5 | IMPLEMENTED — FINAL QUALIFICATION PENDING | [Qualification](../validation/PHASE_5_FINAL_QUALIFICATION_REPORT.md) |
 | 6 | Offline M0–M7 implemented. Acceptance pending R06, R12 and predecessor gates | [Handoff](../validation/PHASE_6_COMPLETION_REPORT.md) |
-| 6B | Owner authorized offline production from 262a73c. Implementation underway | [Report](../validation/PHASE_6B_READINESS_REPORT.md) |
+| 6B | Private offline drafts delivered. PARTIAL. No release approval | [Report](../validation/PHASE_6B_COMPLETION_REPORT.md) |
 | 7 | NO-GO. No authorization or implementation | [Readiness](../validation/PHASE_7_READINESS.md) |
 
 ## Phase 6B execution
@@ -25,7 +25,11 @@ Follow the [approved milestones](../implementation/PHASE_6B_IMPLEMENTATION_PLAN.
 - [x] M7 107 catalogue entries tracked separately from 62 tested voice mappings. Human vocals blocked — catalogue and qualification
 - [x] M8 Private render, interruption and draft rollback tested. Hero master pause −138.47 dBFS. Larger freeze trials follow — section freeze, review and restoration
 - [x] M9 All 15 private drafts, revisions and alternates rendered. 1,383 bundle files verified, 18 blind pairs and 16 hook probes prepared. Serial T15 interruption, repeat and 31-seat reuse verified. [Guide](../implementation/PHASE_6B_CINEMATIC_STUDIO.md). Hold release for unresolved gates including B05/B06/B10.
-- [ ] M10 regression and owner handoff
+- [x] M10 79 local tests and station evidence. See [test report](../validation/PHASE_6B_TEST_RESULTS.md), [gates](../validation/PHASE_6B_ACCEPTANCE.json) and local renders/Cinema/HANDOFF.json for post-push checks.
+
+Checks above record execution only. Branch main advanced through 9dac452 (M0), 6ee4587 (M1), 6f4743d (M2–3), 2efc550 (M4–7), e6472fa (M8), c2bf849 and c1418c5 (M9). The final review adds validation and blocks incomplete cinema archives. Listen in renders/Cinema/Listen and keep sessions/Cinema intact.
+
+Stop before Phase 7. Open blockers include the missing cleared regional recordings, practitioner and engineer ratings, matched reference takes, 57 unmapped catalogue rows, external containment and device gates. The next engineering action is to review the 19 flagged and seven unresolved [sample roots](../validation/PHASE_6B_ROOTS.json) against independent references. The next acquisition is a rights-cleared, performer-identified Dappu study with matched holdouts. Retain Q1–Q8, R06/R12, all inherited criteria and owner release review. Do not replace placeholders with assumed consent.
 
 ## Earlier handoff | Phase 6B research
 

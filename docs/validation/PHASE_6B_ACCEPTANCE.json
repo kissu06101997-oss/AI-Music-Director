@@ -1,0 +1,175 @@
+{
+  "schema": "cinemaAcceptance/1.0",
+  "base": "262a73ca22f2314fe0969585846def6a5436252f",
+  "decision": "PARTIAL",
+  "ownerRelease": "BLOCKED",
+  "phase7": "NO-GO",
+  "reviewers": [],
+  "tests": {
+    "platform": "Windows 11 x64, CPython 3.14.4",
+    "total": 79,
+    "failed": 0,
+    "seconds": 42.121,
+    "eventP95ms": 14.8811
+  },
+  "milestones": {
+    "M0": "PASS",
+    "M1": "PARTIAL",
+    "M2": "PARTIAL",
+    "M3": "PARTIAL",
+    "M4": "PARTIAL",
+    "M5": "PARTIAL",
+    "M6": "PARTIAL",
+    "M7": "PARTIAL",
+    "M8": "PARTIAL",
+    "M9": "PARTIAL",
+    "M10": "PARTIAL"
+  },
+  "gates": {
+    "B01": {
+      "status": "PARTIAL",
+      "evidence": "100 duplicate draft calls, scoped authority, revocation, stale score, traversal, queue and recovery checks. Trusted local owner only. External containment, exhaustive expiry and hostile worker qualification remain open."
+    },
+    "B02": {
+      "status": "PARTIAL",
+      "evidence": "30 playable plans with different contour and rhythm. 10 of 10 planted transpositions flagged and 0 of 20 unrelated. No independent review of alternatives or short quotes."
+    },
+    "B03": {
+      "status": "PARTIAL",
+      "evidence": "20 R03 and 100 twice-compiled R07 cases plus 48 twice-compiled timing grids. Exact fixtures separate from applied pauses. Offset tala and all locked handoffs are not covered by that grid."
+    },
+    "B04": {
+      "status": "PARTIAL",
+      "evidence": "519 isolated trials per rate, cancellation, finite output, CC11 change, edge, missing source, gate and invalid gesture tests. No blanket claim of body mechanics, full per-technique or cross-station acoustic validation."
+    },
+    "B05": {
+      "status": "BLOCKED",
+      "evidence": "No L3 interval claimed. 94 internal sustained or keyed roots screened. 19 outside 5 cents and 7 indeterminate. Missing independent references, performer strata and reviewed bend anchors."
+    },
+    "B06": {
+      "status": "BLOCKED",
+      "evidence": "No independent ratings. Signed practitioner, two-engineer timed fault localization and panel gates required."
+    },
+    "B07": {
+      "status": "PARTIAL",
+      "evidence": "All 45 gated stereo candidates and 10 generated meter vectors passed. Linear group residual, onset and silence measured. Full reference vector, polarity fault and independent translation coverage incomplete."
+    },
+    "B08": {
+      "status": "PARTIAL",
+      "evidence": "Cello and hero edits, 10000-event recovery, 500-contact resume and 1748 applications verified. Separate visual calibration and device timing pending."
+    },
+    "B09": {
+      "status": "PARTIAL",
+      "evidence": "Local serial and concurrent studies, missing zones, cancellation and freeze recovery. Hardware matrix, low-memory pressure, live and premium station admissions open. Hosted tuples tracked separately."
+    },
+    "B10": {
+      "status": "PARTIAL",
+      "evidence": "15 sets with changed version, alternate, projections and measured audio. T01 mandatory regional authenticity fails. Specialist and film panels remain open."
+    }
+  },
+  "cues": {
+    "T01": {
+      "status": "FAIL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Two modal seats fail authenticated regional requirement. Hook, fills, arrival, density and gain control measured. No chant. Independent assessment blocked."
+    },
+    "T02": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Low pulses, horn replies and shortened gates. Register contraction and low-cell transformations need musical review."
+    },
+    "T03": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Kick grid and two stops. Thavil and Dholak are models. No approved groove or dancer result."
+    },
+    "T04": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Oboe, strings and sparser passages. True exposed legato unavailable. Contour transfer undemonstrated."
+    },
+    "T05": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "140 to 132 to 148 BPM and six-step motor against quarters. Accent and restart clarity need review."
+    },
+    "T06": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Drone with 28 bars of provisional cyclic figures. No locality or religious context clearance."
+    },
+    "T07": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Breath-limited flute and string replies. A/B recall, intimate phrasing and audible breath spaces unverified."
+    },
+    "T08": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Evolving drone, pulse and swells with 1.667 s stop. Tail perception unreviewed."
+    },
+    "T09": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Four brass types, independent string lines, winds, timpani and tonal-center shift. Three convincing handoffs and section realism unverified."
+    },
+    "T10": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Opening eight bars omit electronic family. Parai and Dhol models lack authenticated practice."
+    },
+    "T11": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Seven 16-beat cycles and 77 meend events. No independently measured slide or verified Bhupali grammar."
+    },
+    "T12": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Sixteen eight-beat cycles and 89 gamaka events. Pickup, cadences and three distinct reviewed shapes unresolved."
+    },
+    "T13": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Verse, pre, chorus and changed return with different harmonic rates. Singability and recognition untested."
+    },
+    "T14": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "Two eight-bar builds, break, returns, kick and sub automation. Perceived second-drop change and small-system balance unreviewed."
+    },
+    "T15": {
+      "status": "PARTIAL",
+      "bundle": "PASS",
+      "panel": "BLOCKED",
+      "evidence": "32 seats and nine families. Chenda six-division grid and four-beat anchors meet at bar starts. Cross-tradition idiom, handoffs and fatigue unreviewed."
+    }
+  },
+  "holds": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q8",
+    "R06",
+    "R12"
+  ],
+  "hosted": "Final post-push receipt in renders/Cinema/HANDOFF.json when available"
+}

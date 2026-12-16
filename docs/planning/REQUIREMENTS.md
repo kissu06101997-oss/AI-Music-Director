@@ -78,3 +78,5 @@ D16 approved for offline development. Trace R01/04/06/12/15/19/25 through the [P
 D17 implements R01/02/04 with host proposals, role receipts and source dispositions. R06/07/08 use [registered players](../implementation/PHASE_6_MUSIC_DIRECTOR.md) and qualified private bindings. R12/15/19/25 require measured review, editable stems, candidate QC and rollback. R20/26/29/34 retain replay, grants and provenance. R06/R12 human requirements and Q1–Q8 remain mandatory.
 
 D18 research extension maps R01–04 and R06–08 to evidence, planning, player and performance contracts, R12/15/19/25 to listening and selective revisions, R20/22–24 to genuine applied state and R26–35 to operational controls. [Design](../architecture/PHASE_6B_ARCHITECTURE.md). All existing IDs and later-phase responsibilities remain in force.
+
+D19 applies D18 to private R01–04 planning, R06–08 technique and timing, R12/15/19 preliminary audio, R20/24/25 applied replay and revisions, R26/29/34 publication control and R30–35 resource evidence. Preserve the full [catalogue matrix](../validation/PHASE_6B_INSTRUMENTS.json) and outstanding obligations.

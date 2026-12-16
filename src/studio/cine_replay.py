@@ -1,7 +1,7 @@
 """Read-only applied-contact replay for headless clients. No fabricated poses."""
 
 from .audio_service import read_json
-from .cine_data import clearance
+from .cine_data import check_sources, clearance
 from .cine_voices import registry
 from .director import integer
 from .inventory import sha
@@ -14,6 +14,7 @@ def stream(p, rev, revoked=()):
     a = p.snapshot(rev)["artifacts"]
     printout = read_json(p, a["master.cinema"])
     record = read_json(p, a["direction.cinema"])
+    check_sources(read_json(p, record["refs"]["selected"])["style"]["sources"], revoked)
     ensure(printout["score"] == a["music"] == record["score"], "stale performance")
     caps = registry()
     rows = read_json(p, record["refs"]["seats"])
