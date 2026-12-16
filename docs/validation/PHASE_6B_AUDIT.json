@@ -1,0 +1,970 @@
+{
+  "files": 1383,
+  "blind": 36,
+  "receipts": {
+    "T01": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "answer",
+        "answer",
+        "develop",
+        "build",
+        "build",
+        "climax",
+        "climax",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 6,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "body": 143,
+        "stop": 305,
+        "cut": 213,
+        "hit": 139,
+        "sweep": 105,
+        "short": 410,
+        "long": 122,
+        "sine": 131,
+        "fm": 87,
+        "pluck": 20,
+        "tremolo": 8,
+        "ensemble": 48,
+        "riser": 17
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "144/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "brass",
+        "electronic",
+        "fx",
+        "percussion",
+        "regional",
+        "strings"
+      ],
+      "seatCount": 14,
+      "expressivePoints": 927,
+      "maxOffset": 259,
+      "styleChoice": 0,
+      "dryChangeDB": -0.0475
+    },
+    "T02": {
+      "arc": [
+        "expose",
+        "answer",
+        "answer",
+        "build",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 6,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "long": 111,
+        "short": 106,
+        "gate": 69,
+        "hit": 5,
+        "pluck": 14,
+        "impact": 5,
+        "center": 20,
+        "edge": 51,
+        "stop": 51
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "88/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "brass",
+        "electronic",
+        "fx",
+        "percussion",
+        "regional",
+        "strings"
+      ],
+      "seatCount": 8,
+      "expressivePoints": 471,
+      "maxOffset": 259,
+      "styleChoice": 1,
+      "dryChangeDB": -0.0303
+    },
+    "T03": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "answer",
+        "answer",
+        "develop",
+        "build",
+        "build",
+        "climax",
+        "climax",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 6,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "finger": 142,
+        "muted": 94,
+        "bass": 249,
+        "slap": 94,
+        "open": 107,
+        "sweep": 187,
+        "hit": 123,
+        "sine": 130,
+        "fm": 222,
+        "pluck": 356,
+        "short": 121,
+        "long": 60,
+        "noise": 171,
+        "tremolo": 4,
+        "ensemble": 48,
+        "metal": 11
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "128/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "brass",
+        "electronic",
+        "fx",
+        "percussion",
+        "regional",
+        "strings"
+      ],
+      "seatCount": 12,
+      "expressivePoints": 456,
+      "maxOffset": 259,
+      "styleChoice": 0,
+      "dryChangeDB": -0.0253
+    },
+    "T04": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "develop",
+        "build",
+        "build",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 3,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "long": 124,
+        "short": 193,
+        "pluck": 124,
+        "tremolo": 4,
+        "key": 63
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "80/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "keys",
+        "strings",
+        "winds"
+      ],
+      "seatCount": 7,
+      "expressivePoints": 801,
+      "maxOffset": 259,
+      "styleChoice": 1,
+      "dryChangeDB": -0.0091
+    },
+    "T05": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "answer",
+        "answer",
+        "develop",
+        "build",
+        "build",
+        "climax",
+        "climax",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 5,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "hit": 298,
+        "sweep": 142,
+        "pluck": 28,
+        "long": 184,
+        "tremolo": 12,
+        "short": 393,
+        "sine": 132,
+        "gate": 264,
+        "riser": 17
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "140/1"
+        },
+        {
+          "beat": "64/1",
+          "bpm": "132/1"
+        },
+        {
+          "beat": "128/1",
+          "bpm": "148/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "brass",
+        "electronic",
+        "fx",
+        "percussion",
+        "strings"
+      ],
+      "seatCount": 12,
+      "expressivePoints": 867,
+      "maxOffset": 259,
+      "styleChoice": 0,
+      "dryChangeDB": -0.0276
+    },
+    "T06": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "develop",
+        "build",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 5,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "meend": 77,
+        "pluck": 10,
+        "drone": 28,
+        "bass": 84,
+        "ring": 54,
+        "stop": 48,
+        "mouth": 84,
+        "neck": 54,
+        "tap": 48,
+        "short": 67,
+        "long": 1,
+        "hit": 39,
+        "ensemble": 22
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "88/1"
+        }
+      ],
+      "tala": {
+        "cycle": 16,
+        "name": "Tintal"
+      },
+      "sections": [
+        "Indian",
+        "electronic",
+        "percussion",
+        "regional",
+        "winds"
+      ],
+      "seatCount": 7,
+      "expressivePoints": 812,
+      "maxOffset": 259,
+      "styleChoice": 1,
+      "dryChangeDB": -0.049
+    },
+    "T07": {
+      "arc": [
+        "expose",
+        "answer",
+        "answer",
+        "build",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 3,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "long": 94,
+        "short": 120,
+        "key": 47,
+        "pluck": 112
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "84/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "keys",
+        "strings",
+        "winds"
+      ],
+      "seatCount": 6,
+      "expressivePoints": 537,
+      "maxOffset": 258,
+      "styleChoice": 0,
+      "dryChangeDB": -0.0497
+    },
+    "T08": {
+      "arc": [
+        "expose",
+        "answer",
+        "develop",
+        "build",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 4,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "haze": 15,
+        "drone": 20,
+        "gate": 59,
+        "hit": 4,
+        "swell": 8,
+        "pluck": 6,
+        "long": 16,
+        "tremolo": 2,
+        "short": 5
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "72/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "electronic",
+        "fx",
+        "percussion",
+        "strings"
+      ],
+      "seatCount": 6,
+      "expressivePoints": 228,
+      "maxOffset": 256,
+      "styleChoice": 1,
+      "dryChangeDB": -0.1298
+    },
+    "T09": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "answer",
+        "develop",
+        "build",
+        "build",
+        "climax",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 4,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "short": 812,
+        "long": 395,
+        "pluck": 208,
+        "tremolo": 20,
+        "hit": 132
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "104/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "brass",
+        "percussion",
+        "strings",
+        "winds"
+      ],
+      "seatCount": 17,
+      "expressivePoints": 1800,
+      "maxOffset": 259,
+      "styleChoice": 0,
+      "dryChangeDB": -0.0335
+    },
+    "T10": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "answer",
+        "develop",
+        "build",
+        "climax",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 4,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "open": 36,
+        "rim": 108,
+        "mute": 94,
+        "bass": 36,
+        "edge": 108,
+        "stop": 94,
+        "sine": 84,
+        "sweep": 67,
+        "fm": 136,
+        "ensemble": 23,
+        "pluck": 78,
+        "noise": 89,
+        "gate": 224,
+        "long": 51,
+        "short": 21
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "112/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "Indian",
+        "electronic",
+        "regional",
+        "winds"
+      ],
+      "seatCount": 10,
+      "expressivePoints": 333,
+      "maxOffset": 259,
+      "styleChoice": 1,
+      "dryChangeDB": -0.0431
+    },
+    "T11": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "develop",
+        "build",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 5,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "meend": 77,
+        "pluck": 122,
+        "Dha": 42,
+        "Dhin": 42,
+        "Tin": 14,
+        "Ta": 14,
+        "drone": 28,
+        "short": 67,
+        "long": 1
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "84/1"
+        }
+      ],
+      "tala": {
+        "cycle": 16,
+        "name": "Tintal"
+      },
+      "sections": [
+        "Indian",
+        "electronic",
+        "regional",
+        "strings",
+        "winds"
+      ],
+      "seatCount": 5,
+      "expressivePoints": 629,
+      "maxOffset": 259,
+      "styleChoice": 0,
+      "dryChangeDB": -0.0524
+    },
+    "T12": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "develop",
+        "build",
+        "build",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 4,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "gamaka": 89,
+        "pluck": 12,
+        "bass": 96,
+        "ring": 66,
+        "stop": 60,
+        "mouth": 96,
+        "neck": 66,
+        "tap": 60,
+        "snap": 96,
+        "pressure": 66,
+        "closed": 60,
+        "drone": 32,
+        "short": 77,
+        "long": 1
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "96/1"
+        }
+      ],
+      "tala": {
+        "cycle": 8,
+        "name": "Adi"
+      },
+      "sections": [
+        "Indian",
+        "electronic",
+        "regional",
+        "strings"
+      ],
+      "seatCount": 6,
+      "expressivePoints": 814,
+      "maxOffset": 258,
+      "styleChoice": 1,
+      "dryChangeDB": -0.0565
+    },
+    "T13": {
+      "arc": [
+        "verse",
+        "verse",
+        "pre",
+        "chorus",
+        "chorus",
+        "verse",
+        "pre",
+        "chorus",
+        "break",
+        "chorus",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 4,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "fm": 192,
+        "pluck": 352,
+        "sweep": 118,
+        "hit": 118,
+        "noise": 141,
+        "saw": 120,
+        "key": 79,
+        "ensemble": 44,
+        "short": 16,
+        "long": 40
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "108/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "electronic",
+        "keys",
+        "percussion",
+        "strings"
+      ],
+      "seatCount": 9,
+      "expressivePoints": 660,
+      "maxOffset": 259,
+      "styleChoice": 0,
+      "dryChangeDB": -0.0265
+    },
+    "T14": {
+      "arc": [
+        "expose",
+        "expose",
+        "build",
+        "build",
+        "climax",
+        "develop",
+        "break",
+        "build",
+        "build",
+        "climax",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 3,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "sweep": 141,
+        "sine": 144,
+        "hit": 126,
+        "noise": 141,
+        "fm": 218,
+        "ensemble": 39,
+        "square": 320,
+        "riser": 22,
+        "drop": 10
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "128/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "electronic",
+        "fx",
+        "percussion"
+      ],
+      "seatCount": 10,
+      "expressivePoints": 387,
+      "maxOffset": 259,
+      "styleChoice": 1,
+      "dryChangeDB": -0.0072
+    },
+    "T15": {
+      "arc": [
+        "expose",
+        "expose",
+        "answer",
+        "answer",
+        "answer",
+        "develop",
+        "build",
+        "build",
+        "climax",
+        "climax",
+        "climax",
+        "close"
+      ],
+      "roles": {
+        "Executive Studio Orchestrator": 1,
+        "Chief Music Director": 1,
+        "Reference Researcher": 1,
+        "Composer": 1,
+        "Orchestrator": 1,
+        "Conductor": 1,
+        "Instrument Supervisors": 1,
+        "Virtual Performer Agents": 9,
+        "Musicologist / QA": 1,
+        "Originality Auditor": 1,
+        "Provenance Agent": 1,
+        "Mix Engineer": 2,
+        "Mastering Engineer": 2,
+        "Technical QC Agent": 2
+      },
+      "attacks": {
+        "body": 144,
+        "stop": 192,
+        "cut": 111,
+        "center": 288,
+        "Dha": 72,
+        "Dhin": 72,
+        "Tin": 24,
+        "Ta": 24,
+        "bass": 144,
+        "ring": 111,
+        "pluck": 460,
+        "drone": 44,
+        "hit": 289,
+        "short": 960,
+        "long": 594,
+        "tremolo": 12,
+        "key": 87,
+        "ensemble": 48,
+        "sweep": 130,
+        "sine": 132,
+        "gate": 352,
+        "impact": 11,
+        "riser": 17
+      },
+      "tempo": [
+        {
+          "beat": "0/1",
+          "bpm": "96/1"
+        }
+      ],
+      "tala": {
+        "cycle": 1,
+        "name": "unspecified"
+      },
+      "sections": [
+        "Indian",
+        "brass",
+        "electronic",
+        "fx",
+        "keys",
+        "percussion",
+        "regional",
+        "strings",
+        "winds"
+      ],
+      "seatCount": 32,
+      "expressivePoints": 3051,
+      "maxOffset": 259,
+      "styleChoice": 0,
+      "dryChangeDB": -0.0306
+    }
+  }
+}

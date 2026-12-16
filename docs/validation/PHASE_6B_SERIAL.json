@@ -1,0 +1,21 @@
+{
+  "original": {
+    "wallIncludingValidation": 36.29266880000068,
+    "render": 31.445308399999703,
+    "cpu": 27.828125,
+    "master": "3056c026375d965c842824f792b30ec060083b6556996ad48b5238f03e51e37c",
+    "read": 0.3574955999993108,
+    "reused": 0
+  },
+  "revised": {
+    "wallIncludingValidation": 15.427326600000015,
+    "render": 10.693753199999264,
+    "cpu": 7.984375,
+    "master": "b8a4cce1dc9b2b33e8dfde87144f332b0823c3994c4c77d3324d9ce722c84129",
+    "read": 0.3254935999993904,
+    "reused": 31
+  },
+  "interruptedAfterPoll": 81,
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "peakWorkingSetBytes": 632643584
+}

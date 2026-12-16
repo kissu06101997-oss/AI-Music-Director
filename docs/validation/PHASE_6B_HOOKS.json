@@ -1,0 +1,30 @@
+{
+  "method": "First eight lead attacks transposed +1, constant FM voice and durations, three shuffled distractors",
+  "hashes": {
+    "T01": {
+      "A": "8905c8acd6d8e9cdbdfd251e78c1715d3aa19d8464154f415c37641ca1617081",
+      "B": "0af6af57b75b4c568c419e6b017bc8c1508b47ee93f292a1e46e90fa395db4f3",
+      "C": "f21f2a2068428e1346be46edcdcfc49a15fbaaa1b6a19990c13ccdfd067d2ada",
+      "D": "36ffb03d3a5fea253b53db063a9999f820c3bd3916da080362c4dfc38b6a9eea"
+    },
+    "T03": {
+      "A": "7fe8e890fdf4302137101492220812f102c6c7969fc3b17faa84bb989b1984d8",
+      "B": "ddbb1803bc1f56e72fa5f5fac958a757c46cf66ff159d6454e6999f3fac0b5dd",
+      "C": "6efe1d783580160433239a7fee0afe9cc1ad23e769bb0d3ee52085b5e863e8c2",
+      "D": "ca342af29620fd8c445e8921b8c46ec3cea7b519aebbfcfa5d6eb53f993491e8"
+    },
+    "T07": {
+      "A": "64cf66160e4d4769193fdaac6d4dcd8a77fa69293d7ef83d005efbd8d1dacf84",
+      "B": "727238a7c2ff92db89f05fdf0261e230bd661af7061bccd791148b1d015e1c9b",
+      "C": "7ec05566872f84d1dd5c91366a06486fbaad9d887d32778f251f977c5e47c008",
+      "D": "95572c30c44cd519b6e2bb644adacda3dbc3721d7d34ffe2adb048897d85ddb3"
+    },
+    "T13": {
+      "A": "b614fe2bde98b8236b0319b927e077f2f1da289f0ee40081fc6f4621d3ddc7b3",
+      "B": "64d5cf468aab3dba1baf13a1909e7b441f0971c3a6ccd9e33808111b3dd9f48f",
+      "C": "e19e5389388b2df474012be589028c730bbdf9ff68f08f4d54dcc1e924dd9f31",
+      "D": "a4aa1ecfd2f1f8d5a31524b944844f5c1026497bd5c9e1e2e9480c5d2ee46111"
+    }
+  },
+  "reviews": []
+}
