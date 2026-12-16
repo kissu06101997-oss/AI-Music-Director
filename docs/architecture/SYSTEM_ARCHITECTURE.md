@@ -23,3 +23,7 @@ Per-project sequence orders commits. Use decimal strings for 64-bit counters acr
 Local per-user data by default. Optional dedicated server owns its own local disk and worker pool, with per-project identities, encrypted transport and explicit media transfer. Never share a live database via synced folders. Keep device monitoring local. On missing native capability offer a local job or block it. Install per OS using signed manifests, preflight disk and device tests, stage upgrades beside the prior version and restore the matching snapshot on rollback.
 
 [Acceptance tests](../planning/ACCEPTANCE_CRITERIA.md) · R20, R26, R30, R31 · [Decisions](../decisions/README.md)
+
+## Phase 3 implementation boundary
+
+See [D11](../decisions/README.md) and the [implemented service](../implementation/CORE_INFRASTRUCTURE.md). The local release uses logical event and job records, per-project sequence, first-parent restore plus source ancestry and transactional keyed saves. It rejects unknown fields. Remote transport, extension namespaces, generalized command receipts, distributed execution and sample-clock telemetry remain design targets.

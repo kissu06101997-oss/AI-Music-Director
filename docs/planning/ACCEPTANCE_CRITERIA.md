@@ -41,3 +41,7 @@ These are proposed engineering thresholds, not measured product results. Phase i
 | R35 | 9 | Swap SFZ violin for an authorised premium patch and back. Preserve score hash, report every missing articulation and include zero library bytes in shareable archive. |
 
 Phase 2 passes documentation review when all 35 mappings resolve, the source digest matches, probes are reproducible, limitations and licence holds are explicit, and no production code or assets ship. Owner acceptance is separate.
+
+## Phase 3 measurement record
+
+[Results](../validation/PHASE_3_TEST_RESULTS.md) cover the local foundation rows R02/20/26/29/32. R20 local delivery uses writer commit return to reader callback. R29 covers trusted local capability checks, rejected writes and offline reference execution. Repeat security and latency qualification at each new transport or execution boundary.

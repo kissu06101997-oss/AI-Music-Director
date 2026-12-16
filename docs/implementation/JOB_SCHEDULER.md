@@ -1,0 +1,7 @@
+# Deterministic queue
+
+Queue.submit accepts a revision and job/1.0 list. spec("a") hashes text. spec("b", ["a"]) hashes a canonical list of its text followed by the ordered input digests. Submission rejects cycles, duplicate keys within a batch, absent prerequisites and excessive declarations. Job IDs persist per project. An identical owner, base and body replays without new events. New IDs are required for revised inputs.
+
+Queue.run drains runnable jobs synchronously in dependency order. Queued → running → done, failed or cancelled. Blocked descendants fail. A job with approval=true waits for Project.approve(base, scope(spec)), binding the exact spec hash. Rejection is terminal. A later head invalidates a pending result. Only the submitting actor can cancel. Poll jobs() for progress (0 or 100) and filter the persistent event stream by job ID for attempts and causes.
+
+One local slot admits at most one CPU and 64 MB declared per task, with a 65536-character serialized specification budget. These are admission checks, not OS resource controls. claim records a unique token and wall-clock deadline. finish rejects obsolete leases, late completion or changed bases. Dead workers recover when the queue is driven again after expiry. At most two retries for worker failure or expiry. A worker that hangs in-process needs external interruption. No background daemon, hard preemption or guarantees about non-idempotent external actions. Only the two pure workers are dispatchable.

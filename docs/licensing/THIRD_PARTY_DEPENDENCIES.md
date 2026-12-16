@@ -25,3 +25,5 @@ Links identify upstream evidence checked during Phase 2. These are project-level
 | SF2/SFZ banks, HRTFs, fonts, rigs, datasets, models and native compiler runtimes | no specific payload selected | hold each until identified and reviewed |
 
 Transitive dependencies, OS installers, protocol SDK versions, DAW scripts and assets are deliberately unapproved until pinned. A process boundary helps operational isolation. It cannot establish licence independence by itself.
+
+The [Phase 3 lockfile review](PHASE_3_DEPENDENCIES.md) supersedes the proposal-only status for the installed foundation dependencies. All other candidates remain subject to review.

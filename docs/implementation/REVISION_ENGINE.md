@@ -1,0 +1,7 @@
+# Revision history
+
+Each save stores a new UUID, parent IDs, actor, affected artifact labels and SHA-256 of the canonical project snapshot. Snapshot maps reference immutable content by digest. Existing revisions have no edit API. Project.compare reports changed artifact keys only. Compare snapshot title, settings and rights independently. History is chronological. Restore creates a new head with previous and source parents when distinct. Undo restores the previous first parent. This supports branch ancestry via restore, not simultaneous named branches or automatic merges.
+
+Pass an expected base to every edit. The write transaction checks it before staging new changes. Optional request_id stores actor, request digest and successful revision in the same transaction. A matching retry returns the original revision even after head movement. Conflicting reuse fails. A scoped player can write only designated keys on the granted base. Scope enforces artifact identity, not semantic bar-range validation inside a score.
+
+The demo keeps a shared score, cue sheet and four separate performance documents. It changes direction only in the cello document for bars 17–24, compares every key and restores the original snapshot. This demonstrates selective metadata replacement. It makes no claim about rendered notes, effect tails or real instruments. Approval records are append-only per revision and scope. A changed decision requires a new revision.

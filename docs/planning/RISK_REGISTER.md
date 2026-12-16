@@ -17,3 +17,7 @@ Likelihood and impact are engineering estimates. H = high, M = medium. Owners ar
 | Host protocol and quota changes | H/M | integrations, run named host matrix at pinned versions | expose CLI, pause model work, R27/28 |
 | Transitive terms, SDK or sample restrictions | H/H | release lead, SBOM and counsel review per distribution | exclude component, R34/35 |
 | Installer readiness and optional server isolation | M/H | platform lead, restore and cross-project denial drills | limit support to verified local builds, R29–31 |
+
+## D11 follow-up
+
+R02/20/26/29/32 local regression checks pass. Storage lead must test sustained WAL growth, orphan cleanup, hard-link availability and backup throughput before large sessions. Execution lead must measure deadlines and establish OS isolation before untrusted workers. Security lead must revalidate remote grants and egress before networking. If any boundary fails, keep it disabled and retain the trusted local workflow.

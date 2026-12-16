@@ -1,17 +1,14 @@
 # Project status | 2026-12-16
 
-| Stage | State | Evidence |
+| Phase | State | Evidence |
 |---|---|---|
-| Phase 1 | archived, content unchanged | [source](../research/PHASE_1_MASTER_RESEARCH.md) |
-| Phase 2 | review packet prepared | [completion report](../validation/PHASE_2_COMPLETION_REPORT.md), 35 requirements, ten decision records and local experiments |
-| Phase 3 | awaiting explicit approval | [foundation scope](IMPLEMENTATION_ROADMAP.md) |
-| Product acceptance | untested | [future gates](ACCEPTANCE_CRITERIA.md) |
+| 1 | Original research retained byte-for-byte | [Archive](../research/PHASE_1_MASTER_RESEARCH.md) |
+| 2 | Conditionally approved, baseline c3febd4 | [Design report](../validation/PHASE_2_COMPLETION_REPORT.md) |
+| 3 | Implemented and tested, awaiting review | [Completion report](../validation/PHASE_3_COMPLETION_REPORT.md) |
+| 4 | Not started, requires owner authorization | [Roadmap](IMPLEMENTATION_ROADMAP.md) |
 
-Review priorities are the single-writer revision model, native audio boundary, proposed test thresholds and target platforms. Project licensing remains undecided. Identify a cleared sound bank and qualified reviewers before the musical validation phases. No premium tool is required for foundation work.
+## Resume record
 
-Phase 3 authorised. Contract matrix and timing passed. Next implement project transactions and events.
-R20/26 project and event tests passed with permission and integrity checks. Next R02 queue.
-R02 five tests passed including a killed worker, 100 duplicates and cycle rejection. Next CLI and end-to-end demo.
-Installed CLI proof phase3-proof verified 20 events, 5 revisions and unchanged unrelated hashes. Next hardening and CI.
-22 local tests pass. Publishing CI and checking remote. Next finalize docs and licensing verification.
-Initial Windows CI event latency exceeded gate. Enabled WAL on new projects, checked backup restore and measured from commit return. 23 local tests pass. Recheck CI.
+Contracts and timing c112e94 → transactional projects f460ec9 → queue 3d1daba → CLI demonstration 2086083 → hardening and CI 1882d4b → scoped replay and WAL f7d4c60. The initial Windows latency failure was resolved. All six hosted jobs passed the foundation suite. No open Phase 3 blocker. See [tests](../validation/PHASE_3_TEST_RESULTS.md) and [checklist](../implementation/PHASE_3_IMPLEMENTATION_PLAN.md).
+
+For review run uv sync --locked and uv run studio demo review-01 with a fresh project name. Keep the repository licence pending. No commercial bank or external host is needed. The next development action after Phase 4 authorization is to define supported musical round-trip fixtures for R03/07.

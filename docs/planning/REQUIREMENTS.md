@@ -47,3 +47,7 @@ R01–R35 reproduce the mandatory coverage headings in order from the prior AI M
 - Authentic website activity and spatial interactivity bind R16/20–24. Official monitoring, encoding and delivery each require separate evidence under R17.
 - Provenance, disclosure, originality and sample restrictions bind R04/19/26/34. No detector claims. Reusable host skills and APIs bind R27–29.
 - Phase 2 instructions 1–3 and Git workflow are audited in the completion report. Instructions 4–6 and 8–9 map to feasibility, stack, risks and licensing. Instructions 7 and 10–12 map to this matrix and the ADRs. The deliverable tree and development rules are reviewed before handoff. No production authorisation follows from Phase 1’s implementation suggestions.
+
+## Phase 3 evidence
+
+R02, R20, R26, R29 and R32 retain their original gates. [D11](../decisions/README.md) refines the implementation and the [test record](../validation/PHASE_3_TEST_RESULTS.md) maps results to those gates. See the [checklist](../implementation/PHASE_3_IMPLEMENTATION_PLAN.md) for supporting work toward later gates.

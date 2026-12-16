@@ -1,0 +1,7 @@
+# Events and delivery
+
+Project._emit is internal to trusted transaction producers. Project creation, save, restore, authorized import, approval and queue transitions append event/1.0 in the same commit as state. The project, revision, actor, correlation, cause, ID, type and sequence are required. Job causation points to a preceding lifecycle event or the triggering request. The payload is a scalar map whose meaning depends on type. IDs deduplicate exact retries within a revision and conflicting bodies fail. Sequence is an integer in SQLite and decimal text in JSON.
+
+Use list(project.events(after=0, kind="job.done", correlation="a")) for filtered history. Subscribe with a separate connection opened in the reader thread and a threading.Event stop signal. The callback receives committed records, then the cursor advances. A callback exception stops the loop. Save a client cursor only after applying the event. Polling sleeps 10 ms between batches. The durable log has no retention limit yet.
+
+A future authenticated WebSocket should send snapshot plus matching high-water mark and resume strictly after the last acknowledged integer. Deduplicate by ID, backfill gaps on unfiltered streams and resnapshot on unknown versions. Filtered streams naturally skip unrelated numbers. Bound network buffers and disconnect slow subscribers with resumable cursors. Future sample-clock telemetry is a separate lossy stream. No browser latency claim follows from local callback timings.

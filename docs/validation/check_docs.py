@@ -1,4 +1,4 @@
-"""Check Phase 2 document inventory, local links and coverage references."""
+"""Check Phase 2 and 3 inventories, local links and coverage references."""
 import hashlib
 import json
 from pathlib import Path
@@ -37,6 +37,18 @@ docs/licensing/LICENSING.md
 docs/licensing/THIRD_PARTY_DEPENDENCIES.md
 docs/validation/FEASIBILITY_REPORT.md
 docs/validation/PHASE_2_COMPLETION_REPORT.md
+docs/implementation/PHASE_3_IMPLEMENTATION_PLAN.md
+docs/implementation/CORE_INFRASTRUCTURE.md
+docs/implementation/PROJECT_ENGINE.md
+docs/implementation/EVENT_SYSTEM.md
+docs/implementation/JOB_SCHEDULER.md
+docs/implementation/REVISION_ENGINE.md
+docs/implementation/ASSET_REGISTRY.md
+docs/implementation/TIMING_ENGINE.md
+docs/implementation/CLI_REFERENCE.md
+docs/licensing/PHASE_3_DEPENDENCIES.md
+docs/validation/PHASE_3_TEST_RESULTS.md
+docs/validation/PHASE_3_COMPLETION_REPORT.md
 """.split()
 source = root / "docs/research/PHASE_1_MASTER_RESEARCH.md"
 if hashlib.sha256(source.read_bytes()).hexdigest() != (
