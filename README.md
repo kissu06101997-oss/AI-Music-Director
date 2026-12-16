@@ -1,6 +1,10 @@
 # AI-Music-Director
 Complete AI Music Director Studio
 
+**Phase 6 is ready for offline review.** The [Music Director guide](docs/implementation/PHASE_6_MUSIC_DIRECTOR.md) walks through a brief, two arrangements, eight instrument roles, score and stem production, a stereo mix and a scoped revision. See the [completion report](docs/validation/PHASE_6_COMPLETION_REPORT.md) and [measured results](docs/validation/PHASE_6_TEST_RESULTS.md). Performer and engineer reviews and [Phase 5 qualification](docs/validation/PHASE_5_OUTSTANDING_QUALIFICATION.md) remain open.
+
+On the production workstation, open `renders/Director/Listen` and compare LanternRiver.wav with LanternRiver-Revised.wav at 00:40–01:00. The [listening guide](docs/validation/PHASE_6_MUSICAL_REVIEW.md) covers the other three cues and the review forms. Media stays local. From any checkout use `python docs/validation/check_phase6.py` to validate the evidence, or add `--private` on the workstation to verify the audio and project files as well.
+
 **Phase 5 Audio Laboratory is available for local review.** See the [operator guide](docs/implementation/PHASE_5_AUDIO_LAB.md), [measured patches](docs/architecture/PHASE_5_ACOUSTICS.md) and [test results](docs/validation/PHASE_5_TEST_RESULTS.md). Version 0.5.0 adds offline C++ rendering with an eight-part reference project. Full studio qualification remains open, including physical loopback.
 
 **Earlier musical core** Run `uv sync --locked` and `uv run studio score --help`. See the [Phase 4 report](docs/validation/PHASE_4_COMPLETION_REPORT.md), [CLI examples](docs/implementation/CLI_REFERENCE.md), [Score IR](docs/implementation/SCORE_IR.md) and [foundation](docs/validation/PHASE_3_COMPLETION_REPORT.md). Version 0.4.0 edits symbolic music and projects it to MIDI and MusicXML. It has no audio renderer.

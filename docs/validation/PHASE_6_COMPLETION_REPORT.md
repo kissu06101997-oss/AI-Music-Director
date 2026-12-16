@@ -33,7 +33,7 @@ Remaining limitations include bounded keyword interpretation, limited melodic an
 
 ## Git and handoff
 
-Runtime revision `19b8865114beaca95d63e00e3b647e2a45e58220` passed [all six hosted jobs](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49816601983). Final software and test commit **`394c9ef73b3d3a815a660f088691d12405365ebc`** was pushed normally and verified against GitHub origin/main. See the [expanded test run](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833). Commits used the per-command Codex author identity. No force pushes. Research archives and earlier evidence remain intact.
+Runtime revision `19b8865114beaca95d63e00e3b647e2a45e58220` passed [all six hosted jobs](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49816601983). Final software and test commit **`394c9ef73b3d3a815a660f088691d12405365ebc`** was pushed normally and verified against GitHub origin/main. All six jobs in the [expanded test run](https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833) passed. [Machine-readable CI receipt](PHASE_6_CI.json). The initial handoff commit was `5545b6c2b6961b3b8c0790f510e8d8a6f9c8569f`. Commits used the per-command Codex author identity. No force pushes. Research archives and earlier evidence remain intact.
 
 For the enclosing documentation commit use `git log -1 --format=%H -- docs/validation/PHASE_6_COMPLETION_REPORT.md`. Compare with `git ls-remote origin refs/heads/main`. The post-push local copy in `renders/Director/PHASE_6_COMPLETION_REPORT.md` and its HANDOFF.json receipt identify the handoff SHA, remote check and final Actions run without requiring the tracked document to contain its own hash.
 

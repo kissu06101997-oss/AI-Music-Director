@@ -1,0 +1,44 @@
+{
+  "head": "394c9ef73b3d3a815a660f088691d12405365ebc",
+  "url": "https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833",
+  "attempt": 1,
+  "status": "success",
+  "jobs": [
+    {
+      "id": 153490175091,
+      "name": "quality (windows-latest, 3.14)",
+      "conclusion": "success",
+      "html_url": "https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833/job/153490175091"
+    },
+    {
+      "id": 153490175406,
+      "name": "quality (ubuntu-latest, 3.14)",
+      "conclusion": "success",
+      "html_url": "https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833/job/153490175406"
+    },
+    {
+      "id": 153490175437,
+      "name": "quality (windows-latest, 3.12)",
+      "conclusion": "success",
+      "html_url": "https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833/job/153490175437"
+    },
+    {
+      "id": 153490175520,
+      "name": "quality (macos-latest, 3.12)",
+      "conclusion": "success",
+      "html_url": "https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833/job/153490175520"
+    },
+    {
+      "id": 153490175640,
+      "name": "quality (macos-latest, 3.14)",
+      "conclusion": "success",
+      "html_url": "https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833/job/153490175640"
+    },
+    {
+      "id": 153490175643,
+      "name": "quality (ubuntu-latest, 3.12)",
+      "conclusion": "success",
+      "html_url": "https://github.com/kissu06101997-oss/AI-Music-Director/actions/runs/49817378833/job/153490175643"
+    }
+  ]
+}

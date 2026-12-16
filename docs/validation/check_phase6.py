@@ -92,13 +92,22 @@ def main(private):
     assert export["deniedFiles"] == 0 and len(set(r["hardStops"])) == 14
     assert export["blockedQCExports"] == r["hardStops"]
     assert len(load("PHASE_6_REGRESSION")["passed"]) == 69
+    ci = load("PHASE_6_CI")
+    assert ci["head"] == "394c9ef73b3d3a815a660f088691d12405365ebc"
+    assert ci["status"] == "success" and len(ci["jobs"]) == 6
+    assert {job["name"] for job in ci["jobs"] if job["conclusion"] == "success"} == {
+        f"quality ({os}-latest, {version})"
+        for os in ("ubuntu", "macos", "windows")
+        for version in ("3.12", "3.14")
+    }
     if private:
         verify(ROOT / "renders/Director", "Manifest.json", r["manifest"], 119)
         verify(ROOT / "renders/Review6", "Inventory.json", panels["inventory"], 50)
         assert load("PHASE_6_FILES") == json.loads(
             (ROOT / "renders/Director/Manifest.json").read_text(encoding="utf8")
         )
-    print("PASS Phase 6 evidence checks. Private media verified:", private)
+        print("PASS 119 local production files and 50 panel clips")
+    print("PASS Phase 6 public evidence checks")
     print("OPEN human review R06/R12, Q1-Q8 and release")
 
 

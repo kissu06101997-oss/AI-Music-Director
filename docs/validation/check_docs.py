@@ -1,4 +1,4 @@
-"""Check Phase 2–4 inventories, local links and coverage references."""
+"""Check project inventories, local links, coverage and the offline evidence ledger."""
 import hashlib
 import json
 from pathlib import Path
@@ -59,6 +59,13 @@ docs/implementation/TRADITION_PROFILES.md
 docs/licensing/PHASE_4_DEPENDENCIES.md
 docs/validation/PHASE_4_TEST_RESULTS.md
 docs/validation/PHASE_4_COMPLETION_REPORT.md
+docs/implementation/PHASE_6_MUSIC_DIRECTOR.md
+docs/licensing/PHASE_6_DEPENDENCIES.md
+docs/validation/PHASE_5_OUTSTANDING_QUALIFICATION.md
+docs/validation/PHASE_6_COMPLETION_REPORT.md
+docs/validation/PHASE_6_MUSICAL_REVIEW.md
+docs/validation/PHASE_6_TEST_RESULTS.md
+docs/validation/PHASE_7_READINESS.md
 """.split()
 readiness = root / "docs/research/PHASE_4_READINESS_RESEARCH.md"
 if hashlib.sha256(readiness.read_bytes()).hexdigest() != (
@@ -105,3 +112,8 @@ for row, test in zip(rows, tests):
             row[0][2:] not in (planning / design).read_text(encoding="utf8")):
         raise ValueError(row)
 print("PASS archive, inventory, local links, JSON examples, 35 design/decision/phase/test mappings")
+
+if __name__ == "__main__":
+    from check_phase6 import main as check_phase6
+
+    check_phase6(private=False)

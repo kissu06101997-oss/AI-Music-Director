@@ -80,3 +80,5 @@ Checklist in execution order: M0 baseline → M1 direction → M2 reference revi
 - [x] Added blind A/B and phrase packet in renders/Review6, 14 denied releases after QC injection, 69 local regression passes in 37.190 s. Reran interruption, mute and approved instrument and effect labs. [Results](../validation/PHASE_6_REGRESSION.json). No panel votes collected.
 
 - [x] M0–M7 offline handoff. [Operator guide](../implementation/PHASE_6_MUSIC_DIRECTOR.md), [test report](../validation/PHASE_6_TEST_RESULTS.md), [listening guide](../validation/PHASE_6_MUSICAL_REVIEW.md) and [licensing](../licensing/PHASE_6_DEPENDENCIES.md) delivered. Runtime 19b8865 passed all six jobs. Local software and review labs 394c9ef matched origin/main. Final post-push receipt belongs in renders/Director/HANDOFF.json. Stop before Phase 7.
+
+- [x] Final software and labs 394c9ef [passed all six GitHub configurations](../validation/PHASE_6_CI.json). Indexed owner review from README and wired the public ledger check into the documentation checks. The last documentation revision and its CI status are recorded in the workstation receipt.
