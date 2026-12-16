@@ -1,0 +1,61 @@
+{
+  "score": "aab9b7b497190648df37b4cf9735441839a185561052fc80b3c2f1158e00259c",
+  "midi": "f85ba08ed7ceaef98d8cb852b4aa2e1901e4dc94c7f4aace955a826878c170a6",
+  "sf2": "cf2a98eb38a32c4954b4b6e2caae4112d62dd8e892eceefdd7942b0e7d01ac2f",
+  "binaries": {
+    "fluidsynth.exe": "1274ed3a2280d77e1f7c91dd8adaa1ffa1f88fbf77dc4b6225d52ef1e63ca758",
+    "libfluidsynth-3.dll": "d9825b9b57cf6667691d6b7cedc5d792bffa16032fbf99364310ba1437ee8c7f",
+    "SDL3.dll": "2dfe1c60557c3e054ddda61bf7f29fdfd462c10faddf04dc6864961f43960df6",
+    "sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e"
+  },
+  "results": [
+    {
+      "rate": 44100,
+      "frames": 203776,
+      "peak": 3584,
+      "pcm": "172660a135771c4da2e84caf2be51e866a089de16f1133736bc98c847652ccad",
+      "firstAbove32": 95,
+      "stderr": ""
+    },
+    {
+      "rate": 44100,
+      "frames": 203776,
+      "peak": 3584,
+      "pcm": "172660a135771c4da2e84caf2be51e866a089de16f1133736bc98c847652ccad",
+      "firstAbove32": 95,
+      "stderr": ""
+    },
+    {
+      "rate": 44100,
+      "frames": 203776,
+      "peak": 3584,
+      "pcm": "172660a135771c4da2e84caf2be51e866a089de16f1133736bc98c847652ccad",
+      "firstAbove32": 95,
+      "stderr": ""
+    },
+    {
+      "rate": 48000,
+      "frames": 221184,
+      "peak": 3586,
+      "pcm": "09eee6b4a580199e9d4b4749febe360d15f538b6ea977900b6cdbc752b6debf5",
+      "firstAbove32": 96,
+      "stderr": ""
+    },
+    {
+      "rate": 48000,
+      "frames": 221184,
+      "peak": 3586,
+      "pcm": "09eee6b4a580199e9d4b4749febe360d15f538b6ea977900b6cdbc752b6debf5",
+      "firstAbove32": 96,
+      "stderr": ""
+    },
+    {
+      "rate": 48000,
+      "frames": 221184,
+      "peak": 3586,
+      "pcm": "09eee6b4a580199e9d4b4749febe360d15f538b6ea977900b6cdbc752b6debf5",
+      "firstAbove32": 96,
+      "stderr": ""
+    }
+  ]
+}
